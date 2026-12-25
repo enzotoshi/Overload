@@ -1,11 +1,14 @@
 import { useLiveQuery } from 'dexie-react-hooks'
 import { useState, type SubmitEvent } from 'react'
-import { Link, useNavigate, useParams } from 'react-router'
+import { Link, useParams } from 'react-router'
 import Tela from '../components/Tela.tsx'
-import { db, GRUPOS, type Exercicio, type GrupoMuscular } from '../db.ts'
+import Voltar from '../components/Voltar.tsx'
+import { db, EQUIPAMENTOS, GRUPOS, type Equipamento, type Exercicio, type GrupoMuscular } from '../db.ts'
 import { botaoPrincipal, campo } from '../estilos.ts'
+import { useVoltar } from '../useVoltar.ts'
+import ExercicioDetalhe from './ExercicioDetalhe.tsx'
 
-// Decide se é um exercício novo ou a edição de um que já existe.
+// Decide o que mostrar: exercício novo, um seu (editável) ou um da biblioteca.
 export default function ExercicioForm() {
   const { id } = useParams() // vem do endereço: /exercicios/3 -> id = "3"
 
@@ -27,16 +30,19 @@ export default function ExercicioForm() {
     )
   }
 
+  if (exercicio?.slug) return <ExercicioDetalhe key={id} exercicio={exercicio} />
+
   // A "key" reinicia o formulário quando o exercício muda.
   return <Formulario key={id ?? 'novo'} exercicio={exercicio ?? undefined} />
 }
 
 function Formulario({ exercicio }: { exercicio?: Exercicio }) {
-  const navigate = useNavigate()
+  const voltar = useVoltar()
 
   // Estado: o que está escrito no formulário agora.
   const [nome, setNome] = useState(exercicio?.nome ?? '')
   const [grupo, setGrupo] = useState<GrupoMuscular | ''>(exercicio?.grupo ?? '')
+  const [equipamento, setEquipamento] = useState<Equipamento | ''>(exercicio?.equipamento ?? '')
   const [observacoes, setObservacoes] = useState(exercicio?.observacoes ?? '')
   const [erro, setErro] = useState('')
   const [confirmando, setConfirmando] = useState(false)
@@ -48,6 +54,8 @@ function Formulario({ exercicio }: { exercicio?: Exercicio }) {
     if (!nomeLimpo) return setErro('Escreva o nome do exercício.')
     if (!grupo) return setErro('Escolha o grupo muscular.')
 
+    if (!equipamento) return setErro('Escolha o equipamento.')
+
     setSalvando(true)
     try {
       const repetido = await db.exercicios
@@ -58,11 +66,11 @@ function Formulario({ exercicio }: { exercicio?: Exercicio }) {
         return setErro('Já existe um exercício com esse nome.')
       }
 
-      const dados = { nome: nomeLimpo, grupo, observacoes: observacoes.trim() }
+      const dados = { nome: nomeLimpo, grupo, equipamento, observacoes: observacoes.trim() }
       if (exercicio) await db.exercicios.update(exercicio.id, dados)
       else await db.exercicios.add(dados)
 
-      navigate('/exercicios', { replace: true })
+      voltar()
     } catch {
       setSalvando(false)
       setErro('Não foi possível salvar. Verifique se o navegador não está em modo anônimo e tente de novo.')
@@ -72,7 +80,7 @@ function Formulario({ exercicio }: { exercicio?: Exercicio }) {
   async function apagar() {
     if (!exercicio) return
     // Sai da tela antes de apagar, para não piscar "não encontrado".
-    navigate('/exercicios', { replace: true })
+    voltar()
     await db.exercicios.delete(exercicio.id)
   }
 
@@ -104,6 +112,18 @@ function Formulario({ exercicio }: { exercicio?: Exercicio }) {
         </label>
 
         <label className="flex flex-col gap-2 font-medium">
+          Equipamento
+          <select className={campo} value={equipamento} onChange={(e) => setEquipamento(e.target.value as Equipamento)}>
+            <option value="" disabled>
+              Escolha o equipamento
+            </option>
+            {EQUIPAMENTOS.map((item) => (
+              <option key={item}>{item}</option>
+            ))}
+          </select>
+        </label>
+
+        <label className="flex flex-col gap-2 font-medium">
           Observações (opcional)
           <textarea
             className={campo}
@@ -124,9 +144,7 @@ function Formulario({ exercicio }: { exercicio?: Exercicio }) {
         <button type="submit" className={botaoPrincipal} disabled={salvando}>
           Salvar
         </button>
-        <Link to="/exercicios" className="flex h-12 items-center justify-center rounded-full text-suave active:bg-borda">
-          Cancelar
-        </Link>
+        <Voltar texto="Cancelar" />
       </form>
 
       {exercicio &&

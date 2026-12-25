@@ -7,10 +7,10 @@ App web (PWA) de treino de academia para uso pessoal, usado no celular. Interfac
 Uma pessoa, na academia, com o celular em uma mão, entre uma série e outra.
 
 ## O que faz
-1. Cadastro de exercícios (nome, grupo muscular, observações)
+1. Biblioteca de exercícios por músculo e equipamento, mais os criados pelo usuário
 2. Montagem de treinos (A, B, C) com exercícios, séries e repetições
 3. Registro de cada sessão: carga (kg) e repetições por série, com data
-4. Gráfico de progressão de carga por exercício
+4. Estatísticas dentro de cada exercício (semana, gráficos, recordes)
 5. Histórico de treinos feitos
 
 ## Restrições

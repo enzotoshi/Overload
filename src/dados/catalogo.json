@@ -1,0 +1,6743 @@
+[
+ {
+  "slug": "3-4-sit-up",
+  "nome": "3/4 Sit-Up",
+  "grupo": "Abdômen",
+  "equipamento": "Peso corporal",
+  "movimento": "3 4 sit up"
+ },
+ {
+  "slug": "90-90-hamstring",
+  "nome": "90/90 Hamstring",
+  "grupo": "Pernas",
+  "equipamento": "Peso corporal",
+  "movimento": "90 90 hamstring"
+ },
+ {
+  "slug": "ab-crunch-machine",
+  "nome": "Ab Crunch Machine",
+  "grupo": "Abdômen",
+  "equipamento": "Máquina",
+  "movimento": "ab crunch"
+ },
+ {
+  "slug": "ab-roller",
+  "nome": "Ab Roller",
+  "grupo": "Abdômen",
+  "equipamento": "Outro",
+  "movimento": "ab roller"
+ },
+ {
+  "slug": "adductor",
+  "nome": "Adductor",
+  "grupo": "Pernas",
+  "equipamento": "Outro",
+  "movimento": "adductor"
+ },
+ {
+  "slug": "adductor-groin",
+  "nome": "Adductor/Groin",
+  "grupo": "Pernas",
+  "equipamento": "Peso corporal",
+  "movimento": "adductor groin"
+ },
+ {
+  "slug": "advanced-kettlebell-windmill",
+  "nome": "Advanced Kettlebell Windmill",
+  "grupo": "Abdômen",
+  "equipamento": "Kettlebell",
+  "movimento": "advanced windmill"
+ },
+ {
+  "slug": "air-bike",
+  "nome": "Air Bike",
+  "grupo": "Abdômen",
+  "equipamento": "Peso corporal",
+  "movimento": "air bike"
+ },
+ {
+  "slug": "all-fours-quad-stretch",
+  "nome": "All Fours Quad Stretch",
+  "grupo": "Pernas",
+  "equipamento": "Peso corporal",
+  "movimento": "all fours quad stretch"
+ },
+ {
+  "slug": "alternate-hammer-curl",
+  "nome": "Alternate Hammer Curl",
+  "grupo": "Bíceps",
+  "equipamento": "Halter",
+  "movimento": "alternate hammer curl"
+ },
+ {
+  "slug": "alternate-heel-touchers",
+  "nome": "Alternate Heel Touchers",
+  "grupo": "Abdômen",
+  "equipamento": "Peso corporal",
+  "movimento": "alternate heel touchers"
+ },
+ {
+  "slug": "alternate-incline-dumbbell-curl",
+  "nome": "Alternate Incline Dumbbell Curl",
+  "grupo": "Bíceps",
+  "equipamento": "Halter",
+  "movimento": "alternate incline curl"
+ },
+ {
+  "slug": "alternate-leg-diagonal-bound",
+  "nome": "Alternate Leg Diagonal Bound",
+  "grupo": "Pernas",
+  "equipamento": "Peso corporal",
+  "movimento": "alternate leg diagonal bound"
+ },
+ {
+  "slug": "alternating-cable-shoulder-press",
+  "nome": "Alternating Cable Shoulder Press",
+  "grupo": "Ombros",
+  "equipamento": "Polia",
+  "movimento": "alternating shoulder press"
+ },
+ {
+  "slug": "alternating-deltoid-raise",
+  "nome": "Alternating Deltoid Raise",
+  "grupo": "Ombros",
+  "equipamento": "Halter",
+  "movimento": "alternating deltoid raise"
+ },
+ {
+  "slug": "alternating-floor-press",
+  "nome": "Alternating Floor Press",
+  "grupo": "Peito",
+  "equipamento": "Kettlebell",
+  "movimento": "alternating floor press"
+ },
+ {
+  "slug": "alternating-hang-clean",
+  "nome": "Alternating Hang Clean",
+  "grupo": "Pernas",
+  "equipamento": "Kettlebell",
+  "movimento": "alternating hang clean"
+ },
+ {
+  "slug": "alternating-hanging-knee-raises",
+  "nome": "Alternating Hanging Knee Raises",
+  "grupo": "Abdômen",
+  "equipamento": "Peso corporal",
+  "movimento": "alternating hanging knee raises"
+ },
+ {
+  "slug": "alternating-kettlebell-press",
+  "nome": "Alternating Kettlebell Press",
+  "grupo": "Ombros",
+  "equipamento": "Kettlebell",
+  "movimento": "alternating press"
+ },
+ {
+  "slug": "alternating-kettlebell-row",
+  "nome": "Alternating Kettlebell Row",
+  "grupo": "Costas",
+  "equipamento": "Kettlebell",
+  "movimento": "alternating row"
+ },
+ {
+  "slug": "alternating-renegade-row",
+  "nome": "Alternating Renegade Row",
+  "grupo": "Costas",
+  "equipamento": "Kettlebell",
+  "movimento": "alternating renegade row"
+ },
+ {
+  "slug": "alternating-split-squat-jumps",
+  "nome": "Alternating Split Squat Jumps",
+  "grupo": "Pernas",
+  "equipamento": "Peso corporal",
+  "movimento": "alternating split squat jumps"
+ },
+ {
+  "slug": "ankle-circles",
+  "nome": "Ankle Circles",
+  "grupo": "Panturrilhas",
+  "equipamento": "Peso corporal",
+  "movimento": "ankle circles"
+ },
+ {
+  "slug": "ankle-on-the-knee",
+  "nome": "Ankle On The Knee",
+  "grupo": "Glúteos",
+  "equipamento": "Peso corporal",
+  "movimento": "ankle on the knee"
+ },
+ {
+  "slug": "anterior-tibialis-smr",
+  "nome": "Anterior Tibialis-SMR",
+  "grupo": "Panturrilhas",
+  "equipamento": "Outro",
+  "movimento": "anterior tibialis smr"
+ },
+ {
+  "slug": "anti-gravity-press",
+  "nome": "Anti-Gravity Press",
+  "grupo": "Ombros",
+  "equipamento": "Barra",
+  "movimento": "anti gravity press"
+ },
+ {
+  "slug": "aqua-jogging",
+  "nome": "Aqua Jogging",
+  "grupo": "Cardio",
+  "equipamento": "Outro",
+  "movimento": "aqua jogging"
+ },
+ {
+  "slug": "arm-circles",
+  "nome": "Arm Circles",
+  "grupo": "Ombros",
+  "equipamento": "Peso corporal",
+  "movimento": "arm circles"
+ },
+ {
+  "slug": "arnold-dumbbell-press",
+  "nome": "Arnold Dumbbell Press",
+  "grupo": "Ombros",
+  "equipamento": "Halter",
+  "movimento": "arnold press"
+ },
+ {
+  "slug": "around-the-worlds",
+  "nome": "Around The Worlds",
+  "grupo": "Peito",
+  "equipamento": "Halter",
+  "movimento": "around the worlds"
+ },
+ {
+  "slug": "assault-runner",
+  "nome": "Assault Runner",
+  "grupo": "Cardio",
+  "equipamento": "Máquina",
+  "movimento": "assault runner"
+ },
+ {
+  "slug": "atlas-stone-trainer",
+  "nome": "Atlas Stone Trainer",
+  "grupo": "Costas",
+  "equipamento": "Outro",
+  "movimento": "atlas stone trainer"
+ },
+ {
+  "slug": "atlas-stones",
+  "nome": "Atlas Stones",
+  "grupo": "Costas",
+  "equipamento": "Outro",
+  "movimento": "atlas stones"
+ },
+ {
+  "slug": "axle-deadlift",
+  "nome": "Axle Deadlift",
+  "grupo": "Costas",
+  "equipamento": "Outro",
+  "movimento": "axle deadlift"
+ },
+ {
+  "slug": "back-flyes-with-bands",
+  "nome": "Back Flyes - With Bands",
+  "grupo": "Ombros",
+  "equipamento": "Elástico",
+  "movimento": "back flyes"
+ },
+ {
+  "slug": "backward-drag",
+  "nome": "Backward Drag",
+  "grupo": "Pernas",
+  "equipamento": "Outro",
+  "movimento": "backward drag"
+ },
+ {
+  "slug": "backward-medicine-ball-throw",
+  "nome": "Backward Medicine Ball Throw",
+  "grupo": "Ombros",
+  "equipamento": "Outro",
+  "movimento": "backward medicine ball throw"
+ },
+ {
+  "slug": "balance-board",
+  "nome": "Balance Board",
+  "grupo": "Panturrilhas",
+  "equipamento": "Outro",
+  "movimento": "balance board"
+ },
+ {
+  "slug": "ball-leg-curl",
+  "nome": "Ball Leg Curl",
+  "grupo": "Pernas",
+  "equipamento": "Outro",
+  "movimento": "ball leg curl"
+ },
+ {
+  "slug": "band-assisted-pull-up",
+  "nome": "Band Assisted Pull-Up",
+  "grupo": "Costas",
+  "equipamento": "Outro",
+  "movimento": "assisted pull up"
+ },
+ {
+  "slug": "band-good-morning",
+  "nome": "Band Good Morning",
+  "grupo": "Pernas",
+  "equipamento": "Elástico",
+  "movimento": "good morning"
+ },
+ {
+  "slug": "band-good-morning-pull-through",
+  "nome": "Band Good Morning (Pull Through)",
+  "grupo": "Pernas",
+  "equipamento": "Elástico",
+  "movimento": "good morning pull through"
+ },
+ {
+  "slug": "band-hip-adductions",
+  "nome": "Band Hip Adductions",
+  "grupo": "Pernas",
+  "equipamento": "Elástico",
+  "movimento": "hip adductions"
+ },
+ {
+  "slug": "band-lateral-raise",
+  "nome": "Band Lateral Raise",
+  "grupo": "Ombros",
+  "equipamento": "Elástico",
+  "movimento": "lateral raise"
+ },
+ {
+  "slug": "band-overhead-triceps-extension",
+  "nome": "Band Overhead Triceps Extension",
+  "grupo": "Tríceps",
+  "equipamento": "Elástico",
+  "movimento": "overhead triceps extension"
+ },
+ {
+  "slug": "band-pull-apart",
+  "nome": "Band Pull Apart",
+  "grupo": "Ombros",
+  "equipamento": "Elástico",
+  "movimento": "pull apart"
+ },
+ {
+  "slug": "band-skull-crusher",
+  "nome": "Band Skull Crusher",
+  "grupo": "Tríceps",
+  "equipamento": "Elástico",
+  "movimento": "skull crusher"
+ },
+ {
+  "slug": "band-spanish-squat",
+  "nome": "Band Spanish Squat",
+  "grupo": "Pernas",
+  "equipamento": "Elástico",
+  "movimento": "spanish squat"
+ },
+ {
+  "slug": "band-y-raise",
+  "nome": "Band Y-Raise",
+  "grupo": "Ombros",
+  "equipamento": "Elástico",
+  "movimento": "y raise"
+ },
+ {
+  "slug": "barbell-ab-rollout",
+  "nome": "Barbell Ab Rollout",
+  "grupo": "Abdômen",
+  "equipamento": "Barra",
+  "movimento": "ab rollout"
+ },
+ {
+  "slug": "barbell-ab-rollout-on-knees",
+  "nome": "Barbell Ab Rollout - On Knees",
+  "grupo": "Abdômen",
+  "equipamento": "Barra",
+  "movimento": "ab rollout on knees"
+ },
+ {
+  "slug": "barbell-b-stance-romanian-deadlift",
+  "nome": "Barbell B-Stance Romanian Deadlift",
+  "grupo": "Glúteos",
+  "equipamento": "Barra",
+  "movimento": "b stance romanian deadlift"
+ },
+ {
+  "slug": "barbell-bench-press-medium-grip",
+  "nome": "Barbell Bench Press - Medium Grip",
+  "grupo": "Peito",
+  "equipamento": "Barra",
+  "movimento": "bench press medium grip"
+ },
+ {
+  "slug": "barbell-bulgarian-split-squat",
+  "nome": "Barbell Bulgarian Split Squat",
+  "grupo": "Pernas",
+  "equipamento": "Barra",
+  "movimento": "bulgarian split squat"
+ },
+ {
+  "slug": "barbell-curl",
+  "nome": "Barbell Curl",
+  "grupo": "Bíceps",
+  "equipamento": "Barra",
+  "movimento": "curl"
+ },
+ {
+  "slug": "barbell-curls-lying-against-an-incline",
+  "nome": "Barbell Curls Lying Against An Incline",
+  "grupo": "Bíceps",
+  "equipamento": "Barra",
+  "movimento": "curls lying against an incline"
+ },
+ {
+  "slug": "barbell-deadlift",
+  "nome": "Barbell Deadlift",
+  "grupo": "Glúteos",
+  "equipamento": "Barra",
+  "movimento": "deadlift"
+ },
+ {
+  "slug": "barbell-full-squat",
+  "nome": "Barbell Full Squat",
+  "grupo": "Pernas",
+  "equipamento": "Barra",
+  "movimento": "full squat"
+ },
+ {
+  "slug": "barbell-glute-bridge",
+  "nome": "Barbell Glute Bridge",
+  "grupo": "Glúteos",
+  "equipamento": "Barra",
+  "movimento": "glute bridge"
+ },
+ {
+  "slug": "barbell-guillotine-bench-press",
+  "nome": "Barbell Guillotine Bench Press",
+  "grupo": "Peito",
+  "equipamento": "Barra",
+  "movimento": "guillotine bench press"
+ },
+ {
+  "slug": "barbell-hack-squat",
+  "nome": "Barbell Hack Squat",
+  "grupo": "Pernas",
+  "equipamento": "Barra",
+  "movimento": "hack squat"
+ },
+ {
+  "slug": "barbell-hip-thrust",
+  "nome": "Barbell Hip Thrust",
+  "grupo": "Glúteos",
+  "equipamento": "Barra",
+  "movimento": "hip thrust"
+ },
+ {
+  "slug": "barbell-incline-bench-press-medium-grip",
+  "nome": "Barbell Incline Bench Press - Medium Grip",
+  "grupo": "Peito",
+  "equipamento": "Barra",
+  "movimento": "incline bench press medium grip"
+ },
+ {
+  "slug": "barbell-incline-shoulder-raise",
+  "nome": "Barbell Incline Shoulder Raise",
+  "grupo": "Ombros",
+  "equipamento": "Barra",
+  "movimento": "incline shoulder raise"
+ },
+ {
+  "slug": "barbell-jefferson-curl",
+  "nome": "Barbell Jefferson Curl",
+  "grupo": "Costas",
+  "equipamento": "Barra",
+  "movimento": "jefferson curl"
+ },
+ {
+  "slug": "barbell-kelso-shrug",
+  "nome": "Barbell Kelso Shrug",
+  "grupo": "Trapézio",
+  "equipamento": "Barra",
+  "movimento": "kelso shrug"
+ },
+ {
+  "slug": "barbell-larsen-press",
+  "nome": "Barbell Larsen Press",
+  "grupo": "Peito",
+  "equipamento": "Barra",
+  "movimento": "larsen press"
+ },
+ {
+  "slug": "barbell-lunge",
+  "nome": "Barbell Lunge",
+  "grupo": "Pernas",
+  "equipamento": "Barra",
+  "movimento": "lunge"
+ },
+ {
+  "slug": "barbell-meadows-row",
+  "nome": "Barbell Meadows Row",
+  "grupo": "Costas",
+  "equipamento": "Barra",
+  "movimento": "meadows row"
+ },
+ {
+  "slug": "barbell-pendlay-row",
+  "nome": "Barbell Pendlay Row",
+  "grupo": "Costas",
+  "equipamento": "Barra",
+  "movimento": "pendlay row"
+ },
+ {
+  "slug": "barbell-rear-delt-row",
+  "nome": "Barbell Rear Delt Row",
+  "grupo": "Ombros",
+  "equipamento": "Barra",
+  "movimento": "rear delt row"
+ },
+ {
+  "slug": "barbell-rollout-from-bench",
+  "nome": "Barbell Rollout from Bench",
+  "grupo": "Abdômen",
+  "equipamento": "Barra",
+  "movimento": "rollout from bench"
+ },
+ {
+  "slug": "barbell-seal-row",
+  "nome": "Barbell Seal Row",
+  "grupo": "Costas",
+  "equipamento": "Barra",
+  "movimento": "seal row"
+ },
+ {
+  "slug": "barbell-seated-calf-raise",
+  "nome": "Barbell Seated Calf Raise",
+  "grupo": "Panturrilhas",
+  "equipamento": "Barra",
+  "movimento": "seated calf raise"
+ },
+ {
+  "slug": "barbell-shoulder-press",
+  "nome": "Barbell Shoulder Press",
+  "grupo": "Ombros",
+  "equipamento": "Barra",
+  "movimento": "shoulder press"
+ },
+ {
+  "slug": "barbell-shrug",
+  "nome": "Barbell Shrug",
+  "grupo": "Trapézio",
+  "equipamento": "Barra",
+  "movimento": "shrug"
+ },
+ {
+  "slug": "barbell-shrug-behind-the-back",
+  "nome": "Barbell Shrug Behind The Back",
+  "grupo": "Trapézio",
+  "equipamento": "Barra",
+  "movimento": "shrug behind the back"
+ },
+ {
+  "slug": "barbell-side-bend",
+  "nome": "Barbell Side Bend",
+  "grupo": "Abdômen",
+  "equipamento": "Barra",
+  "movimento": "side bend"
+ },
+ {
+  "slug": "barbell-side-split-squat",
+  "nome": "Barbell Side Split Squat",
+  "grupo": "Pernas",
+  "equipamento": "Barra",
+  "movimento": "side split squat"
+ },
+ {
+  "slug": "barbell-spoto-press",
+  "nome": "Barbell Spoto Press",
+  "grupo": "Peito",
+  "equipamento": "Barra",
+  "movimento": "spoto press"
+ },
+ {
+  "slug": "barbell-squat",
+  "nome": "Barbell Squat",
+  "grupo": "Pernas",
+  "equipamento": "Barra",
+  "movimento": "squat"
+ },
+ {
+  "slug": "barbell-squat-to-a-bench",
+  "nome": "Barbell Squat To A Bench",
+  "grupo": "Pernas",
+  "equipamento": "Barra",
+  "movimento": "squat to a bench"
+ },
+ {
+  "slug": "barbell-step-ups",
+  "nome": "Barbell Step Ups",
+  "grupo": "Pernas",
+  "equipamento": "Barra",
+  "movimento": "step ups"
+ },
+ {
+  "slug": "barbell-walking-lunge",
+  "nome": "Barbell Walking Lunge",
+  "grupo": "Pernas",
+  "equipamento": "Barra",
+  "movimento": "walking lunge"
+ },
+ {
+  "slug": "barbell-z-press",
+  "nome": "Barbell Z Press",
+  "grupo": "Ombros",
+  "equipamento": "Barra",
+  "movimento": "z press"
+ },
+ {
+  "slug": "battling-ropes",
+  "nome": "Battling Ropes",
+  "grupo": "Ombros",
+  "equipamento": "Outro",
+  "movimento": "battling ropes"
+ },
+ {
+  "slug": "bear-crawl-sled-drags",
+  "nome": "Bear Crawl Sled Drags",
+  "grupo": "Pernas",
+  "equipamento": "Outro",
+  "movimento": "bear crawl sled drags"
+ },
+ {
+  "slug": "behind-head-chest-stretch",
+  "nome": "Behind Head Chest Stretch",
+  "grupo": "Peito",
+  "equipamento": "Outro",
+  "movimento": "behind head chest stretch"
+ },
+ {
+  "slug": "bench-dips",
+  "nome": "Bench Dips",
+  "grupo": "Tríceps",
+  "equipamento": "Peso corporal",
+  "movimento": "bench dips"
+ },
+ {
+  "slug": "bench-jump",
+  "nome": "Bench Jump",
+  "grupo": "Pernas",
+  "equipamento": "Peso corporal",
+  "movimento": "bench jump"
+ },
+ {
+  "slug": "bench-press-powerlifting",
+  "nome": "Bench Press - Powerlifting",
+  "grupo": "Tríceps",
+  "equipamento": "Barra",
+  "movimento": "bench press powerlifting"
+ },
+ {
+  "slug": "bench-press-with-bands",
+  "nome": "Bench Press - With Bands",
+  "grupo": "Peito",
+  "equipamento": "Elástico",
+  "movimento": "bench press"
+ },
+ {
+  "slug": "bench-press-with-chains",
+  "nome": "Bench Press with Chains",
+  "grupo": "Tríceps",
+  "equipamento": "Barra",
+  "movimento": "bench press with chains"
+ },
+ {
+  "slug": "bench-sprint",
+  "nome": "Bench Sprint",
+  "grupo": "Pernas",
+  "equipamento": "Outro",
+  "movimento": "bench sprint"
+ },
+ {
+  "slug": "bent-over-barbell-row",
+  "nome": "Bent Over Barbell Row",
+  "grupo": "Costas",
+  "equipamento": "Barra",
+  "movimento": "bent over row"
+ },
+ {
+  "slug": "bent-over-dumbbell-rear-delt-raise-with-head-on-bench",
+  "nome": "Bent Over Dumbbell Rear Delt Raise With Head On Bench",
+  "grupo": "Ombros",
+  "equipamento": "Halter",
+  "movimento": "bent over rear delt raise with head on bench"
+ },
+ {
+  "slug": "bent-over-low-pulley-side-lateral",
+  "nome": "Bent Over Low-Pulley Side Lateral",
+  "grupo": "Ombros",
+  "equipamento": "Polia",
+  "movimento": "bent over low pulley side lateral"
+ },
+ {
+  "slug": "bent-over-one-arm-long-bar-row",
+  "nome": "Bent Over One-Arm Long Bar Row",
+  "grupo": "Costas",
+  "equipamento": "Barra",
+  "movimento": "bent over one arm long bar row"
+ },
+ {
+  "slug": "bent-over-two-arm-long-bar-row",
+  "nome": "Bent Over Two-Arm Long Bar Row",
+  "grupo": "Costas",
+  "equipamento": "Barra",
+  "movimento": "bent over two arm long bar row"
+ },
+ {
+  "slug": "bent-over-two-dumbbell-row",
+  "nome": "Bent Over Two-Dumbbell Row",
+  "grupo": "Costas",
+  "equipamento": "Halter",
+  "movimento": "bent over two row"
+ },
+ {
+  "slug": "bent-over-two-dumbbell-row-with-palms-in",
+  "nome": "Bent Over Two-Dumbbell Row With Palms In",
+  "grupo": "Costas",
+  "equipamento": "Halter",
+  "movimento": "bent over two row with palms in"
+ },
+ {
+  "slug": "bent-press",
+  "nome": "Bent Press",
+  "grupo": "Abdômen",
+  "equipamento": "Kettlebell",
+  "movimento": "bent press"
+ },
+ {
+  "slug": "bent-arm-barbell-pullover",
+  "nome": "Bent-Arm Barbell Pullover",
+  "grupo": "Costas",
+  "equipamento": "Barra",
+  "movimento": "bent arm pullover"
+ },
+ {
+  "slug": "bent-arm-dumbbell-pullover",
+  "nome": "Bent-Arm Dumbbell Pullover",
+  "grupo": "Peito",
+  "equipamento": "Halter",
+  "movimento": "bent arm pullover"
+ },
+ {
+  "slug": "bent-knee-hip-raise",
+  "nome": "Bent-Knee Hip Raise",
+  "grupo": "Abdômen",
+  "equipamento": "Peso corporal",
+  "movimento": "bent knee hip raise"
+ },
+ {
+  "slug": "bicycling",
+  "nome": "Bicycling",
+  "grupo": "Cardio",
+  "equipamento": "Outro",
+  "movimento": "bicycling"
+ },
+ {
+  "slug": "bicycling-stationary",
+  "nome": "Bicycling, Stationary",
+  "grupo": "Cardio",
+  "equipamento": "Máquina",
+  "movimento": "bicycling stationary"
+ },
+ {
+  "slug": "board-press",
+  "nome": "Board Press",
+  "grupo": "Tríceps",
+  "equipamento": "Barra",
+  "movimento": "board press"
+ },
+ {
+  "slug": "body-tricep-press",
+  "nome": "Body Tricep Press",
+  "grupo": "Tríceps",
+  "equipamento": "Peso corporal",
+  "movimento": "body tricep press"
+ },
+ {
+  "slug": "body-up",
+  "nome": "Body-Up",
+  "grupo": "Tríceps",
+  "equipamento": "Peso corporal",
+  "movimento": "body up"
+ },
+ {
+  "slug": "bodyweight-flyes",
+  "nome": "Bodyweight Flyes",
+  "grupo": "Peito",
+  "equipamento": "Barra",
+  "movimento": "bodyweight flyes"
+ },
+ {
+  "slug": "bodyweight-mid-row",
+  "nome": "Bodyweight Mid Row",
+  "grupo": "Costas",
+  "equipamento": "Outro",
+  "movimento": "bodyweight mid row"
+ },
+ {
+  "slug": "bodyweight-squat",
+  "nome": "Bodyweight Squat",
+  "grupo": "Pernas",
+  "equipamento": "Peso corporal",
+  "movimento": "bodyweight squat"
+ },
+ {
+  "slug": "bodyweight-walking-lunge",
+  "nome": "Bodyweight Walking Lunge",
+  "grupo": "Pernas",
+  "equipamento": "Peso corporal",
+  "movimento": "bodyweight walking lunge"
+ },
+ {
+  "slug": "bosu-ball-cable-crunch-with-side-bends",
+  "nome": "Bosu Ball Cable Crunch With Side Bends",
+  "grupo": "Abdômen",
+  "equipamento": "Polia",
+  "movimento": "bosu ball crunch with side bends"
+ },
+ {
+  "slug": "bottoms-up",
+  "nome": "Bottoms Up",
+  "grupo": "Abdômen",
+  "equipamento": "Peso corporal",
+  "movimento": "bottoms up"
+ },
+ {
+  "slug": "bottoms-up-clean-from-the-hang-position",
+  "nome": "Bottoms-Up Clean From The Hang Position",
+  "grupo": "Antebraço",
+  "equipamento": "Kettlebell",
+  "movimento": "bottoms up clean from the hang position"
+ },
+ {
+  "slug": "box-jump-multiple-response",
+  "nome": "Box Jump (Multiple Response)",
+  "grupo": "Pernas",
+  "equipamento": "Outro",
+  "movimento": "box jump multiple response"
+ },
+ {
+  "slug": "box-skip",
+  "nome": "Box Skip",
+  "grupo": "Pernas",
+  "equipamento": "Outro",
+  "movimento": "box skip"
+ },
+ {
+  "slug": "box-squat",
+  "nome": "Box Squat",
+  "grupo": "Pernas",
+  "equipamento": "Barra",
+  "movimento": "box squat"
+ },
+ {
+  "slug": "box-squat-with-bands",
+  "nome": "Box Squat with Bands",
+  "grupo": "Pernas",
+  "equipamento": "Barra",
+  "movimento": "box squat"
+ },
+ {
+  "slug": "box-squat-with-chains",
+  "nome": "Box Squat with Chains",
+  "grupo": "Pernas",
+  "equipamento": "Barra",
+  "movimento": "box squat with chains"
+ },
+ {
+  "slug": "brachialis-smr",
+  "nome": "Brachialis-SMR",
+  "grupo": "Bíceps",
+  "equipamento": "Outro",
+  "movimento": "brachialis smr"
+ },
+ {
+  "slug": "bradford-rocky-presses",
+  "nome": "Bradford/Rocky Presses",
+  "grupo": "Ombros",
+  "equipamento": "Barra",
+  "movimento": "bradford rocky presses"
+ },
+ {
+  "slug": "bulgarian-split-squat",
+  "nome": "Bulgarian Split Squat",
+  "grupo": "Pernas",
+  "equipamento": "Peso corporal",
+  "movimento": "bulgarian split squat"
+ },
+ {
+  "slug": "burpees",
+  "nome": "Burpees",
+  "grupo": "Cardio",
+  "equipamento": "Peso corporal",
+  "movimento": "burpees"
+ },
+ {
+  "slug": "butt-kicks",
+  "nome": "Butt Kicks",
+  "grupo": "Cardio",
+  "equipamento": "Peso corporal",
+  "movimento": "butt kicks"
+ },
+ {
+  "slug": "butt-lift-bridge",
+  "nome": "Butt Lift (Bridge)",
+  "grupo": "Glúteos",
+  "equipamento": "Peso corporal",
+  "movimento": "butt lift bridge"
+ },
+ {
+  "slug": "butt-ups",
+  "nome": "Butt-Ups",
+  "grupo": "Abdômen",
+  "equipamento": "Peso corporal",
+  "movimento": "butt ups"
+ },
+ {
+  "slug": "butterfly",
+  "nome": "Butterfly",
+  "grupo": "Peito",
+  "equipamento": "Máquina",
+  "movimento": "butterfly"
+ },
+ {
+  "slug": "cable-bayesian-curl",
+  "nome": "Cable Bayesian Curl",
+  "grupo": "Bíceps",
+  "equipamento": "Polia",
+  "movimento": "bayesian curl"
+ },
+ {
+  "slug": "cable-behind-the-back-lateral-raise",
+  "nome": "Cable Behind-the-Back Lateral Raise",
+  "grupo": "Ombros",
+  "equipamento": "Polia",
+  "movimento": "behind the back lateral raise"
+ },
+ {
+  "slug": "cable-chest-press",
+  "nome": "Cable Chest Press",
+  "grupo": "Peito",
+  "equipamento": "Polia",
+  "movimento": "chest press"
+ },
+ {
+  "slug": "cable-crossover",
+  "nome": "Cable Crossover",
+  "grupo": "Peito",
+  "equipamento": "Polia",
+  "movimento": "crossover"
+ },
+ {
+  "slug": "cable-crunch",
+  "nome": "Cable Crunch",
+  "grupo": "Abdômen",
+  "equipamento": "Polia",
+  "movimento": "crunch"
+ },
+ {
+  "slug": "cable-deadlifts",
+  "nome": "Cable Deadlifts",
+  "grupo": "Pernas",
+  "equipamento": "Polia",
+  "movimento": "deadlifts"
+ },
+ {
+  "slug": "cable-drag-curl",
+  "nome": "Cable Drag Curl",
+  "grupo": "Bíceps",
+  "equipamento": "Polia",
+  "movimento": "drag curl"
+ },
+ {
+  "slug": "cable-hammer-curls-rope-attachment",
+  "nome": "Cable Hammer Curls - Rope Attachment",
+  "grupo": "Bíceps",
+  "equipamento": "Polia",
+  "movimento": "hammer curls rope attachment"
+ },
+ {
+  "slug": "cable-hip-adduction",
+  "nome": "Cable Hip Adduction",
+  "grupo": "Pernas",
+  "equipamento": "Polia",
+  "movimento": "hip adduction"
+ },
+ {
+  "slug": "cable-incline-pushdown",
+  "nome": "Cable Incline Pushdown",
+  "grupo": "Costas",
+  "equipamento": "Polia",
+  "movimento": "incline pushdown"
+ },
+ {
+  "slug": "cable-incline-triceps-extension",
+  "nome": "Cable Incline Triceps Extension",
+  "grupo": "Tríceps",
+  "equipamento": "Polia",
+  "movimento": "incline triceps extension"
+ },
+ {
+  "slug": "cable-internal-rotation",
+  "nome": "Cable Internal Rotation",
+  "grupo": "Ombros",
+  "equipamento": "Polia",
+  "movimento": "internal rotation"
+ },
+ {
+  "slug": "cable-iron-cross",
+  "nome": "Cable Iron Cross",
+  "grupo": "Peito",
+  "equipamento": "Polia",
+  "movimento": "iron cross"
+ },
+ {
+  "slug": "cable-judo-flip",
+  "nome": "Cable Judo Flip",
+  "grupo": "Abdômen",
+  "equipamento": "Polia",
+  "movimento": "judo flip"
+ },
+ {
+  "slug": "cable-katana-extension",
+  "nome": "Cable Katana Extension",
+  "grupo": "Tríceps",
+  "equipamento": "Polia",
+  "movimento": "katana extension"
+ },
+ {
+  "slug": "cable-kelso-shrug",
+  "nome": "Cable Kelso Shrug",
+  "grupo": "Trapézio",
+  "equipamento": "Polia",
+  "movimento": "kelso shrug"
+ },
+ {
+  "slug": "cable-kenan-flap",
+  "nome": "Cable Kenan Flap",
+  "grupo": "Ombros",
+  "equipamento": "Polia",
+  "movimento": "kenan flap"
+ },
+ {
+  "slug": "cable-lying-triceps-extension",
+  "nome": "Cable Lying Triceps Extension",
+  "grupo": "Tríceps",
+  "equipamento": "Polia",
+  "movimento": "lying triceps extension"
+ },
+ {
+  "slug": "cable-one-arm-tricep-extension",
+  "nome": "Cable One Arm Tricep Extension",
+  "grupo": "Tríceps",
+  "equipamento": "Polia",
+  "movimento": "one arm tricep extension"
+ },
+ {
+  "slug": "cable-preacher-curl",
+  "nome": "Cable Preacher Curl",
+  "grupo": "Bíceps",
+  "equipamento": "Polia",
+  "movimento": "preacher curl"
+ },
+ {
+  "slug": "cable-rear-delt-fly",
+  "nome": "Cable Rear Delt Fly",
+  "grupo": "Ombros",
+  "equipamento": "Polia",
+  "movimento": "rear delt fly"
+ },
+ {
+  "slug": "cable-reverse-crunch",
+  "nome": "Cable Reverse Crunch",
+  "grupo": "Abdômen",
+  "equipamento": "Polia",
+  "movimento": "reverse crunch"
+ },
+ {
+  "slug": "cable-rope-overhead-triceps-extension",
+  "nome": "Cable Rope Overhead Triceps Extension",
+  "grupo": "Tríceps",
+  "equipamento": "Polia",
+  "movimento": "rope overhead triceps extension"
+ },
+ {
+  "slug": "cable-rope-rear-delt-rows",
+  "nome": "Cable Rope Rear-Delt Rows",
+  "grupo": "Ombros",
+  "equipamento": "Polia",
+  "movimento": "rope rear delt rows"
+ },
+ {
+  "slug": "cable-russian-twists",
+  "nome": "Cable Russian Twists",
+  "grupo": "Abdômen",
+  "equipamento": "Polia",
+  "movimento": "russian twists"
+ },
+ {
+  "slug": "cable-seated-crunch",
+  "nome": "Cable Seated Crunch",
+  "grupo": "Abdômen",
+  "equipamento": "Polia",
+  "movimento": "seated crunch"
+ },
+ {
+  "slug": "cable-seated-lateral-raise",
+  "nome": "Cable Seated Lateral Raise",
+  "grupo": "Ombros",
+  "equipamento": "Polia",
+  "movimento": "seated lateral raise"
+ },
+ {
+  "slug": "cable-shoulder-press",
+  "nome": "Cable Shoulder Press",
+  "grupo": "Ombros",
+  "equipamento": "Polia",
+  "movimento": "shoulder press"
+ },
+ {
+  "slug": "cable-shrugs",
+  "nome": "Cable Shrugs",
+  "grupo": "Trapézio",
+  "equipamento": "Polia",
+  "movimento": "shrugs"
+ },
+ {
+  "slug": "cable-wrist-curl",
+  "nome": "Cable Wrist Curl",
+  "grupo": "Antebraço",
+  "equipamento": "Polia",
+  "movimento": "wrist curl"
+ },
+ {
+  "slug": "cable-y-raise",
+  "nome": "Cable Y-Raise",
+  "grupo": "Ombros",
+  "equipamento": "Polia",
+  "movimento": "y raise"
+ },
+ {
+  "slug": "calf-press",
+  "nome": "Calf Press",
+  "grupo": "Panturrilhas",
+  "equipamento": "Máquina",
+  "movimento": "calf press"
+ },
+ {
+  "slug": "calf-press-on-the-leg-press-machine",
+  "nome": "Calf Press On The Leg Press Machine",
+  "grupo": "Panturrilhas",
+  "equipamento": "Máquina",
+  "movimento": "calf press on the leg press"
+ },
+ {
+  "slug": "calf-raise-on-a-dumbbell",
+  "nome": "Calf Raise On A Dumbbell",
+  "grupo": "Panturrilhas",
+  "equipamento": "Halter",
+  "movimento": "calf raise on a"
+ },
+ {
+  "slug": "calf-raises-with-bands",
+  "nome": "Calf Raises - With Bands",
+  "grupo": "Panturrilhas",
+  "equipamento": "Elástico",
+  "movimento": "calf raises"
+ },
+ {
+  "slug": "calf-stretch-elbows-against-wall",
+  "nome": "Calf Stretch Elbows Against Wall",
+  "grupo": "Panturrilhas",
+  "equipamento": "Peso corporal",
+  "movimento": "calf stretch elbows against wall"
+ },
+ {
+  "slug": "calf-stretch-hands-against-wall",
+  "nome": "Calf Stretch Hands Against Wall",
+  "grupo": "Panturrilhas",
+  "equipamento": "Peso corporal",
+  "movimento": "calf stretch hands against wall"
+ },
+ {
+  "slug": "calf-machine-shoulder-shrug",
+  "nome": "Calf-Machine Shoulder Shrug",
+  "grupo": "Trapézio",
+  "equipamento": "Máquina",
+  "movimento": "calf shoulder shrug"
+ },
+ {
+  "slug": "calves-smr",
+  "nome": "Calves-SMR",
+  "grupo": "Panturrilhas",
+  "equipamento": "Outro",
+  "movimento": "calves smr"
+ },
+ {
+  "slug": "car-deadlift",
+  "nome": "Car Deadlift",
+  "grupo": "Pernas",
+  "equipamento": "Outro",
+  "movimento": "car deadlift"
+ },
+ {
+  "slug": "car-drivers",
+  "nome": "Car Drivers",
+  "grupo": "Ombros",
+  "equipamento": "Barra",
+  "movimento": "car drivers"
+ },
+ {
+  "slug": "carioca-quick-step",
+  "nome": "Carioca Quick Step",
+  "grupo": "Pernas",
+  "equipamento": "Peso corporal",
+  "movimento": "carioca quick step"
+ },
+ {
+  "slug": "cat-stretch",
+  "nome": "Cat Stretch",
+  "grupo": "Costas",
+  "equipamento": "Peso corporal",
+  "movimento": "cat stretch"
+ },
+ {
+  "slug": "catch-and-overhead-throw",
+  "nome": "Catch and Overhead Throw",
+  "grupo": "Costas",
+  "equipamento": "Outro",
+  "movimento": "catch and overhead throw"
+ },
+ {
+  "slug": "chain-handle-extension",
+  "nome": "Chain Handle Extension",
+  "grupo": "Tríceps",
+  "equipamento": "Outro",
+  "movimento": "chain handle extension"
+ },
+ {
+  "slug": "chain-press",
+  "nome": "Chain Press",
+  "grupo": "Peito",
+  "equipamento": "Outro",
+  "movimento": "chain press"
+ },
+ {
+  "slug": "chair-leg-extended-stretch",
+  "nome": "Chair Leg Extended Stretch",
+  "grupo": "Pernas",
+  "equipamento": "Outro",
+  "movimento": "chair leg extended stretch"
+ },
+ {
+  "slug": "chair-lower-back-stretch",
+  "nome": "Chair Lower Back Stretch",
+  "grupo": "Costas",
+  "equipamento": "Outro",
+  "movimento": "chair lower back stretch"
+ },
+ {
+  "slug": "chair-squat",
+  "nome": "Chair Squat",
+  "grupo": "Pernas",
+  "equipamento": "Máquina",
+  "movimento": "chair squat"
+ },
+ {
+  "slug": "chair-upper-body-stretch",
+  "nome": "Chair Upper Body Stretch",
+  "grupo": "Ombros",
+  "equipamento": "Outro",
+  "movimento": "chair upper body stretch"
+ },
+ {
+  "slug": "chest-and-front-of-shoulder-stretch",
+  "nome": "Chest And Front Of Shoulder Stretch",
+  "grupo": "Peito",
+  "equipamento": "Outro",
+  "movimento": "chest and front of shoulder stretch"
+ },
+ {
+  "slug": "chest-push-multiple-response",
+  "nome": "Chest Push (multiple response)",
+  "grupo": "Peito",
+  "equipamento": "Outro",
+  "movimento": "chest push multiple response"
+ },
+ {
+  "slug": "chest-push-single-response",
+  "nome": "Chest Push (single response)",
+  "grupo": "Peito",
+  "equipamento": "Outro",
+  "movimento": "chest push single response"
+ },
+ {
+  "slug": "chest-push-from-3-point-stance",
+  "nome": "Chest Push from 3 point stance",
+  "grupo": "Peito",
+  "equipamento": "Outro",
+  "movimento": "chest push from 3 point stance"
+ },
+ {
+  "slug": "chest-push-with-run-release",
+  "nome": "Chest Push with Run Release",
+  "grupo": "Peito",
+  "equipamento": "Outro",
+  "movimento": "chest push with run release"
+ },
+ {
+  "slug": "chest-stretch-on-stability-ball",
+  "nome": "Chest Stretch on Stability Ball",
+  "grupo": "Peito",
+  "equipamento": "Outro",
+  "movimento": "chest stretch on stability ball"
+ },
+ {
+  "slug": "child-s-pose",
+  "nome": "Child's Pose",
+  "grupo": "Costas",
+  "equipamento": "Peso corporal",
+  "movimento": "child s pose"
+ },
+ {
+  "slug": "chin-to-chest-stretch",
+  "nome": "Chin To Chest Stretch",
+  "grupo": "Outro",
+  "equipamento": "Peso corporal",
+  "movimento": "chin to chest stretch"
+ },
+ {
+  "slug": "chin-up",
+  "nome": "Chin-Up",
+  "grupo": "Costas",
+  "equipamento": "Peso corporal",
+  "movimento": "chin up"
+ },
+ {
+  "slug": "circus-bell",
+  "nome": "Circus Bell",
+  "grupo": "Ombros",
+  "equipamento": "Outro",
+  "movimento": "circus bell"
+ },
+ {
+  "slug": "clean",
+  "nome": "Clean",
+  "grupo": "Pernas",
+  "equipamento": "Barra",
+  "movimento": "clean"
+ },
+ {
+  "slug": "clean-and-jerk",
+  "nome": "Clean and Jerk",
+  "grupo": "Ombros",
+  "equipamento": "Barra",
+  "movimento": "clean and jerk"
+ },
+ {
+  "slug": "clean-and-press",
+  "nome": "Clean and Press",
+  "grupo": "Ombros",
+  "equipamento": "Barra",
+  "movimento": "clean and press"
+ },
+ {
+  "slug": "clean-deadlift",
+  "nome": "Clean Deadlift",
+  "grupo": "Pernas",
+  "equipamento": "Barra",
+  "movimento": "clean deadlift"
+ },
+ {
+  "slug": "clean-from-blocks",
+  "nome": "Clean from Blocks",
+  "grupo": "Pernas",
+  "equipamento": "Barra",
+  "movimento": "clean from blocks"
+ },
+ {
+  "slug": "clean-pull",
+  "nome": "Clean Pull",
+  "grupo": "Pernas",
+  "equipamento": "Barra",
+  "movimento": "clean pull"
+ },
+ {
+  "slug": "clean-shrug",
+  "nome": "Clean Shrug",
+  "grupo": "Trapézio",
+  "equipamento": "Barra",
+  "movimento": "clean shrug"
+ },
+ {
+  "slug": "clock-push-up",
+  "nome": "Clock Push-Up",
+  "grupo": "Peito",
+  "equipamento": "Peso corporal",
+  "movimento": "clock push up"
+ },
+ {
+  "slug": "close-grip-barbell-bench-press",
+  "nome": "Close-Grip Barbell Bench Press",
+  "grupo": "Tríceps",
+  "equipamento": "Barra",
+  "movimento": "close grip bench press"
+ },
+ {
+  "slug": "close-grip-dumbbell-press",
+  "nome": "Close-Grip Dumbbell Press",
+  "grupo": "Tríceps",
+  "equipamento": "Halter",
+  "movimento": "close grip press"
+ },
+ {
+  "slug": "close-grip-ez-bar-curl",
+  "nome": "Close-Grip EZ Bar Curl",
+  "grupo": "Bíceps",
+  "equipamento": "Barra",
+  "movimento": "close grip curl"
+ },
+ {
+  "slug": "close-grip-ez-bar-curl-with-band",
+  "nome": "Close-Grip EZ-Bar Curl with Band",
+  "grupo": "Bíceps",
+  "equipamento": "Barra",
+  "movimento": "close grip curl"
+ },
+ {
+  "slug": "close-grip-ez-bar-press",
+  "nome": "Close-Grip EZ-Bar Press",
+  "grupo": "Tríceps",
+  "equipamento": "Barra",
+  "movimento": "close grip press"
+ },
+ {
+  "slug": "close-grip-front-lat-pulldown",
+  "nome": "Close-Grip Front Lat Pulldown",
+  "grupo": "Costas",
+  "equipamento": "Polia",
+  "movimento": "close grip front lat pulldown"
+ },
+ {
+  "slug": "close-grip-push-up-off-of-a-dumbbell",
+  "nome": "Close-Grip Push-Up off of a Dumbbell",
+  "grupo": "Tríceps",
+  "equipamento": "Peso corporal",
+  "movimento": "close grip push up off of a"
+ },
+ {
+  "slug": "close-grip-standing-barbell-curl",
+  "nome": "Close-Grip Standing Barbell Curl",
+  "grupo": "Bíceps",
+  "equipamento": "Barra",
+  "movimento": "close grip standing curl"
+ },
+ {
+  "slug": "cocoons",
+  "nome": "Cocoons",
+  "grupo": "Abdômen",
+  "equipamento": "Peso corporal",
+  "movimento": "cocoons"
+ },
+ {
+  "slug": "conan-s-wheel",
+  "nome": "Conan's Wheel",
+  "grupo": "Pernas",
+  "equipamento": "Outro",
+  "movimento": "conan s wheel"
+ },
+ {
+  "slug": "concentration-curls",
+  "nome": "Concentration Curls",
+  "grupo": "Bíceps",
+  "equipamento": "Halter",
+  "movimento": "concentration curls"
+ },
+ {
+  "slug": "copenhagen-plank",
+  "nome": "Copenhagen Plank",
+  "grupo": "Pernas",
+  "equipamento": "Peso corporal",
+  "movimento": "copenhagen plank"
+ },
+ {
+  "slug": "cossack-squat",
+  "nome": "Cossack Squat",
+  "grupo": "Pernas",
+  "equipamento": "Peso corporal",
+  "movimento": "cossack squat"
+ },
+ {
+  "slug": "cross-body-hammer-curl",
+  "nome": "Cross Body Hammer Curl",
+  "grupo": "Bíceps",
+  "equipamento": "Halter",
+  "movimento": "cross body hammer curl"
+ },
+ {
+  "slug": "cross-over-with-bands",
+  "nome": "Cross Over - With Bands",
+  "grupo": "Peito",
+  "equipamento": "Elástico",
+  "movimento": "cross over"
+ },
+ {
+  "slug": "cross-body-crunch",
+  "nome": "Cross-Body Crunch",
+  "grupo": "Abdômen",
+  "equipamento": "Peso corporal",
+  "movimento": "cross body crunch"
+ },
+ {
+  "slug": "crucifix",
+  "nome": "Crucifix",
+  "grupo": "Ombros",
+  "equipamento": "Outro",
+  "movimento": "crucifix"
+ },
+ {
+  "slug": "crunch-hands-overhead",
+  "nome": "Crunch - Hands Overhead",
+  "grupo": "Abdômen",
+  "equipamento": "Peso corporal",
+  "movimento": "crunch hands overhead"
+ },
+ {
+  "slug": "crunch-legs-on-exercise-ball",
+  "nome": "Crunch - Legs On Exercise Ball",
+  "grupo": "Abdômen",
+  "equipamento": "Outro",
+  "movimento": "crunch legs on exercise ball"
+ },
+ {
+  "slug": "crunches",
+  "nome": "Crunches",
+  "grupo": "Abdômen",
+  "equipamento": "Peso corporal",
+  "movimento": "crunches"
+ },
+ {
+  "slug": "cuban-press",
+  "nome": "Cuban Press",
+  "grupo": "Ombros",
+  "equipamento": "Halter",
+  "movimento": "cuban press"
+ },
+ {
+  "slug": "dead-bug",
+  "nome": "Dead Bug",
+  "grupo": "Abdômen",
+  "equipamento": "Peso corporal",
+  "movimento": "dead bug"
+ },
+ {
+  "slug": "dead-hang",
+  "nome": "Dead Hang",
+  "grupo": "Antebraço",
+  "equipamento": "Peso corporal",
+  "movimento": "dead hang"
+ },
+ {
+  "slug": "deadlift-with-bands",
+  "nome": "Deadlift with Bands",
+  "grupo": "Costas",
+  "equipamento": "Barra",
+  "movimento": "deadlift"
+ },
+ {
+  "slug": "deadlift-with-chains",
+  "nome": "Deadlift with Chains",
+  "grupo": "Costas",
+  "equipamento": "Barra",
+  "movimento": "deadlift with chains"
+ },
+ {
+  "slug": "decline-barbell-bench-press",
+  "nome": "Decline Barbell Bench Press",
+  "grupo": "Peito",
+  "equipamento": "Barra",
+  "movimento": "decline bench press"
+ },
+ {
+  "slug": "decline-close-grip-bench-to-skull-crusher",
+  "nome": "Decline Close-Grip Bench To Skull Crusher",
+  "grupo": "Tríceps",
+  "equipamento": "Barra",
+  "movimento": "decline close grip bench to skull crusher"
+ },
+ {
+  "slug": "decline-crunch",
+  "nome": "Decline Crunch",
+  "grupo": "Abdômen",
+  "equipamento": "Peso corporal",
+  "movimento": "decline crunch"
+ },
+ {
+  "slug": "decline-dumbbell-bench-press",
+  "nome": "Decline Dumbbell Bench Press",
+  "grupo": "Peito",
+  "equipamento": "Halter",
+  "movimento": "decline bench press"
+ },
+ {
+  "slug": "decline-dumbbell-flyes",
+  "nome": "Decline Dumbbell Flyes",
+  "grupo": "Peito",
+  "equipamento": "Halter",
+  "movimento": "decline flyes"
+ },
+ {
+  "slug": "decline-dumbbell-triceps-extension",
+  "nome": "Decline Dumbbell Triceps Extension",
+  "grupo": "Tríceps",
+  "equipamento": "Halter",
+  "movimento": "decline triceps extension"
+ },
+ {
+  "slug": "decline-ez-bar-triceps-extension",
+  "nome": "Decline EZ Bar Triceps Extension",
+  "grupo": "Tríceps",
+  "equipamento": "Barra",
+  "movimento": "decline triceps extension"
+ },
+ {
+  "slug": "decline-oblique-crunch",
+  "nome": "Decline Oblique Crunch",
+  "grupo": "Abdômen",
+  "equipamento": "Peso corporal",
+  "movimento": "decline oblique crunch"
+ },
+ {
+  "slug": "decline-push-up",
+  "nome": "Decline Push-Up",
+  "grupo": "Peito",
+  "equipamento": "Peso corporal",
+  "movimento": "decline push up"
+ },
+ {
+  "slug": "decline-reverse-crunch",
+  "nome": "Decline Reverse Crunch",
+  "grupo": "Abdômen",
+  "equipamento": "Peso corporal",
+  "movimento": "decline reverse crunch"
+ },
+ {
+  "slug": "decline-smith-press",
+  "nome": "Decline Smith Press",
+  "grupo": "Peito",
+  "equipamento": "Smith",
+  "movimento": "decline press"
+ },
+ {
+  "slug": "deficit-deadlift",
+  "nome": "Deficit Deadlift",
+  "grupo": "Costas",
+  "equipamento": "Barra",
+  "movimento": "deficit deadlift"
+ },
+ {
+  "slug": "depth-jump-leap",
+  "nome": "Depth Jump Leap",
+  "grupo": "Pernas",
+  "equipamento": "Outro",
+  "movimento": "depth jump leap"
+ },
+ {
+  "slug": "dip-machine",
+  "nome": "Dip Machine",
+  "grupo": "Tríceps",
+  "equipamento": "Máquina",
+  "movimento": "dip"
+ },
+ {
+  "slug": "dips-chest-version",
+  "nome": "Dips - Chest Version",
+  "grupo": "Peito",
+  "equipamento": "Outro",
+  "movimento": "dips chest version"
+ },
+ {
+  "slug": "dips-triceps-version",
+  "nome": "Dips - Triceps Version",
+  "grupo": "Tríceps",
+  "equipamento": "Peso corporal",
+  "movimento": "dips triceps version"
+ },
+ {
+  "slug": "donkey-calf-raises",
+  "nome": "Donkey Calf Raises",
+  "grupo": "Panturrilhas",
+  "equipamento": "Outro",
+  "movimento": "donkey calf raises"
+ },
+ {
+  "slug": "double-kettlebell-alternating-hang-clean",
+  "nome": "Double Kettlebell Alternating Hang Clean",
+  "grupo": "Pernas",
+  "equipamento": "Kettlebell",
+  "movimento": "double alternating hang clean"
+ },
+ {
+  "slug": "double-kettlebell-jerk",
+  "nome": "Double Kettlebell Jerk",
+  "grupo": "Ombros",
+  "equipamento": "Kettlebell",
+  "movimento": "double jerk"
+ },
+ {
+  "slug": "double-kettlebell-push-press",
+  "nome": "Double Kettlebell Push Press",
+  "grupo": "Ombros",
+  "equipamento": "Kettlebell",
+  "movimento": "double push press"
+ },
+ {
+  "slug": "double-kettlebell-snatch",
+  "nome": "Double Kettlebell Snatch",
+  "grupo": "Ombros",
+  "equipamento": "Kettlebell",
+  "movimento": "double snatch"
+ },
+ {
+  "slug": "double-kettlebell-windmill",
+  "nome": "Double Kettlebell Windmill",
+  "grupo": "Abdômen",
+  "equipamento": "Kettlebell",
+  "movimento": "double windmill"
+ },
+ {
+  "slug": "double-leg-butt-kick",
+  "nome": "Double Leg Butt Kick",
+  "grupo": "Pernas",
+  "equipamento": "Peso corporal",
+  "movimento": "double leg butt kick"
+ },
+ {
+  "slug": "downward-facing-balance",
+  "nome": "Downward Facing Balance",
+  "grupo": "Glúteos",
+  "equipamento": "Outro",
+  "movimento": "downward facing balance"
+ },
+ {
+  "slug": "drag-curl",
+  "nome": "Drag Curl",
+  "grupo": "Bíceps",
+  "equipamento": "Barra",
+  "movimento": "drag curl"
+ },
+ {
+  "slug": "dragon-flag",
+  "nome": "Dragon Flag",
+  "grupo": "Abdômen",
+  "equipamento": "Peso corporal",
+  "movimento": "dragon flag"
+ },
+ {
+  "slug": "drop-push",
+  "nome": "Drop Push",
+  "grupo": "Peito",
+  "equipamento": "Outro",
+  "movimento": "drop push"
+ },
+ {
+  "slug": "dumbbell-alternate-bicep-curl",
+  "nome": "Dumbbell Alternate Bicep Curl",
+  "grupo": "Bíceps",
+  "equipamento": "Halter",
+  "movimento": "alternate bicep curl"
+ },
+ {
+  "slug": "dumbbell-b-stance-romanian-deadlift",
+  "nome": "Dumbbell B-Stance Romanian Deadlift",
+  "grupo": "Glúteos",
+  "equipamento": "Halter",
+  "movimento": "b stance romanian deadlift"
+ },
+ {
+  "slug": "dumbbell-bench-press",
+  "nome": "Dumbbell Bench Press",
+  "grupo": "Peito",
+  "equipamento": "Halter",
+  "movimento": "bench press"
+ },
+ {
+  "slug": "dumbbell-bench-press-with-neutral-grip",
+  "nome": "Dumbbell Bench Press with Neutral Grip",
+  "grupo": "Peito",
+  "equipamento": "Halter",
+  "movimento": "bench press with neutral grip"
+ },
+ {
+  "slug": "dumbbell-bicep-curl",
+  "nome": "Dumbbell Bicep Curl",
+  "grupo": "Bíceps",
+  "equipamento": "Halter",
+  "movimento": "bicep curl"
+ },
+ {
+  "slug": "dumbbell-bulgarian-split-squat",
+  "nome": "Dumbbell Bulgarian Split Squat",
+  "grupo": "Pernas",
+  "equipamento": "Halter",
+  "movimento": "bulgarian split squat"
+ },
+ {
+  "slug": "dumbbell-chest-supported-row",
+  "nome": "Dumbbell Chest-Supported Row",
+  "grupo": "Costas",
+  "equipamento": "Halter",
+  "movimento": "chest supported row"
+ },
+ {
+  "slug": "dumbbell-clean",
+  "nome": "Dumbbell Clean",
+  "grupo": "Pernas",
+  "equipamento": "Halter",
+  "movimento": "clean"
+ },
+ {
+  "slug": "dumbbell-drag-curl",
+  "nome": "Dumbbell Drag Curl",
+  "grupo": "Bíceps",
+  "equipamento": "Halter",
+  "movimento": "drag curl"
+ },
+ {
+  "slug": "dumbbell-floor-press",
+  "nome": "Dumbbell Floor Press",
+  "grupo": "Tríceps",
+  "equipamento": "Halter",
+  "movimento": "floor press"
+ },
+ {
+  "slug": "dumbbell-flyes",
+  "nome": "Dumbbell Flyes",
+  "grupo": "Peito",
+  "equipamento": "Halter",
+  "movimento": "flyes"
+ },
+ {
+  "slug": "dumbbell-helms-row",
+  "nome": "Dumbbell Helms Row",
+  "grupo": "Costas",
+  "equipamento": "Halter",
+  "movimento": "helms row"
+ },
+ {
+  "slug": "dumbbell-hip-thrust",
+  "nome": "Dumbbell Hip Thrust",
+  "grupo": "Glúteos",
+  "equipamento": "Halter",
+  "movimento": "hip thrust"
+ },
+ {
+  "slug": "dumbbell-incline-row",
+  "nome": "Dumbbell Incline Row",
+  "grupo": "Costas",
+  "equipamento": "Halter",
+  "movimento": "incline row"
+ },
+ {
+  "slug": "dumbbell-incline-shoulder-raise",
+  "nome": "Dumbbell Incline Shoulder Raise",
+  "grupo": "Ombros",
+  "equipamento": "Halter",
+  "movimento": "incline shoulder raise"
+ },
+ {
+  "slug": "dumbbell-jefferson-curl",
+  "nome": "Dumbbell Jefferson Curl",
+  "grupo": "Costas",
+  "equipamento": "Halter",
+  "movimento": "jefferson curl"
+ },
+ {
+  "slug": "dumbbell-kelso-shrug",
+  "nome": "Dumbbell Kelso Shrug",
+  "grupo": "Trapézio",
+  "equipamento": "Halter",
+  "movimento": "kelso shrug"
+ },
+ {
+  "slug": "dumbbell-kenan-flap",
+  "nome": "Dumbbell Kenan Flap",
+  "grupo": "Ombros",
+  "equipamento": "Halter",
+  "movimento": "kenan flap"
+ },
+ {
+  "slug": "dumbbell-kroc-row",
+  "nome": "Dumbbell Kroc Row",
+  "grupo": "Costas",
+  "equipamento": "Halter",
+  "movimento": "kroc row"
+ },
+ {
+  "slug": "dumbbell-larsen-press",
+  "nome": "Dumbbell Larsen Press",
+  "grupo": "Peito",
+  "equipamento": "Halter",
+  "movimento": "larsen press"
+ },
+ {
+  "slug": "dumbbell-lu-raise",
+  "nome": "Dumbbell Lu Raise",
+  "grupo": "Ombros",
+  "equipamento": "Halter",
+  "movimento": "lu raise"
+ },
+ {
+  "slug": "dumbbell-lunges",
+  "nome": "Dumbbell Lunges",
+  "grupo": "Pernas",
+  "equipamento": "Halter",
+  "movimento": "lunges"
+ },
+ {
+  "slug": "dumbbell-lying-one-arm-rear-lateral-raise",
+  "nome": "Dumbbell Lying One-Arm Rear Lateral Raise",
+  "grupo": "Ombros",
+  "equipamento": "Halter",
+  "movimento": "lying one arm rear lateral raise"
+ },
+ {
+  "slug": "dumbbell-lying-pronation",
+  "nome": "Dumbbell Lying Pronation",
+  "grupo": "Antebraço",
+  "equipamento": "Halter",
+  "movimento": "lying pronation"
+ },
+ {
+  "slug": "dumbbell-lying-rear-lateral-raise",
+  "nome": "Dumbbell Lying Rear Lateral Raise",
+  "grupo": "Ombros",
+  "equipamento": "Halter",
+  "movimento": "lying rear lateral raise"
+ },
+ {
+  "slug": "dumbbell-lying-supination",
+  "nome": "Dumbbell Lying Supination",
+  "grupo": "Antebraço",
+  "equipamento": "Halter",
+  "movimento": "lying supination"
+ },
+ {
+  "slug": "dumbbell-one-arm-shoulder-press",
+  "nome": "Dumbbell One-Arm Shoulder Press",
+  "grupo": "Ombros",
+  "equipamento": "Halter",
+  "movimento": "one arm shoulder press"
+ },
+ {
+  "slug": "dumbbell-one-arm-triceps-extension",
+  "nome": "Dumbbell One-Arm Triceps Extension",
+  "grupo": "Tríceps",
+  "equipamento": "Halter",
+  "movimento": "one arm triceps extension"
+ },
+ {
+  "slug": "dumbbell-one-arm-upright-row",
+  "nome": "Dumbbell One-Arm Upright Row",
+  "grupo": "Ombros",
+  "equipamento": "Halter",
+  "movimento": "one arm upright row"
+ },
+ {
+  "slug": "dumbbell-prone-incline-curl",
+  "nome": "Dumbbell Prone Incline Curl",
+  "grupo": "Bíceps",
+  "equipamento": "Halter",
+  "movimento": "prone incline curl"
+ },
+ {
+  "slug": "dumbbell-raise",
+  "nome": "Dumbbell Raise",
+  "grupo": "Ombros",
+  "equipamento": "Halter",
+  "movimento": "raise"
+ },
+ {
+  "slug": "dumbbell-rear-lunge",
+  "nome": "Dumbbell Rear Lunge",
+  "grupo": "Pernas",
+  "equipamento": "Halter",
+  "movimento": "rear lunge"
+ },
+ {
+  "slug": "dumbbell-scaption",
+  "nome": "Dumbbell Scaption",
+  "grupo": "Ombros",
+  "equipamento": "Halter",
+  "movimento": "scaption"
+ },
+ {
+  "slug": "dumbbell-seal-row",
+  "nome": "Dumbbell Seal Row",
+  "grupo": "Costas",
+  "equipamento": "Halter",
+  "movimento": "seal row"
+ },
+ {
+  "slug": "dumbbell-seated-box-jump",
+  "nome": "Dumbbell Seated Box Jump",
+  "grupo": "Pernas",
+  "equipamento": "Halter",
+  "movimento": "seated box jump"
+ },
+ {
+  "slug": "dumbbell-seated-one-leg-calf-raise",
+  "nome": "Dumbbell Seated One-Leg Calf Raise",
+  "grupo": "Panturrilhas",
+  "equipamento": "Halter",
+  "movimento": "seated one leg calf raise"
+ },
+ {
+  "slug": "dumbbell-shoulder-press",
+  "nome": "Dumbbell Shoulder Press",
+  "grupo": "Ombros",
+  "equipamento": "Halter",
+  "movimento": "shoulder press"
+ },
+ {
+  "slug": "dumbbell-shrug",
+  "nome": "Dumbbell Shrug",
+  "grupo": "Trapézio",
+  "equipamento": "Halter",
+  "movimento": "shrug"
+ },
+ {
+  "slug": "dumbbell-side-bend",
+  "nome": "Dumbbell Side Bend",
+  "grupo": "Abdômen",
+  "equipamento": "Halter",
+  "movimento": "side bend"
+ },
+ {
+  "slug": "dumbbell-spider-curl",
+  "nome": "Dumbbell Spider Curl",
+  "grupo": "Bíceps",
+  "equipamento": "Halter",
+  "movimento": "spider curl"
+ },
+ {
+  "slug": "dumbbell-squat",
+  "nome": "Dumbbell Squat",
+  "grupo": "Pernas",
+  "equipamento": "Halter",
+  "movimento": "squat"
+ },
+ {
+  "slug": "dumbbell-squat-to-a-bench",
+  "nome": "Dumbbell Squat To A Bench",
+  "grupo": "Pernas",
+  "equipamento": "Halter",
+  "movimento": "squat to a bench"
+ },
+ {
+  "slug": "dumbbell-squeeze-press",
+  "nome": "Dumbbell Squeeze Press",
+  "grupo": "Peito",
+  "equipamento": "Halter",
+  "movimento": "squeeze press"
+ },
+ {
+  "slug": "dumbbell-step-ups",
+  "nome": "Dumbbell Step Ups",
+  "grupo": "Pernas",
+  "equipamento": "Halter",
+  "movimento": "step ups"
+ },
+ {
+  "slug": "dumbbell-tricep-extension-pronated-grip",
+  "nome": "Dumbbell Tricep Extension -Pronated Grip",
+  "grupo": "Tríceps",
+  "equipamento": "Halter",
+  "movimento": "tricep extension pronated grip"
+ },
+ {
+  "slug": "dumbbell-y-raise",
+  "nome": "Dumbbell Y-Raise",
+  "grupo": "Ombros",
+  "equipamento": "Halter",
+  "movimento": "y raise"
+ },
+ {
+  "slug": "dumbbell-z-press",
+  "nome": "Dumbbell Z Press",
+  "grupo": "Ombros",
+  "equipamento": "Halter",
+  "movimento": "z press"
+ },
+ {
+  "slug": "dynamic-back-stretch",
+  "nome": "Dynamic Back Stretch",
+  "grupo": "Costas",
+  "equipamento": "Peso corporal",
+  "movimento": "dynamic back stretch"
+ },
+ {
+  "slug": "dynamic-chest-stretch",
+  "nome": "Dynamic Chest Stretch",
+  "grupo": "Peito",
+  "equipamento": "Peso corporal",
+  "movimento": "dynamic chest stretch"
+ },
+ {
+  "slug": "elbow-circles",
+  "nome": "Elbow Circles",
+  "grupo": "Ombros",
+  "equipamento": "Peso corporal",
+  "movimento": "elbow circles"
+ },
+ {
+  "slug": "elbow-to-knee",
+  "nome": "Elbow to Knee",
+  "grupo": "Abdômen",
+  "equipamento": "Peso corporal",
+  "movimento": "elbow to knee"
+ },
+ {
+  "slug": "elbows-back",
+  "nome": "Elbows Back",
+  "grupo": "Peito",
+  "equipamento": "Peso corporal",
+  "movimento": "elbows back"
+ },
+ {
+  "slug": "elevated-back-lunge",
+  "nome": "Elevated Back Lunge",
+  "grupo": "Pernas",
+  "equipamento": "Barra",
+  "movimento": "elevated back lunge"
+ },
+ {
+  "slug": "elevated-cable-rows",
+  "nome": "Elevated Cable Rows",
+  "grupo": "Costas",
+  "equipamento": "Polia",
+  "movimento": "elevated rows"
+ },
+ {
+  "slug": "elliptical-trainer",
+  "nome": "Elliptical Trainer",
+  "grupo": "Cardio",
+  "equipamento": "Máquina",
+  "movimento": "elliptical trainer"
+ },
+ {
+  "slug": "exercise-ball-crunch",
+  "nome": "Exercise Ball Crunch",
+  "grupo": "Abdômen",
+  "equipamento": "Outro",
+  "movimento": "exercise ball crunch"
+ },
+ {
+  "slug": "exercise-ball-pull-in",
+  "nome": "Exercise Ball Pull-In",
+  "grupo": "Abdômen",
+  "equipamento": "Outro",
+  "movimento": "exercise ball pull in"
+ },
+ {
+  "slug": "extended-range-one-arm-kettlebell-floor-press",
+  "nome": "Extended Range One-Arm Kettlebell Floor Press",
+  "grupo": "Peito",
+  "equipamento": "Kettlebell",
+  "movimento": "extended range one arm floor press"
+ },
+ {
+  "slug": "external-rotation",
+  "nome": "External Rotation",
+  "grupo": "Ombros",
+  "equipamento": "Halter",
+  "movimento": "external rotation"
+ },
+ {
+  "slug": "external-rotation-with-band",
+  "nome": "External Rotation with Band",
+  "grupo": "Ombros",
+  "equipamento": "Elástico",
+  "movimento": "external rotation"
+ },
+ {
+  "slug": "external-rotation-with-cable",
+  "nome": "External Rotation with Cable",
+  "grupo": "Ombros",
+  "equipamento": "Polia",
+  "movimento": "external rotation"
+ },
+ {
+  "slug": "ez-bar-curl",
+  "nome": "EZ-Bar Curl",
+  "grupo": "Bíceps",
+  "equipamento": "Barra",
+  "movimento": "curl"
+ },
+ {
+  "slug": "ez-bar-skullcrusher",
+  "nome": "EZ-Bar Skullcrusher",
+  "grupo": "Tríceps",
+  "equipamento": "Barra",
+  "movimento": "skullcrusher"
+ },
+ {
+  "slug": "face-pull",
+  "nome": "Face Pull",
+  "grupo": "Ombros",
+  "equipamento": "Polia",
+  "movimento": "face pull"
+ },
+ {
+  "slug": "fan-bike",
+  "nome": "Fan Bike",
+  "grupo": "Cardio",
+  "equipamento": "Máquina",
+  "movimento": "fan bike"
+ },
+ {
+  "slug": "farmer-s-walk",
+  "nome": "Farmer's Walk",
+  "grupo": "Antebraço",
+  "equipamento": "Outro",
+  "movimento": "farmer s walk"
+ },
+ {
+  "slug": "fast-skipping",
+  "nome": "Fast Skipping",
+  "grupo": "Pernas",
+  "equipamento": "Peso corporal",
+  "movimento": "fast skipping"
+ },
+ {
+  "slug": "finger-curls",
+  "nome": "Finger Curls",
+  "grupo": "Antebraço",
+  "equipamento": "Barra",
+  "movimento": "finger curls"
+ },
+ {
+  "slug": "flat-bench-cable-flyes",
+  "nome": "Flat Bench Cable Flyes",
+  "grupo": "Peito",
+  "equipamento": "Polia",
+  "movimento": "flat bench flyes"
+ },
+ {
+  "slug": "flat-bench-leg-pull-in",
+  "nome": "Flat Bench Leg Pull-In",
+  "grupo": "Abdômen",
+  "equipamento": "Peso corporal",
+  "movimento": "flat bench leg pull in"
+ },
+ {
+  "slug": "flat-bench-lying-leg-raise",
+  "nome": "Flat Bench Lying Leg Raise",
+  "grupo": "Abdômen",
+  "equipamento": "Peso corporal",
+  "movimento": "flat bench lying leg raise"
+ },
+ {
+  "slug": "flexor-incline-dumbbell-curls",
+  "nome": "Flexor Incline Dumbbell Curls",
+  "grupo": "Bíceps",
+  "equipamento": "Halter",
+  "movimento": "flexor incline curls"
+ },
+ {
+  "slug": "floor-glute-ham-raise",
+  "nome": "Floor Glute-Ham Raise",
+  "grupo": "Pernas",
+  "equipamento": "Peso corporal",
+  "movimento": "floor glute ham raise"
+ },
+ {
+  "slug": "floor-press",
+  "nome": "Floor Press",
+  "grupo": "Tríceps",
+  "equipamento": "Barra",
+  "movimento": "floor press"
+ },
+ {
+  "slug": "floor-press-with-chains",
+  "nome": "Floor Press with Chains",
+  "grupo": "Tríceps",
+  "equipamento": "Barra",
+  "movimento": "floor press with chains"
+ },
+ {
+  "slug": "flutter-kicks",
+  "nome": "Flutter Kicks",
+  "grupo": "Glúteos",
+  "equipamento": "Peso corporal",
+  "movimento": "flutter kicks"
+ },
+ {
+  "slug": "foot-smr",
+  "nome": "Foot-SMR",
+  "grupo": "Panturrilhas",
+  "equipamento": "Outro",
+  "movimento": "foot smr"
+ },
+ {
+  "slug": "forward-drag-with-press",
+  "nome": "Forward Drag with Press",
+  "grupo": "Peito",
+  "equipamento": "Outro",
+  "movimento": "forward drag with press"
+ },
+ {
+  "slug": "frankenstein-squat",
+  "nome": "Frankenstein Squat",
+  "grupo": "Pernas",
+  "equipamento": "Barra",
+  "movimento": "frankenstein squat"
+ },
+ {
+  "slug": "freehand-jump-squat",
+  "nome": "Freehand Jump Squat",
+  "grupo": "Pernas",
+  "equipamento": "Peso corporal",
+  "movimento": "freehand jump squat"
+ },
+ {
+  "slug": "frog-hops",
+  "nome": "Frog Hops",
+  "grupo": "Pernas",
+  "equipamento": "Peso corporal",
+  "movimento": "frog hops"
+ },
+ {
+  "slug": "frog-sit-ups",
+  "nome": "Frog Sit-Ups",
+  "grupo": "Abdômen",
+  "equipamento": "Peso corporal",
+  "movimento": "frog sit ups"
+ },
+ {
+  "slug": "front-barbell-squat",
+  "nome": "Front Barbell Squat",
+  "grupo": "Pernas",
+  "equipamento": "Barra",
+  "movimento": "front squat"
+ },
+ {
+  "slug": "front-barbell-squat-to-a-bench",
+  "nome": "Front Barbell Squat To A Bench",
+  "grupo": "Pernas",
+  "equipamento": "Barra",
+  "movimento": "front squat to a bench"
+ },
+ {
+  "slug": "front-box-jump",
+  "nome": "Front Box Jump",
+  "grupo": "Pernas",
+  "equipamento": "Outro",
+  "movimento": "front box jump"
+ },
+ {
+  "slug": "front-cable-raise",
+  "nome": "Front Cable Raise",
+  "grupo": "Ombros",
+  "equipamento": "Polia",
+  "movimento": "front raise"
+ },
+ {
+  "slug": "front-cone-hops-or-hurdle-hops",
+  "nome": "Front Cone Hops (or hurdle hops)",
+  "grupo": "Pernas",
+  "equipamento": "Outro",
+  "movimento": "front cone hops or hurdle hops"
+ },
+ {
+  "slug": "front-dumbbell-raise",
+  "nome": "Front Dumbbell Raise",
+  "grupo": "Ombros",
+  "equipamento": "Halter",
+  "movimento": "front raise"
+ },
+ {
+  "slug": "front-incline-dumbbell-raise",
+  "nome": "Front Incline Dumbbell Raise",
+  "grupo": "Ombros",
+  "equipamento": "Halter",
+  "movimento": "front incline raise"
+ },
+ {
+  "slug": "front-leg-raises",
+  "nome": "Front Leg Raises",
+  "grupo": "Pernas",
+  "equipamento": "Peso corporal",
+  "movimento": "front leg raises"
+ },
+ {
+  "slug": "front-plate-raise",
+  "nome": "Front Plate Raise",
+  "grupo": "Ombros",
+  "equipamento": "Outro",
+  "movimento": "front plate raise"
+ },
+ {
+  "slug": "front-raise-and-pullover",
+  "nome": "Front Raise And Pullover",
+  "grupo": "Peito",
+  "equipamento": "Barra",
+  "movimento": "front raise and pullover"
+ },
+ {
+  "slug": "front-squat-clean-grip",
+  "nome": "Front Squat (Clean Grip)",
+  "grupo": "Pernas",
+  "equipamento": "Barra",
+  "movimento": "front squat clean grip"
+ },
+ {
+  "slug": "front-squats-with-two-kettlebells",
+  "nome": "Front Squats With Two Kettlebells",
+  "grupo": "Pernas",
+  "equipamento": "Kettlebell",
+  "movimento": "front squats with two"
+ },
+ {
+  "slug": "front-two-dumbbell-raise",
+  "nome": "Front Two-Dumbbell Raise",
+  "grupo": "Ombros",
+  "equipamento": "Halter",
+  "movimento": "front two raise"
+ },
+ {
+  "slug": "full-range-of-motion-lat-pulldown",
+  "nome": "Full Range-Of-Motion Lat Pulldown",
+  "grupo": "Costas",
+  "equipamento": "Polia",
+  "movimento": "full range of motion lat pulldown"
+ },
+ {
+  "slug": "gironda-sternum-chins",
+  "nome": "Gironda Sternum Chins",
+  "grupo": "Costas",
+  "equipamento": "Outro",
+  "movimento": "gironda sternum chins"
+ },
+ {
+  "slug": "glute-ham-raise",
+  "nome": "Glute Ham Raise",
+  "grupo": "Pernas",
+  "equipamento": "Máquina",
+  "movimento": "glute ham raise"
+ },
+ {
+  "slug": "glute-kickback",
+  "nome": "Glute Kickback",
+  "grupo": "Glúteos",
+  "equipamento": "Peso corporal",
+  "movimento": "glute kickback"
+ },
+ {
+  "slug": "goblet-squat",
+  "nome": "Goblet Squat",
+  "grupo": "Pernas",
+  "equipamento": "Kettlebell",
+  "movimento": "goblet squat"
+ },
+ {
+  "slug": "good-morning",
+  "nome": "Good Morning",
+  "grupo": "Pernas",
+  "equipamento": "Barra",
+  "movimento": "good morning"
+ },
+ {
+  "slug": "good-morning-off-pins",
+  "nome": "Good Morning off Pins",
+  "grupo": "Pernas",
+  "equipamento": "Barra",
+  "movimento": "good morning off pins"
+ },
+ {
+  "slug": "gorilla-chin-crunch",
+  "nome": "Gorilla Chin/Crunch",
+  "grupo": "Abdômen",
+  "equipamento": "Peso corporal",
+  "movimento": "gorilla chin crunch"
+ },
+ {
+  "slug": "groin-and-back-stretch",
+  "nome": "Groin and Back Stretch",
+  "grupo": "Pernas",
+  "equipamento": "Peso corporal",
+  "movimento": "groin and back stretch"
+ },
+ {
+  "slug": "groiners",
+  "nome": "Groiners",
+  "grupo": "Pernas",
+  "equipamento": "Peso corporal",
+  "movimento": "groiners"
+ },
+ {
+  "slug": "hack-squat",
+  "nome": "Hack Squat",
+  "grupo": "Pernas",
+  "equipamento": "Máquina",
+  "movimento": "hack squat"
+ },
+ {
+  "slug": "hammer-curls",
+  "nome": "Hammer Curls",
+  "grupo": "Bíceps",
+  "equipamento": "Halter",
+  "movimento": "hammer curls"
+ },
+ {
+  "slug": "hammer-grip-incline-db-bench-press",
+  "nome": "Hammer Grip Incline DB Bench Press",
+  "grupo": "Peito",
+  "equipamento": "Halter",
+  "movimento": "hammer grip incline db bench press"
+ },
+ {
+  "slug": "hamstring-stretch",
+  "nome": "Hamstring Stretch",
+  "grupo": "Pernas",
+  "equipamento": "Outro",
+  "movimento": "hamstring stretch"
+ },
+ {
+  "slug": "hamstring-smr",
+  "nome": "Hamstring-SMR",
+  "grupo": "Pernas",
+  "equipamento": "Outro",
+  "movimento": "hamstring smr"
+ },
+ {
+  "slug": "handstand-push-ups",
+  "nome": "Handstand Push-Ups",
+  "grupo": "Ombros",
+  "equipamento": "Peso corporal",
+  "movimento": "handstand push ups"
+ },
+ {
+  "slug": "hang-clean",
+  "nome": "Hang Clean",
+  "grupo": "Pernas",
+  "equipamento": "Barra",
+  "movimento": "hang clean"
+ },
+ {
+  "slug": "hang-clean-below-the-knees",
+  "nome": "Hang Clean - Below the Knees",
+  "grupo": "Pernas",
+  "equipamento": "Barra",
+  "movimento": "hang clean below the knees"
+ },
+ {
+  "slug": "hang-snatch",
+  "nome": "Hang Snatch",
+  "grupo": "Pernas",
+  "equipamento": "Barra",
+  "movimento": "hang snatch"
+ },
+ {
+  "slug": "hang-snatch-below-knees",
+  "nome": "Hang Snatch - Below Knees",
+  "grupo": "Pernas",
+  "equipamento": "Barra",
+  "movimento": "hang snatch below knees"
+ },
+ {
+  "slug": "hanging-bar-good-morning",
+  "nome": "Hanging Bar Good Morning",
+  "grupo": "Pernas",
+  "equipamento": "Barra",
+  "movimento": "hanging bar good morning"
+ },
+ {
+  "slug": "hanging-leg-raise",
+  "nome": "Hanging Leg Raise",
+  "grupo": "Abdômen",
+  "equipamento": "Peso corporal",
+  "movimento": "hanging leg raise"
+ },
+ {
+  "slug": "hanging-pike",
+  "nome": "Hanging Pike",
+  "grupo": "Abdômen",
+  "equipamento": "Peso corporal",
+  "movimento": "hanging pike"
+ },
+ {
+  "slug": "heaving-snatch-balance",
+  "nome": "Heaving Snatch Balance",
+  "grupo": "Pernas",
+  "equipamento": "Barra",
+  "movimento": "heaving snatch balance"
+ },
+ {
+  "slug": "heavy-bag-thrust",
+  "nome": "Heavy Bag Thrust",
+  "grupo": "Peito",
+  "equipamento": "Outro",
+  "movimento": "heavy bag thrust"
+ },
+ {
+  "slug": "high-cable-curls",
+  "nome": "High Cable Curls",
+  "grupo": "Bíceps",
+  "equipamento": "Polia",
+  "movimento": "high curls"
+ },
+ {
+  "slug": "high-knees",
+  "nome": "High Knees",
+  "grupo": "Cardio",
+  "equipamento": "Peso corporal",
+  "movimento": "high knees"
+ },
+ {
+  "slug": "hiking",
+  "nome": "Hiking",
+  "grupo": "Cardio",
+  "equipamento": "Outro",
+  "movimento": "hiking"
+ },
+ {
+  "slug": "hill-sprints",
+  "nome": "Hill Sprints",
+  "grupo": "Cardio",
+  "equipamento": "Peso corporal",
+  "movimento": "hill sprints"
+ },
+ {
+  "slug": "hip-circles-prone",
+  "nome": "Hip Circles (prone)",
+  "grupo": "Pernas",
+  "equipamento": "Peso corporal",
+  "movimento": "hip circles prone"
+ },
+ {
+  "slug": "hip-extension-with-bands",
+  "nome": "Hip Extension with Bands",
+  "grupo": "Glúteos",
+  "equipamento": "Elástico",
+  "movimento": "hip extension"
+ },
+ {
+  "slug": "hip-flexion-with-band",
+  "nome": "Hip Flexion with Band",
+  "grupo": "Pernas",
+  "equipamento": "Elástico",
+  "movimento": "hip flexion"
+ },
+ {
+  "slug": "hip-lift-with-band",
+  "nome": "Hip Lift with Band",
+  "grupo": "Glúteos",
+  "equipamento": "Elástico",
+  "movimento": "hip lift"
+ },
+ {
+  "slug": "hug-a-ball",
+  "nome": "Hug A Ball",
+  "grupo": "Costas",
+  "equipamento": "Outro",
+  "movimento": "hug a ball"
+ },
+ {
+  "slug": "hug-knees-to-chest",
+  "nome": "Hug Knees To Chest",
+  "grupo": "Costas",
+  "equipamento": "Peso corporal",
+  "movimento": "hug knees to chest"
+ },
+ {
+  "slug": "hurdle-hops",
+  "nome": "Hurdle Hops",
+  "grupo": "Pernas",
+  "equipamento": "Outro",
+  "movimento": "hurdle hops"
+ },
+ {
+  "slug": "hyperextensions-back-extensions",
+  "nome": "Hyperextensions (Back Extensions)",
+  "grupo": "Costas",
+  "equipamento": "Outro",
+  "movimento": "hyperextensions back extensions"
+ },
+ {
+  "slug": "hyperextensions-with-no-hyperextension-bench",
+  "nome": "Hyperextensions With No Hyperextension Bench",
+  "grupo": "Costas",
+  "equipamento": "Peso corporal",
+  "movimento": "hyperextensions with no hyperextension bench"
+ },
+ {
+  "slug": "iliotibial-tract-smr",
+  "nome": "Iliotibial Tract-SMR",
+  "grupo": "Pernas",
+  "equipamento": "Outro",
+  "movimento": "iliotibial tract smr"
+ },
+ {
+  "slug": "inchworm",
+  "nome": "Inchworm",
+  "grupo": "Pernas",
+  "equipamento": "Peso corporal",
+  "movimento": "inchworm"
+ },
+ {
+  "slug": "incline-barbell-triceps-extension",
+  "nome": "Incline Barbell Triceps Extension",
+  "grupo": "Tríceps",
+  "equipamento": "Barra",
+  "movimento": "incline triceps extension"
+ },
+ {
+  "slug": "incline-bench-pull",
+  "nome": "Incline Bench Pull",
+  "grupo": "Costas",
+  "equipamento": "Barra",
+  "movimento": "incline bench pull"
+ },
+ {
+  "slug": "incline-cable-chest-press",
+  "nome": "Incline Cable Chest Press",
+  "grupo": "Peito",
+  "equipamento": "Polia",
+  "movimento": "incline chest press"
+ },
+ {
+  "slug": "incline-cable-flye",
+  "nome": "Incline Cable Flye",
+  "grupo": "Peito",
+  "equipamento": "Polia",
+  "movimento": "incline flye"
+ },
+ {
+  "slug": "incline-dumbbell-bench-with-palms-facing-in",
+  "nome": "Incline Dumbbell Bench With Palms Facing In",
+  "grupo": "Peito",
+  "equipamento": "Halter",
+  "movimento": "incline bench with palms facing in"
+ },
+ {
+  "slug": "incline-dumbbell-curl",
+  "nome": "Incline Dumbbell Curl",
+  "grupo": "Bíceps",
+  "equipamento": "Halter",
+  "movimento": "incline curl"
+ },
+ {
+  "slug": "incline-dumbbell-flyes",
+  "nome": "Incline Dumbbell Flyes",
+  "grupo": "Peito",
+  "equipamento": "Halter",
+  "movimento": "incline flyes"
+ },
+ {
+  "slug": "incline-dumbbell-flyes-with-a-twist",
+  "nome": "Incline Dumbbell Flyes - With A Twist",
+  "grupo": "Peito",
+  "equipamento": "Halter",
+  "movimento": "incline flyes with a twist"
+ },
+ {
+  "slug": "incline-dumbbell-press",
+  "nome": "Incline Dumbbell Press",
+  "grupo": "Peito",
+  "equipamento": "Halter",
+  "movimento": "incline press"
+ },
+ {
+  "slug": "incline-hammer-curls",
+  "nome": "Incline Hammer Curls",
+  "grupo": "Bíceps",
+  "equipamento": "Halter",
+  "movimento": "incline hammer curls"
+ },
+ {
+  "slug": "incline-inner-biceps-curl",
+  "nome": "Incline Inner Biceps Curl",
+  "grupo": "Bíceps",
+  "equipamento": "Halter",
+  "movimento": "incline inner biceps curl"
+ },
+ {
+  "slug": "incline-push-up",
+  "nome": "Incline Push-Up",
+  "grupo": "Peito",
+  "equipamento": "Peso corporal",
+  "movimento": "incline push up"
+ },
+ {
+  "slug": "incline-push-up-close-grip",
+  "nome": "Incline Push-Up Close-Grip",
+  "grupo": "Tríceps",
+  "equipamento": "Peso corporal",
+  "movimento": "incline push up close grip"
+ },
+ {
+  "slug": "incline-push-up-depth-jump",
+  "nome": "Incline Push-Up Depth Jump",
+  "grupo": "Peito",
+  "equipamento": "Outro",
+  "movimento": "incline push up depth jump"
+ },
+ {
+  "slug": "incline-push-up-medium",
+  "nome": "Incline Push-Up Medium",
+  "grupo": "Peito",
+  "equipamento": "Peso corporal",
+  "movimento": "incline push up medium"
+ },
+ {
+  "slug": "incline-push-up-reverse-grip",
+  "nome": "Incline Push-Up Reverse Grip",
+  "grupo": "Peito",
+  "equipamento": "Peso corporal",
+  "movimento": "incline push up reverse grip"
+ },
+ {
+  "slug": "incline-push-up-wide",
+  "nome": "Incline Push-Up Wide",
+  "grupo": "Peito",
+  "equipamento": "Peso corporal",
+  "movimento": "incline push up wide"
+ },
+ {
+  "slug": "intermediate-groin-stretch",
+  "nome": "Intermediate Groin Stretch",
+  "grupo": "Pernas",
+  "equipamento": "Outro",
+  "movimento": "intermediate groin stretch"
+ },
+ {
+  "slug": "intermediate-hip-flexor-and-quad-stretch",
+  "nome": "Intermediate Hip Flexor and Quad Stretch",
+  "grupo": "Pernas",
+  "equipamento": "Outro",
+  "movimento": "intermediate hip flexor and quad stretch"
+ },
+ {
+  "slug": "internal-rotation-with-band",
+  "nome": "Internal Rotation with Band",
+  "grupo": "Ombros",
+  "equipamento": "Elástico",
+  "movimento": "internal rotation"
+ },
+ {
+  "slug": "inverted-row",
+  "nome": "Inverted Row",
+  "grupo": "Costas",
+  "equipamento": "Outro",
+  "movimento": "inverted row"
+ },
+ {
+  "slug": "inverted-row-with-straps",
+  "nome": "Inverted Row with Straps",
+  "grupo": "Costas",
+  "equipamento": "Outro",
+  "movimento": "inverted row with straps"
+ },
+ {
+  "slug": "iron-cross",
+  "nome": "Iron Cross",
+  "grupo": "Ombros",
+  "equipamento": "Halter",
+  "movimento": "iron cross"
+ },
+ {
+  "slug": "iron-crosses-stretch",
+  "nome": "Iron Crosses (stretch)",
+  "grupo": "Pernas",
+  "equipamento": "Peso corporal",
+  "movimento": "iron crosses stretch"
+ },
+ {
+  "slug": "isometric-chest-squeezes",
+  "nome": "Isometric Chest Squeezes",
+  "grupo": "Peito",
+  "equipamento": "Peso corporal",
+  "movimento": "isometric chest squeezes"
+ },
+ {
+  "slug": "isometric-neck-exercise-front-and-back",
+  "nome": "Isometric Neck Exercise - Front And Back",
+  "grupo": "Outro",
+  "equipamento": "Peso corporal",
+  "movimento": "isometric neck exercise front and back"
+ },
+ {
+  "slug": "isometric-neck-exercise-sides",
+  "nome": "Isometric Neck Exercise - Sides",
+  "grupo": "Outro",
+  "equipamento": "Peso corporal",
+  "movimento": "isometric neck exercise sides"
+ },
+ {
+  "slug": "isometric-wipers",
+  "nome": "Isometric Wipers",
+  "grupo": "Peito",
+  "equipamento": "Peso corporal",
+  "movimento": "isometric wipers"
+ },
+ {
+  "slug": "it-band-and-glute-stretch",
+  "nome": "IT Band and Glute Stretch",
+  "grupo": "Pernas",
+  "equipamento": "Outro",
+  "movimento": "it and glute stretch"
+ },
+ {
+  "slug": "jackknife-sit-up",
+  "nome": "Jackknife Sit-Up",
+  "grupo": "Abdômen",
+  "equipamento": "Peso corporal",
+  "movimento": "jackknife sit up"
+ },
+ {
+  "slug": "janda-sit-up",
+  "nome": "Janda Sit-Up",
+  "grupo": "Abdômen",
+  "equipamento": "Peso corporal",
+  "movimento": "janda sit up"
+ },
+ {
+  "slug": "jefferson-squats",
+  "nome": "Jefferson Squats",
+  "grupo": "Pernas",
+  "equipamento": "Barra",
+  "movimento": "jefferson squats"
+ },
+ {
+  "slug": "jerk-balance",
+  "nome": "Jerk Balance",
+  "grupo": "Ombros",
+  "equipamento": "Barra",
+  "movimento": "jerk balance"
+ },
+ {
+  "slug": "jerk-dip-squat",
+  "nome": "Jerk Dip Squat",
+  "grupo": "Pernas",
+  "equipamento": "Barra",
+  "movimento": "jerk dip squat"
+ },
+ {
+  "slug": "jm-press",
+  "nome": "JM Press",
+  "grupo": "Tríceps",
+  "equipamento": "Barra",
+  "movimento": "jm press"
+ },
+ {
+  "slug": "jogging-treadmill",
+  "nome": "Jogging, Treadmill",
+  "grupo": "Cardio",
+  "equipamento": "Máquina",
+  "movimento": "jogging treadmill"
+ },
+ {
+  "slug": "jumping-jacks",
+  "nome": "Jumping Jacks",
+  "grupo": "Cardio",
+  "equipamento": "Peso corporal",
+  "movimento": "jumping jacks"
+ },
+ {
+  "slug": "keg-load",
+  "nome": "Keg Load",
+  "grupo": "Costas",
+  "equipamento": "Outro",
+  "movimento": "keg load"
+ },
+ {
+  "slug": "kettlebell-arnold-press",
+  "nome": "Kettlebell Arnold Press",
+  "grupo": "Ombros",
+  "equipamento": "Kettlebell",
+  "movimento": "arnold press"
+ },
+ {
+  "slug": "kettlebell-bulgarian-split-squat",
+  "nome": "Kettlebell Bulgarian Split Squat",
+  "grupo": "Pernas",
+  "equipamento": "Kettlebell",
+  "movimento": "bulgarian split squat"
+ },
+ {
+  "slug": "kettlebell-cossack-squat",
+  "nome": "Kettlebell Cossack Squat",
+  "grupo": "Pernas",
+  "equipamento": "Kettlebell",
+  "movimento": "cossack squat"
+ },
+ {
+  "slug": "kettlebell-dead-clean",
+  "nome": "Kettlebell Dead Clean",
+  "grupo": "Pernas",
+  "equipamento": "Kettlebell",
+  "movimento": "dead clean"
+ },
+ {
+  "slug": "kettlebell-figure-8",
+  "nome": "Kettlebell Figure 8",
+  "grupo": "Abdômen",
+  "equipamento": "Kettlebell",
+  "movimento": "figure 8"
+ },
+ {
+  "slug": "kettlebell-halo",
+  "nome": "Kettlebell Halo",
+  "grupo": "Ombros",
+  "equipamento": "Kettlebell",
+  "movimento": "halo"
+ },
+ {
+  "slug": "kettlebell-halo-with-overhead-extension",
+  "nome": "Kettlebell Halo with Overhead Extension",
+  "grupo": "Ombros",
+  "equipamento": "Kettlebell",
+  "movimento": "halo with overhead extension"
+ },
+ {
+  "slug": "kettlebell-hang-clean",
+  "nome": "Kettlebell Hang Clean",
+  "grupo": "Pernas",
+  "equipamento": "Kettlebell",
+  "movimento": "hang clean"
+ },
+ {
+  "slug": "kettlebell-jefferson-curl",
+  "nome": "Kettlebell Jefferson Curl",
+  "grupo": "Costas",
+  "equipamento": "Kettlebell",
+  "movimento": "jefferson curl"
+ },
+ {
+  "slug": "kettlebell-lateral-raise",
+  "nome": "Kettlebell Lateral Raise",
+  "grupo": "Ombros",
+  "equipamento": "Kettlebell",
+  "movimento": "lateral raise"
+ },
+ {
+  "slug": "kettlebell-one-legged-deadlift",
+  "nome": "Kettlebell One-Legged Deadlift",
+  "grupo": "Pernas",
+  "equipamento": "Kettlebell",
+  "movimento": "one legged deadlift"
+ },
+ {
+  "slug": "kettlebell-overhead-triceps-extension",
+  "nome": "Kettlebell Overhead Triceps Extension",
+  "grupo": "Tríceps",
+  "equipamento": "Kettlebell",
+  "movimento": "overhead triceps extension"
+ },
+ {
+  "slug": "kettlebell-pass-between-the-legs",
+  "nome": "Kettlebell Pass Between The Legs",
+  "grupo": "Abdômen",
+  "equipamento": "Kettlebell",
+  "movimento": "pass between the legs"
+ },
+ {
+  "slug": "kettlebell-pirate-ships",
+  "nome": "Kettlebell Pirate Ships",
+  "grupo": "Ombros",
+  "equipamento": "Kettlebell",
+  "movimento": "pirate ships"
+ },
+ {
+  "slug": "kettlebell-pistol-squat",
+  "nome": "Kettlebell Pistol Squat",
+  "grupo": "Pernas",
+  "equipamento": "Kettlebell",
+  "movimento": "pistol squat"
+ },
+ {
+  "slug": "kettlebell-seated-press",
+  "nome": "Kettlebell Seated Press",
+  "grupo": "Ombros",
+  "equipamento": "Kettlebell",
+  "movimento": "seated press"
+ },
+ {
+  "slug": "kettlebell-seesaw-press",
+  "nome": "Kettlebell Seesaw Press",
+  "grupo": "Ombros",
+  "equipamento": "Kettlebell",
+  "movimento": "seesaw press"
+ },
+ {
+  "slug": "kettlebell-sumo-high-pull",
+  "nome": "Kettlebell Sumo High Pull",
+  "grupo": "Trapézio",
+  "equipamento": "Kettlebell",
+  "movimento": "sumo high pull"
+ },
+ {
+  "slug": "kettlebell-thruster",
+  "nome": "Kettlebell Thruster",
+  "grupo": "Ombros",
+  "equipamento": "Kettlebell",
+  "movimento": "thruster"
+ },
+ {
+  "slug": "kettlebell-turkish-get-up-lunge-style",
+  "nome": "Kettlebell Turkish Get-Up (Lunge style)",
+  "grupo": "Ombros",
+  "equipamento": "Kettlebell",
+  "movimento": "turkish get up lunge style"
+ },
+ {
+  "slug": "kettlebell-turkish-get-up-squat-style",
+  "nome": "Kettlebell Turkish Get-Up (Squat style)",
+  "grupo": "Ombros",
+  "equipamento": "Kettlebell",
+  "movimento": "turkish get up squat style"
+ },
+ {
+  "slug": "kettlebell-windmill",
+  "nome": "Kettlebell Windmill",
+  "grupo": "Abdômen",
+  "equipamento": "Kettlebell",
+  "movimento": "windmill"
+ },
+ {
+  "slug": "kettlebell-z-press",
+  "nome": "Kettlebell Z Press",
+  "grupo": "Ombros",
+  "equipamento": "Kettlebell",
+  "movimento": "z press"
+ },
+ {
+  "slug": "kickboard-swimming",
+  "nome": "Kickboard Swimming",
+  "grupo": "Cardio",
+  "equipamento": "Outro",
+  "movimento": "kickboard swimming"
+ },
+ {
+  "slug": "kipping-muscle-up",
+  "nome": "Kipping Muscle Up",
+  "grupo": "Costas",
+  "equipamento": "Outro",
+  "movimento": "kipping muscle up"
+ },
+ {
+  "slug": "knee-across-the-body",
+  "nome": "Knee Across The Body",
+  "grupo": "Glúteos",
+  "equipamento": "Peso corporal",
+  "movimento": "knee across the body"
+ },
+ {
+  "slug": "knee-circles",
+  "nome": "Knee Circles",
+  "grupo": "Panturrilhas",
+  "equipamento": "Peso corporal",
+  "movimento": "knee circles"
+ },
+ {
+  "slug": "knee-tuck-jump",
+  "nome": "Knee Tuck Jump",
+  "grupo": "Pernas",
+  "equipamento": "Peso corporal",
+  "movimento": "knee tuck jump"
+ },
+ {
+  "slug": "knee-hip-raise-on-parallel-bars",
+  "nome": "Knee/Hip Raise On Parallel Bars",
+  "grupo": "Abdômen",
+  "equipamento": "Outro",
+  "movimento": "knee hip raise on parallel bars"
+ },
+ {
+  "slug": "kneeling-arm-drill",
+  "nome": "Kneeling Arm Drill",
+  "grupo": "Ombros",
+  "equipamento": "Peso corporal",
+  "movimento": "kneeling arm drill"
+ },
+ {
+  "slug": "kneeling-cable-crunch-with-alternating-oblique-twists",
+  "nome": "Kneeling Cable Crunch With Alternating Oblique Twists",
+  "grupo": "Abdômen",
+  "equipamento": "Polia",
+  "movimento": "kneeling crunch with alternating oblique twists"
+ },
+ {
+  "slug": "kneeling-cable-triceps-extension",
+  "nome": "Kneeling Cable Triceps Extension",
+  "grupo": "Tríceps",
+  "equipamento": "Polia",
+  "movimento": "kneeling triceps extension"
+ },
+ {
+  "slug": "kneeling-forearm-stretch",
+  "nome": "Kneeling Forearm Stretch",
+  "grupo": "Antebraço",
+  "equipamento": "Peso corporal",
+  "movimento": "kneeling forearm stretch"
+ },
+ {
+  "slug": "kneeling-high-pulley-row",
+  "nome": "Kneeling High Pulley Row",
+  "grupo": "Costas",
+  "equipamento": "Polia",
+  "movimento": "kneeling high pulley row"
+ },
+ {
+  "slug": "kneeling-hip-flexor",
+  "nome": "Kneeling Hip Flexor",
+  "grupo": "Pernas",
+  "equipamento": "Peso corporal",
+  "movimento": "kneeling hip flexor"
+ },
+ {
+  "slug": "kneeling-jump-squat",
+  "nome": "Kneeling Jump Squat",
+  "grupo": "Glúteos",
+  "equipamento": "Barra",
+  "movimento": "kneeling jump squat"
+ },
+ {
+  "slug": "kneeling-single-arm-high-pulley-row",
+  "nome": "Kneeling Single-Arm High Pulley Row",
+  "grupo": "Costas",
+  "equipamento": "Polia",
+  "movimento": "kneeling single arm high pulley row"
+ },
+ {
+  "slug": "kneeling-squat",
+  "nome": "Kneeling Squat",
+  "grupo": "Glúteos",
+  "equipamento": "Barra",
+  "movimento": "kneeling squat"
+ },
+ {
+  "slug": "landmine-180-s",
+  "nome": "Landmine 180's",
+  "grupo": "Abdômen",
+  "equipamento": "Barra",
+  "movimento": "landmine 180 s"
+ },
+ {
+  "slug": "landmine-linear-jammer",
+  "nome": "Landmine Linear Jammer",
+  "grupo": "Ombros",
+  "equipamento": "Barra",
+  "movimento": "landmine linear jammer"
+ },
+ {
+  "slug": "lateral-bound",
+  "nome": "Lateral Bound",
+  "grupo": "Pernas",
+  "equipamento": "Peso corporal",
+  "movimento": "lateral bound"
+ },
+ {
+  "slug": "lateral-box-jump",
+  "nome": "Lateral Box Jump",
+  "grupo": "Pernas",
+  "equipamento": "Outro",
+  "movimento": "lateral box jump"
+ },
+ {
+  "slug": "lateral-cone-hops",
+  "nome": "Lateral Cone Hops",
+  "grupo": "Pernas",
+  "equipamento": "Outro",
+  "movimento": "lateral cone hops"
+ },
+ {
+  "slug": "lateral-raise-with-bands",
+  "nome": "Lateral Raise - With Bands",
+  "grupo": "Ombros",
+  "equipamento": "Elástico",
+  "movimento": "lateral raise"
+ },
+ {
+  "slug": "latissimus-dorsi-smr",
+  "nome": "Latissimus Dorsi-SMR",
+  "grupo": "Costas",
+  "equipamento": "Outro",
+  "movimento": "latissimus dorsi smr"
+ },
+ {
+  "slug": "leg-extensions",
+  "nome": "Leg Extensions",
+  "grupo": "Pernas",
+  "equipamento": "Máquina",
+  "movimento": "leg extensions"
+ },
+ {
+  "slug": "leg-lift",
+  "nome": "Leg Lift",
+  "grupo": "Glúteos",
+  "equipamento": "Peso corporal",
+  "movimento": "leg lift"
+ },
+ {
+  "slug": "leg-press",
+  "nome": "Leg Press",
+  "grupo": "Pernas",
+  "equipamento": "Máquina",
+  "movimento": "leg press"
+ },
+ {
+  "slug": "leg-pull-in",
+  "nome": "Leg Pull-In",
+  "grupo": "Abdômen",
+  "equipamento": "Peso corporal",
+  "movimento": "leg pull in"
+ },
+ {
+  "slug": "leg-over-floor-press",
+  "nome": "Leg-Over Floor Press",
+  "grupo": "Peito",
+  "equipamento": "Kettlebell",
+  "movimento": "leg over floor press"
+ },
+ {
+  "slug": "leg-up-hamstring-stretch",
+  "nome": "Leg-Up Hamstring Stretch",
+  "grupo": "Pernas",
+  "equipamento": "Peso corporal",
+  "movimento": "leg up hamstring stretch"
+ },
+ {
+  "slug": "leverage-chest-press",
+  "nome": "Leverage Chest Press",
+  "grupo": "Peito",
+  "equipamento": "Máquina",
+  "movimento": "leverage chest press"
+ },
+ {
+  "slug": "leverage-deadlift",
+  "nome": "Leverage Deadlift",
+  "grupo": "Pernas",
+  "equipamento": "Máquina",
+  "movimento": "leverage deadlift"
+ },
+ {
+  "slug": "leverage-decline-chest-press",
+  "nome": "Leverage Decline Chest Press",
+  "grupo": "Peito",
+  "equipamento": "Máquina",
+  "movimento": "leverage decline chest press"
+ },
+ {
+  "slug": "leverage-high-row",
+  "nome": "Leverage High Row",
+  "grupo": "Costas",
+  "equipamento": "Máquina",
+  "movimento": "leverage high row"
+ },
+ {
+  "slug": "leverage-incline-chest-press",
+  "nome": "Leverage Incline Chest Press",
+  "grupo": "Peito",
+  "equipamento": "Máquina",
+  "movimento": "leverage incline chest press"
+ },
+ {
+  "slug": "leverage-iso-row",
+  "nome": "Leverage Iso Row",
+  "grupo": "Costas",
+  "equipamento": "Máquina",
+  "movimento": "leverage iso row"
+ },
+ {
+  "slug": "leverage-shoulder-press",
+  "nome": "Leverage Shoulder Press",
+  "grupo": "Ombros",
+  "equipamento": "Máquina",
+  "movimento": "leverage shoulder press"
+ },
+ {
+  "slug": "leverage-shrug",
+  "nome": "Leverage Shrug",
+  "grupo": "Trapézio",
+  "equipamento": "Máquina",
+  "movimento": "leverage shrug"
+ },
+ {
+  "slug": "linear-3-part-start-technique",
+  "nome": "Linear 3-Part Start Technique",
+  "grupo": "Pernas",
+  "equipamento": "Peso corporal",
+  "movimento": "linear 3 part start technique"
+ },
+ {
+  "slug": "linear-acceleration-wall-drill",
+  "nome": "Linear Acceleration Wall Drill",
+  "grupo": "Pernas",
+  "equipamento": "Peso corporal",
+  "movimento": "linear acceleration wall drill"
+ },
+ {
+  "slug": "linear-depth-jump",
+  "nome": "Linear Depth Jump",
+  "grupo": "Pernas",
+  "equipamento": "Outro",
+  "movimento": "linear depth jump"
+ },
+ {
+  "slug": "log-lift",
+  "nome": "Log Lift",
+  "grupo": "Ombros",
+  "equipamento": "Outro",
+  "movimento": "log lift"
+ },
+ {
+  "slug": "london-bridges",
+  "nome": "London Bridges",
+  "grupo": "Costas",
+  "equipamento": "Outro",
+  "movimento": "london bridges"
+ },
+ {
+  "slug": "looking-at-ceiling",
+  "nome": "Looking At Ceiling",
+  "grupo": "Pernas",
+  "equipamento": "Peso corporal",
+  "movimento": "looking at ceiling"
+ },
+ {
+  "slug": "low-cable-crossover",
+  "nome": "Low Cable Crossover",
+  "grupo": "Peito",
+  "equipamento": "Polia",
+  "movimento": "low crossover"
+ },
+ {
+  "slug": "low-cable-triceps-extension",
+  "nome": "Low Cable Triceps Extension",
+  "grupo": "Tríceps",
+  "equipamento": "Polia",
+  "movimento": "low triceps extension"
+ },
+ {
+  "slug": "low-pulley-row-to-neck",
+  "nome": "Low Pulley Row To Neck",
+  "grupo": "Ombros",
+  "equipamento": "Polia",
+  "movimento": "low pulley row to neck"
+ },
+ {
+  "slug": "lower-back-curl",
+  "nome": "Lower Back Curl",
+  "grupo": "Abdômen",
+  "equipamento": "Peso corporal",
+  "movimento": "lower back curl"
+ },
+ {
+  "slug": "lower-back-smr",
+  "nome": "Lower Back-SMR",
+  "grupo": "Costas",
+  "equipamento": "Outro",
+  "movimento": "lower back smr"
+ },
+ {
+  "slug": "lunge-pass-through",
+  "nome": "Lunge Pass Through",
+  "grupo": "Pernas",
+  "equipamento": "Kettlebell",
+  "movimento": "lunge pass through"
+ },
+ {
+  "slug": "lunge-sprint",
+  "nome": "Lunge Sprint",
+  "grupo": "Pernas",
+  "equipamento": "Máquina",
+  "movimento": "lunge sprint"
+ },
+ {
+  "slug": "lying-bent-leg-groin",
+  "nome": "Lying Bent Leg Groin",
+  "grupo": "Pernas",
+  "equipamento": "Outro",
+  "movimento": "lying bent leg groin"
+ },
+ {
+  "slug": "lying-cable-curl",
+  "nome": "Lying Cable Curl",
+  "grupo": "Bíceps",
+  "equipamento": "Polia",
+  "movimento": "lying curl"
+ },
+ {
+  "slug": "lying-cambered-barbell-row",
+  "nome": "Lying Cambered Barbell Row",
+  "grupo": "Costas",
+  "equipamento": "Barra",
+  "movimento": "lying cambered row"
+ },
+ {
+  "slug": "lying-close-grip-bar-curl-on-high-pulley",
+  "nome": "Lying Close-Grip Bar Curl On High Pulley",
+  "grupo": "Bíceps",
+  "equipamento": "Polia",
+  "movimento": "lying close grip bar curl on high pulley"
+ },
+ {
+  "slug": "lying-close-grip-barbell-triceps-extension-behind-the-head",
+  "nome": "Lying Close-Grip Barbell Triceps Extension Behind The Head",
+  "grupo": "Tríceps",
+  "equipamento": "Barra",
+  "movimento": "lying close grip triceps extension behind the head"
+ },
+ {
+  "slug": "lying-close-grip-barbell-triceps-press-to-chin",
+  "nome": "Lying Close-Grip Barbell Triceps Press To Chin",
+  "grupo": "Tríceps",
+  "equipamento": "Barra",
+  "movimento": "lying close grip triceps press to chin"
+ },
+ {
+  "slug": "lying-crossover",
+  "nome": "Lying Crossover",
+  "grupo": "Pernas",
+  "equipamento": "Peso corporal",
+  "movimento": "lying crossover"
+ },
+ {
+  "slug": "lying-dumbbell-tricep-extension",
+  "nome": "Lying Dumbbell Tricep Extension",
+  "grupo": "Tríceps",
+  "equipamento": "Halter",
+  "movimento": "lying tricep extension"
+ },
+ {
+  "slug": "lying-face-down-plate-neck-resistance",
+  "nome": "Lying Face Down Plate Neck Resistance",
+  "grupo": "Outro",
+  "equipamento": "Outro",
+  "movimento": "lying face down plate neck resistance"
+ },
+ {
+  "slug": "lying-face-up-plate-neck-resistance",
+  "nome": "Lying Face Up Plate Neck Resistance",
+  "grupo": "Outro",
+  "equipamento": "Outro",
+  "movimento": "lying face up plate neck resistance"
+ },
+ {
+  "slug": "lying-glute",
+  "nome": "Lying Glute",
+  "grupo": "Glúteos",
+  "equipamento": "Peso corporal",
+  "movimento": "lying glute"
+ },
+ {
+  "slug": "lying-hamstring",
+  "nome": "Lying Hamstring",
+  "grupo": "Pernas",
+  "equipamento": "Outro",
+  "movimento": "lying hamstring"
+ },
+ {
+  "slug": "lying-high-bench-barbell-curl",
+  "nome": "Lying High Bench Barbell Curl",
+  "grupo": "Bíceps",
+  "equipamento": "Barra",
+  "movimento": "lying high bench curl"
+ },
+ {
+  "slug": "lying-leg-curls",
+  "nome": "Lying Leg Curls",
+  "grupo": "Pernas",
+  "equipamento": "Máquina",
+  "movimento": "lying leg curls"
+ },
+ {
+  "slug": "lying-machine-squat",
+  "nome": "Lying Machine Squat",
+  "grupo": "Pernas",
+  "equipamento": "Máquina",
+  "movimento": "lying squat"
+ },
+ {
+  "slug": "lying-one-arm-lateral-raise",
+  "nome": "Lying One-Arm Lateral Raise",
+  "grupo": "Ombros",
+  "equipamento": "Halter",
+  "movimento": "lying one arm lateral raise"
+ },
+ {
+  "slug": "lying-prone-quadriceps",
+  "nome": "Lying Prone Quadriceps",
+  "grupo": "Pernas",
+  "equipamento": "Peso corporal",
+  "movimento": "lying prone quadriceps"
+ },
+ {
+  "slug": "lying-rear-delt-raise",
+  "nome": "Lying Rear Delt Raise",
+  "grupo": "Ombros",
+  "equipamento": "Halter",
+  "movimento": "lying rear delt raise"
+ },
+ {
+  "slug": "lying-supine-dumbbell-curl",
+  "nome": "Lying Supine Dumbbell Curl",
+  "grupo": "Bíceps",
+  "equipamento": "Halter",
+  "movimento": "lying supine curl"
+ },
+ {
+  "slug": "lying-t-bar-row",
+  "nome": "Lying T-Bar Row",
+  "grupo": "Costas",
+  "equipamento": "Máquina",
+  "movimento": "lying t bar row"
+ },
+ {
+  "slug": "lying-triceps-press",
+  "nome": "Lying Triceps Press",
+  "grupo": "Tríceps",
+  "equipamento": "Barra",
+  "movimento": "lying triceps press"
+ },
+ {
+  "slug": "machine-belt-squat",
+  "nome": "Machine Belt Squat",
+  "grupo": "Pernas",
+  "equipamento": "Máquina",
+  "movimento": "belt squat"
+ },
+ {
+  "slug": "machine-bench-press",
+  "nome": "Machine Bench Press",
+  "grupo": "Peito",
+  "equipamento": "Máquina",
+  "movimento": "bench press"
+ },
+ {
+  "slug": "machine-bicep-curl",
+  "nome": "Machine Bicep Curl",
+  "grupo": "Bíceps",
+  "equipamento": "Máquina",
+  "movimento": "bicep curl"
+ },
+ {
+  "slug": "machine-chest-supported-row",
+  "nome": "Machine Chest-Supported Row",
+  "grupo": "Costas",
+  "equipamento": "Máquina",
+  "movimento": "chest supported row"
+ },
+ {
+  "slug": "machine-hip-thrust",
+  "nome": "Machine Hip Thrust",
+  "grupo": "Glúteos",
+  "equipamento": "Máquina",
+  "movimento": "hip thrust"
+ },
+ {
+  "slug": "machine-kelso-shrug",
+  "nome": "Machine Kelso Shrug",
+  "grupo": "Trapézio",
+  "equipamento": "Máquina",
+  "movimento": "kelso shrug"
+ },
+ {
+  "slug": "machine-lateral-raise",
+  "nome": "Machine Lateral Raise",
+  "grupo": "Ombros",
+  "equipamento": "Máquina",
+  "movimento": "lateral raise"
+ },
+ {
+  "slug": "machine-pendulum-squat",
+  "nome": "Machine Pendulum Squat",
+  "grupo": "Pernas",
+  "equipamento": "Máquina",
+  "movimento": "pendulum squat"
+ },
+ {
+  "slug": "machine-preacher-curls",
+  "nome": "Machine Preacher Curls",
+  "grupo": "Bíceps",
+  "equipamento": "Máquina",
+  "movimento": "preacher curls"
+ },
+ {
+  "slug": "machine-reverse-hyperextension",
+  "nome": "Machine Reverse Hyperextension",
+  "grupo": "Costas",
+  "equipamento": "Máquina",
+  "movimento": "reverse hyperextension"
+ },
+ {
+  "slug": "machine-shoulder-military-press",
+  "nome": "Machine Shoulder (Military) Press",
+  "grupo": "Ombros",
+  "equipamento": "Máquina",
+  "movimento": "shoulder military press"
+ },
+ {
+  "slug": "machine-sissy-squat",
+  "nome": "Machine Sissy Squat",
+  "grupo": "Pernas",
+  "equipamento": "Máquina",
+  "movimento": "sissy squat"
+ },
+ {
+  "slug": "machine-tibialis-raise",
+  "nome": "Machine Tibialis Raise",
+  "grupo": "Pernas",
+  "equipamento": "Máquina",
+  "movimento": "tibialis raise"
+ },
+ {
+  "slug": "machine-triceps-extension",
+  "nome": "Machine Triceps Extension",
+  "grupo": "Tríceps",
+  "equipamento": "Máquina",
+  "movimento": "triceps extension"
+ },
+ {
+  "slug": "machine-viking-press",
+  "nome": "Machine Viking Press",
+  "grupo": "Ombros",
+  "equipamento": "Máquina",
+  "movimento": "viking press"
+ },
+ {
+  "slug": "medicine-ball-chest-pass",
+  "nome": "Medicine Ball Chest Pass",
+  "grupo": "Peito",
+  "equipamento": "Outro",
+  "movimento": "medicine ball chest pass"
+ },
+ {
+  "slug": "medicine-ball-full-twist",
+  "nome": "Medicine Ball Full Twist",
+  "grupo": "Abdômen",
+  "equipamento": "Outro",
+  "movimento": "medicine ball full twist"
+ },
+ {
+  "slug": "medicine-ball-scoop-throw",
+  "nome": "Medicine Ball Scoop Throw",
+  "grupo": "Ombros",
+  "equipamento": "Outro",
+  "movimento": "medicine ball scoop throw"
+ },
+ {
+  "slug": "middle-back-shrug",
+  "nome": "Middle Back Shrug",
+  "grupo": "Costas",
+  "equipamento": "Halter",
+  "movimento": "middle back shrug"
+ },
+ {
+  "slug": "middle-back-stretch",
+  "nome": "Middle Back Stretch",
+  "grupo": "Costas",
+  "equipamento": "Peso corporal",
+  "movimento": "middle back stretch"
+ },
+ {
+  "slug": "mixed-grip-chin",
+  "nome": "Mixed Grip Chin",
+  "grupo": "Costas",
+  "equipamento": "Outro",
+  "movimento": "mixed grip chin"
+ },
+ {
+  "slug": "monster-walk",
+  "nome": "Monster Walk",
+  "grupo": "Pernas",
+  "equipamento": "Elástico",
+  "movimento": "monster walk"
+ },
+ {
+  "slug": "mountain-climbers",
+  "nome": "Mountain Climbers",
+  "grupo": "Pernas",
+  "equipamento": "Peso corporal",
+  "movimento": "mountain climbers"
+ },
+ {
+  "slug": "moving-claw-series",
+  "nome": "Moving Claw Series",
+  "grupo": "Pernas",
+  "equipamento": "Peso corporal",
+  "movimento": "moving claw series"
+ },
+ {
+  "slug": "muscle-snatch",
+  "nome": "Muscle Snatch",
+  "grupo": "Pernas",
+  "equipamento": "Barra",
+  "movimento": "muscle snatch"
+ },
+ {
+  "slug": "muscle-up",
+  "nome": "Muscle Up",
+  "grupo": "Costas",
+  "equipamento": "Outro",
+  "movimento": "muscle up"
+ },
+ {
+  "slug": "narrow-stance-hack-squats",
+  "nome": "Narrow Stance Hack Squats",
+  "grupo": "Pernas",
+  "equipamento": "Máquina",
+  "movimento": "narrow stance hack squats"
+ },
+ {
+  "slug": "narrow-stance-leg-press",
+  "nome": "Narrow Stance Leg Press",
+  "grupo": "Pernas",
+  "equipamento": "Máquina",
+  "movimento": "narrow stance leg press"
+ },
+ {
+  "slug": "narrow-stance-squats",
+  "nome": "Narrow Stance Squats",
+  "grupo": "Pernas",
+  "equipamento": "Barra",
+  "movimento": "narrow stance squats"
+ },
+ {
+  "slug": "natural-glute-ham-raise",
+  "nome": "Natural Glute Ham Raise",
+  "grupo": "Pernas",
+  "equipamento": "Peso corporal",
+  "movimento": "natural glute ham raise"
+ },
+ {
+  "slug": "neck-press",
+  "nome": "Neck Press",
+  "grupo": "Peito",
+  "equipamento": "Barra",
+  "movimento": "neck press"
+ },
+ {
+  "slug": "neck-smr",
+  "nome": "Neck-SMR",
+  "grupo": "Outro",
+  "equipamento": "Outro",
+  "movimento": "neck smr"
+ },
+ {
+  "slug": "nordic-hamstring-curl",
+  "nome": "Nordic Hamstring Curl",
+  "grupo": "Pernas",
+  "equipamento": "Peso corporal",
+  "movimento": "nordic hamstring curl"
+ },
+ {
+  "slug": "oblique-crunches",
+  "nome": "Oblique Crunches",
+  "grupo": "Abdômen",
+  "equipamento": "Peso corporal",
+  "movimento": "oblique crunches"
+ },
+ {
+  "slug": "oblique-crunches-on-the-floor",
+  "nome": "Oblique Crunches - On The Floor",
+  "grupo": "Abdômen",
+  "equipamento": "Peso corporal",
+  "movimento": "oblique crunches on the floor"
+ },
+ {
+  "slug": "olympic-squat",
+  "nome": "Olympic Squat",
+  "grupo": "Pernas",
+  "equipamento": "Barra",
+  "movimento": "olympic squat"
+ },
+ {
+  "slug": "on-your-side-quad-stretch",
+  "nome": "On Your Side Quad Stretch",
+  "grupo": "Pernas",
+  "equipamento": "Peso corporal",
+  "movimento": "on your side quad stretch"
+ },
+ {
+  "slug": "on-your-back-quad-stretch",
+  "nome": "On-Your-Back Quad Stretch",
+  "grupo": "Pernas",
+  "equipamento": "Outro",
+  "movimento": "on your back quad stretch"
+ },
+ {
+  "slug": "one-arm-against-wall",
+  "nome": "One Arm Against Wall",
+  "grupo": "Costas",
+  "equipamento": "Peso corporal",
+  "movimento": "one arm against wall"
+ },
+ {
+  "slug": "one-arm-chin-up",
+  "nome": "One Arm Chin-Up",
+  "grupo": "Costas",
+  "equipamento": "Outro",
+  "movimento": "one arm chin up"
+ },
+ {
+  "slug": "one-arm-dumbbell-bench-press",
+  "nome": "One Arm Dumbbell Bench Press",
+  "grupo": "Peito",
+  "equipamento": "Halter",
+  "movimento": "one arm bench press"
+ },
+ {
+  "slug": "one-arm-dumbbell-preacher-curl",
+  "nome": "One Arm Dumbbell Preacher Curl",
+  "grupo": "Bíceps",
+  "equipamento": "Halter",
+  "movimento": "one arm preacher curl"
+ },
+ {
+  "slug": "one-arm-floor-press",
+  "nome": "One Arm Floor Press",
+  "grupo": "Tríceps",
+  "equipamento": "Barra",
+  "movimento": "one arm floor press"
+ },
+ {
+  "slug": "one-arm-lat-pulldown",
+  "nome": "One Arm Lat Pulldown",
+  "grupo": "Costas",
+  "equipamento": "Polia",
+  "movimento": "one arm lat pulldown"
+ },
+ {
+  "slug": "one-arm-pronated-dumbbell-triceps-extension",
+  "nome": "One Arm Pronated Dumbbell Triceps Extension",
+  "grupo": "Tríceps",
+  "equipamento": "Halter",
+  "movimento": "one arm pronated triceps extension"
+ },
+ {
+  "slug": "one-arm-supinated-dumbbell-triceps-extension",
+  "nome": "One Arm Supinated Dumbbell Triceps Extension",
+  "grupo": "Tríceps",
+  "equipamento": "Halter",
+  "movimento": "one arm supinated triceps extension"
+ },
+ {
+  "slug": "one-half-locust",
+  "nome": "One Half Locust",
+  "grupo": "Pernas",
+  "equipamento": "Peso corporal",
+  "movimento": "one half locust"
+ },
+ {
+  "slug": "one-handed-hang",
+  "nome": "One Handed Hang",
+  "grupo": "Costas",
+  "equipamento": "Outro",
+  "movimento": "one handed hang"
+ },
+ {
+  "slug": "one-knee-to-chest",
+  "nome": "One Knee To Chest",
+  "grupo": "Glúteos",
+  "equipamento": "Peso corporal",
+  "movimento": "one knee to chest"
+ },
+ {
+  "slug": "one-leg-barbell-squat",
+  "nome": "One Leg Barbell Squat",
+  "grupo": "Pernas",
+  "equipamento": "Barra",
+  "movimento": "one leg squat"
+ },
+ {
+  "slug": "one-arm-dumbbell-row",
+  "nome": "One-Arm Dumbbell Row",
+  "grupo": "Costas",
+  "equipamento": "Halter",
+  "movimento": "one arm row"
+ },
+ {
+  "slug": "one-arm-flat-bench-dumbbell-flye",
+  "nome": "One-Arm Flat Bench Dumbbell Flye",
+  "grupo": "Peito",
+  "equipamento": "Halter",
+  "movimento": "one arm flat bench flye"
+ },
+ {
+  "slug": "one-arm-high-pulley-cable-side-bends",
+  "nome": "One-Arm High-Pulley Cable Side Bends",
+  "grupo": "Abdômen",
+  "equipamento": "Polia",
+  "movimento": "one arm high pulley side bends"
+ },
+ {
+  "slug": "one-arm-incline-lateral-raise",
+  "nome": "One-Arm Incline Lateral Raise",
+  "grupo": "Ombros",
+  "equipamento": "Halter",
+  "movimento": "one arm incline lateral raise"
+ },
+ {
+  "slug": "one-arm-kettlebell-clean",
+  "nome": "One-Arm Kettlebell Clean",
+  "grupo": "Pernas",
+  "equipamento": "Kettlebell",
+  "movimento": "one arm clean"
+ },
+ {
+  "slug": "one-arm-kettlebell-clean-and-jerk",
+  "nome": "One-Arm Kettlebell Clean and Jerk",
+  "grupo": "Ombros",
+  "equipamento": "Kettlebell",
+  "movimento": "one arm clean and jerk"
+ },
+ {
+  "slug": "one-arm-kettlebell-floor-press",
+  "nome": "One-Arm Kettlebell Floor Press",
+  "grupo": "Peito",
+  "equipamento": "Kettlebell",
+  "movimento": "one arm floor press"
+ },
+ {
+  "slug": "one-arm-kettlebell-jerk",
+  "nome": "One-Arm Kettlebell Jerk",
+  "grupo": "Ombros",
+  "equipamento": "Kettlebell",
+  "movimento": "one arm jerk"
+ },
+ {
+  "slug": "one-arm-kettlebell-military-press-to-the-side",
+  "nome": "One-Arm Kettlebell Military Press To The Side",
+  "grupo": "Ombros",
+  "equipamento": "Kettlebell",
+  "movimento": "one arm military press to the side"
+ },
+ {
+  "slug": "one-arm-kettlebell-para-press",
+  "nome": "One-Arm Kettlebell Para Press",
+  "grupo": "Ombros",
+  "equipamento": "Kettlebell",
+  "movimento": "one arm para press"
+ },
+ {
+  "slug": "one-arm-kettlebell-push-press",
+  "nome": "One-Arm Kettlebell Push Press",
+  "grupo": "Ombros",
+  "equipamento": "Kettlebell",
+  "movimento": "one arm push press"
+ },
+ {
+  "slug": "one-arm-kettlebell-row",
+  "nome": "One-Arm Kettlebell Row",
+  "grupo": "Costas",
+  "equipamento": "Kettlebell",
+  "movimento": "one arm row"
+ },
+ {
+  "slug": "one-arm-kettlebell-snatch",
+  "nome": "One-Arm Kettlebell Snatch",
+  "grupo": "Ombros",
+  "equipamento": "Kettlebell",
+  "movimento": "one arm snatch"
+ },
+ {
+  "slug": "one-arm-kettlebell-split-jerk",
+  "nome": "One-Arm Kettlebell Split Jerk",
+  "grupo": "Ombros",
+  "equipamento": "Kettlebell",
+  "movimento": "one arm split jerk"
+ },
+ {
+  "slug": "one-arm-kettlebell-split-snatch",
+  "nome": "One-Arm Kettlebell Split Snatch",
+  "grupo": "Ombros",
+  "equipamento": "Kettlebell",
+  "movimento": "one arm split snatch"
+ },
+ {
+  "slug": "one-arm-kettlebell-swings",
+  "nome": "One-Arm Kettlebell Swings",
+  "grupo": "Pernas",
+  "equipamento": "Kettlebell",
+  "movimento": "one arm swings"
+ },
+ {
+  "slug": "one-arm-long-bar-row",
+  "nome": "One-Arm Long Bar Row",
+  "grupo": "Costas",
+  "equipamento": "Barra",
+  "movimento": "one arm long bar row"
+ },
+ {
+  "slug": "one-arm-medicine-ball-slam",
+  "nome": "One-Arm Medicine Ball Slam",
+  "grupo": "Abdômen",
+  "equipamento": "Outro",
+  "movimento": "one arm medicine ball slam"
+ },
+ {
+  "slug": "one-arm-open-palm-kettlebell-clean",
+  "nome": "One-Arm Open Palm Kettlebell Clean",
+  "grupo": "Pernas",
+  "equipamento": "Kettlebell",
+  "movimento": "one arm open palm clean"
+ },
+ {
+  "slug": "one-arm-overhead-kettlebell-squats",
+  "nome": "One-Arm Overhead Kettlebell Squats",
+  "grupo": "Pernas",
+  "equipamento": "Kettlebell",
+  "movimento": "one arm overhead squats"
+ },
+ {
+  "slug": "one-arm-side-deadlift",
+  "nome": "One-Arm Side Deadlift",
+  "grupo": "Pernas",
+  "equipamento": "Barra",
+  "movimento": "one arm side deadlift"
+ },
+ {
+  "slug": "one-arm-side-laterals",
+  "nome": "One-Arm Side Laterals",
+  "grupo": "Ombros",
+  "equipamento": "Halter",
+  "movimento": "one arm side laterals"
+ },
+ {
+  "slug": "one-legged-cable-kickback",
+  "nome": "One-Legged Cable Kickback",
+  "grupo": "Glúteos",
+  "equipamento": "Polia",
+  "movimento": "one legged kickback"
+ },
+ {
+  "slug": "open-palm-kettlebell-clean",
+  "nome": "Open Palm Kettlebell Clean",
+  "grupo": "Pernas",
+  "equipamento": "Kettlebell",
+  "movimento": "open palm clean"
+ },
+ {
+  "slug": "otis-up",
+  "nome": "Otis-Up",
+  "grupo": "Abdômen",
+  "equipamento": "Outro",
+  "movimento": "otis up"
+ },
+ {
+  "slug": "overhead-cable-curl",
+  "nome": "Overhead Cable Curl",
+  "grupo": "Bíceps",
+  "equipamento": "Polia",
+  "movimento": "overhead curl"
+ },
+ {
+  "slug": "overhead-lat",
+  "nome": "Overhead Lat",
+  "grupo": "Costas",
+  "equipamento": "Outro",
+  "movimento": "overhead lat"
+ },
+ {
+  "slug": "overhead-slam",
+  "nome": "Overhead Slam",
+  "grupo": "Costas",
+  "equipamento": "Outro",
+  "movimento": "overhead slam"
+ },
+ {
+  "slug": "overhead-squat",
+  "nome": "Overhead Squat",
+  "grupo": "Pernas",
+  "equipamento": "Barra",
+  "movimento": "overhead squat"
+ },
+ {
+  "slug": "overhead-stretch",
+  "nome": "Overhead Stretch",
+  "grupo": "Abdômen",
+  "equipamento": "Peso corporal",
+  "movimento": "overhead stretch"
+ },
+ {
+  "slug": "overhead-triceps",
+  "nome": "Overhead Triceps",
+  "grupo": "Tríceps",
+  "equipamento": "Peso corporal",
+  "movimento": "overhead triceps"
+ },
+ {
+  "slug": "pallof-press",
+  "nome": "Pallof Press",
+  "grupo": "Abdômen",
+  "equipamento": "Polia",
+  "movimento": "pallof press"
+ },
+ {
+  "slug": "pallof-press-with-rotation",
+  "nome": "Pallof Press With Rotation",
+  "grupo": "Abdômen",
+  "equipamento": "Polia",
+  "movimento": "pallof press with rotation"
+ },
+ {
+  "slug": "palms-down-dumbbell-wrist-curl-over-a-bench",
+  "nome": "Palms-Down Dumbbell Wrist Curl Over A Bench",
+  "grupo": "Antebraço",
+  "equipamento": "Halter",
+  "movimento": "palms down wrist curl over a bench"
+ },
+ {
+  "slug": "palms-down-wrist-curl-over-a-bench",
+  "nome": "Palms-Down Wrist Curl Over A Bench",
+  "grupo": "Antebraço",
+  "equipamento": "Barra",
+  "movimento": "palms down wrist curl over a bench"
+ },
+ {
+  "slug": "palms-up-barbell-wrist-curl-over-a-bench",
+  "nome": "Palms-Up Barbell Wrist Curl Over A Bench",
+  "grupo": "Antebraço",
+  "equipamento": "Barra",
+  "movimento": "palms up wrist curl over a bench"
+ },
+ {
+  "slug": "palms-up-dumbbell-wrist-curl-over-a-bench",
+  "nome": "Palms-Up Dumbbell Wrist Curl Over A Bench",
+  "grupo": "Antebraço",
+  "equipamento": "Halter",
+  "movimento": "palms up wrist curl over a bench"
+ },
+ {
+  "slug": "parallel-bar-dip",
+  "nome": "Parallel Bar Dip",
+  "grupo": "Tríceps",
+  "equipamento": "Outro",
+  "movimento": "parallel bar dip"
+ },
+ {
+  "slug": "pelvic-tilt-into-bridge",
+  "nome": "Pelvic Tilt Into Bridge",
+  "grupo": "Costas",
+  "equipamento": "Peso corporal",
+  "movimento": "pelvic tilt into bridge"
+ },
+ {
+  "slug": "peroneals-stretch",
+  "nome": "Peroneals Stretch",
+  "grupo": "Panturrilhas",
+  "equipamento": "Outro",
+  "movimento": "peroneals stretch"
+ },
+ {
+  "slug": "peroneals-smr",
+  "nome": "Peroneals-SMR",
+  "grupo": "Panturrilhas",
+  "equipamento": "Outro",
+  "movimento": "peroneals smr"
+ },
+ {
+  "slug": "physioball-hip-bridge",
+  "nome": "Physioball Hip Bridge",
+  "grupo": "Glúteos",
+  "equipamento": "Outro",
+  "movimento": "physioball hip bridge"
+ },
+ {
+  "slug": "pin-presses",
+  "nome": "Pin Presses",
+  "grupo": "Tríceps",
+  "equipamento": "Barra",
+  "movimento": "pin presses"
+ },
+ {
+  "slug": "piriformis-smr",
+  "nome": "Piriformis-SMR",
+  "grupo": "Glúteos",
+  "equipamento": "Outro",
+  "movimento": "piriformis smr"
+ },
+ {
+  "slug": "plank",
+  "nome": "Plank",
+  "grupo": "Abdômen",
+  "equipamento": "Peso corporal",
+  "movimento": "plank"
+ },
+ {
+  "slug": "plate-pinch",
+  "nome": "Plate Pinch",
+  "grupo": "Antebraço",
+  "equipamento": "Outro",
+  "movimento": "plate pinch"
+ },
+ {
+  "slug": "plate-twist",
+  "nome": "Plate Twist",
+  "grupo": "Abdômen",
+  "equipamento": "Outro",
+  "movimento": "plate twist"
+ },
+ {
+  "slug": "platform-hamstring-slides",
+  "nome": "Platform Hamstring Slides",
+  "grupo": "Pernas",
+  "equipamento": "Outro",
+  "movimento": "platform hamstring slides"
+ },
+ {
+  "slug": "plie-dumbbell-squat",
+  "nome": "Plie Dumbbell Squat",
+  "grupo": "Pernas",
+  "equipamento": "Halter",
+  "movimento": "plie squat"
+ },
+ {
+  "slug": "plyo-kettlebell-pushups",
+  "nome": "Plyo Kettlebell Pushups",
+  "grupo": "Peito",
+  "equipamento": "Kettlebell",
+  "movimento": "plyo pushups"
+ },
+ {
+  "slug": "plyo-push-up",
+  "nome": "Plyo Push-up",
+  "grupo": "Peito",
+  "equipamento": "Peso corporal",
+  "movimento": "plyo push up"
+ },
+ {
+  "slug": "posterior-tibialis-stretch",
+  "nome": "Posterior Tibialis Stretch",
+  "grupo": "Panturrilhas",
+  "equipamento": "Outro",
+  "movimento": "posterior tibialis stretch"
+ },
+ {
+  "slug": "power-clean",
+  "nome": "Power Clean",
+  "grupo": "Pernas",
+  "equipamento": "Barra",
+  "movimento": "power clean"
+ },
+ {
+  "slug": "power-clean-from-blocks",
+  "nome": "Power Clean from Blocks",
+  "grupo": "Pernas",
+  "equipamento": "Barra",
+  "movimento": "power clean from blocks"
+ },
+ {
+  "slug": "power-jerk",
+  "nome": "Power Jerk",
+  "grupo": "Pernas",
+  "equipamento": "Barra",
+  "movimento": "power jerk"
+ },
+ {
+  "slug": "power-partials",
+  "nome": "Power Partials",
+  "grupo": "Ombros",
+  "equipamento": "Halter",
+  "movimento": "power partials"
+ },
+ {
+  "slug": "power-snatch",
+  "nome": "Power Snatch",
+  "grupo": "Pernas",
+  "equipamento": "Barra",
+  "movimento": "power snatch"
+ },
+ {
+  "slug": "power-snatch-from-blocks",
+  "nome": "Power Snatch from Blocks",
+  "grupo": "Pernas",
+  "equipamento": "Barra",
+  "movimento": "power snatch from blocks"
+ },
+ {
+  "slug": "power-stairs",
+  "nome": "Power Stairs",
+  "grupo": "Pernas",
+  "equipamento": "Outro",
+  "movimento": "power stairs"
+ },
+ {
+  "slug": "preacher-curl",
+  "nome": "Preacher Curl",
+  "grupo": "Bíceps",
+  "equipamento": "Barra",
+  "movimento": "preacher curl"
+ },
+ {
+  "slug": "preacher-hammer-dumbbell-curl",
+  "nome": "Preacher Hammer Dumbbell Curl",
+  "grupo": "Bíceps",
+  "equipamento": "Halter",
+  "movimento": "preacher hammer curl"
+ },
+ {
+  "slug": "press-sit-up",
+  "nome": "Press Sit-Up",
+  "grupo": "Abdômen",
+  "equipamento": "Barra",
+  "movimento": "press sit up"
+ },
+ {
+  "slug": "prone-manual-hamstring",
+  "nome": "Prone Manual Hamstring",
+  "grupo": "Pernas",
+  "equipamento": "Peso corporal",
+  "movimento": "prone manual hamstring"
+ },
+ {
+  "slug": "prowler-sprint",
+  "nome": "Prowler Sprint",
+  "grupo": "Cardio",
+  "equipamento": "Outro",
+  "movimento": "prowler sprint"
+ },
+ {
+  "slug": "pull-through",
+  "nome": "Pull Through",
+  "grupo": "Glúteos",
+  "equipamento": "Polia",
+  "movimento": "pull through"
+ },
+ {
+  "slug": "pullups",
+  "nome": "Pullups",
+  "grupo": "Costas",
+  "equipamento": "Peso corporal",
+  "movimento": "pullups"
+ },
+ {
+  "slug": "push-press",
+  "nome": "Push Press",
+  "grupo": "Ombros",
+  "equipamento": "Barra",
+  "movimento": "push press"
+ },
+ {
+  "slug": "push-press-behind-the-neck",
+  "nome": "Push Press - Behind the Neck",
+  "grupo": "Ombros",
+  "equipamento": "Barra",
+  "movimento": "push press behind the neck"
+ },
+ {
+  "slug": "push-up-to-side-plank",
+  "nome": "Push Up to Side Plank",
+  "grupo": "Peito",
+  "equipamento": "Peso corporal",
+  "movimento": "push up to side plank"
+ },
+ {
+  "slug": "push-up-wide",
+  "nome": "Push-Up Wide",
+  "grupo": "Peito",
+  "equipamento": "Peso corporal",
+  "movimento": "push up wide"
+ },
+ {
+  "slug": "push-ups-close-triceps-position",
+  "nome": "Push-Ups - Close Triceps Position",
+  "grupo": "Tríceps",
+  "equipamento": "Peso corporal",
+  "movimento": "push ups close triceps position"
+ },
+ {
+  "slug": "push-ups-with-feet-elevated",
+  "nome": "Push-Ups With Feet Elevated",
+  "grupo": "Peito",
+  "equipamento": "Peso corporal",
+  "movimento": "push ups with feet elevated"
+ },
+ {
+  "slug": "push-ups-with-feet-on-an-exercise-ball",
+  "nome": "Push-Ups With Feet On An Exercise Ball",
+  "grupo": "Peito",
+  "equipamento": "Outro",
+  "movimento": "push ups with feet on an exercise ball"
+ },
+ {
+  "slug": "pushups",
+  "nome": "Pushups",
+  "grupo": "Peito",
+  "equipamento": "Peso corporal",
+  "movimento": "pushups"
+ },
+ {
+  "slug": "pushups-close-and-wide-hand-positions",
+  "nome": "Pushups (Close and Wide Hand Positions)",
+  "grupo": "Peito",
+  "equipamento": "Peso corporal",
+  "movimento": "pushups close and wide hand positions"
+ },
+ {
+  "slug": "pyramid",
+  "nome": "Pyramid",
+  "grupo": "Costas",
+  "equipamento": "Outro",
+  "movimento": "pyramid"
+ },
+ {
+  "slug": "quad-stretch",
+  "nome": "Quad Stretch",
+  "grupo": "Pernas",
+  "equipamento": "Outro",
+  "movimento": "quad stretch"
+ },
+ {
+  "slug": "quadriceps-smr",
+  "nome": "Quadriceps-SMR",
+  "grupo": "Pernas",
+  "equipamento": "Outro",
+  "movimento": "quadriceps smr"
+ },
+ {
+  "slug": "quick-leap",
+  "nome": "Quick Leap",
+  "grupo": "Pernas",
+  "equipamento": "Outro",
+  "movimento": "quick leap"
+ },
+ {
+  "slug": "rack-delivery",
+  "nome": "Rack Delivery",
+  "grupo": "Ombros",
+  "equipamento": "Barra",
+  "movimento": "rack delivery"
+ },
+ {
+  "slug": "rack-pull-with-bands",
+  "nome": "Rack Pull with Bands",
+  "grupo": "Costas",
+  "equipamento": "Barra",
+  "movimento": "rack pull"
+ },
+ {
+  "slug": "rack-pulls",
+  "nome": "Rack Pulls",
+  "grupo": "Costas",
+  "equipamento": "Barra",
+  "movimento": "rack pulls"
+ },
+ {
+  "slug": "rear-leg-raises",
+  "nome": "Rear Leg Raises",
+  "grupo": "Pernas",
+  "equipamento": "Peso corporal",
+  "movimento": "rear leg raises"
+ },
+ {
+  "slug": "recumbent-bike",
+  "nome": "Recumbent Bike",
+  "grupo": "Cardio",
+  "equipamento": "Máquina",
+  "movimento": "recumbent bike"
+ },
+ {
+  "slug": "return-push-from-stance",
+  "nome": "Return Push from Stance",
+  "grupo": "Ombros",
+  "equipamento": "Outro",
+  "movimento": "return push from stance"
+ },
+ {
+  "slug": "reverse-band-bench-press",
+  "nome": "Reverse Band Bench Press",
+  "grupo": "Tríceps",
+  "equipamento": "Barra",
+  "movimento": "reverse bench press"
+ },
+ {
+  "slug": "reverse-band-box-squat",
+  "nome": "Reverse Band Box Squat",
+  "grupo": "Pernas",
+  "equipamento": "Barra",
+  "movimento": "reverse box squat"
+ },
+ {
+  "slug": "reverse-band-deadlift",
+  "nome": "Reverse Band Deadlift",
+  "grupo": "Costas",
+  "equipamento": "Barra",
+  "movimento": "reverse deadlift"
+ },
+ {
+  "slug": "reverse-band-power-squat",
+  "nome": "Reverse Band Power Squat",
+  "grupo": "Pernas",
+  "equipamento": "Barra",
+  "movimento": "reverse power squat"
+ },
+ {
+  "slug": "reverse-band-sumo-deadlift",
+  "nome": "Reverse Band Sumo Deadlift",
+  "grupo": "Pernas",
+  "equipamento": "Barra",
+  "movimento": "reverse sumo deadlift"
+ },
+ {
+  "slug": "reverse-barbell-curl",
+  "nome": "Reverse Barbell Curl",
+  "grupo": "Bíceps",
+  "equipamento": "Barra",
+  "movimento": "reverse curl"
+ },
+ {
+  "slug": "reverse-barbell-preacher-curls",
+  "nome": "Reverse Barbell Preacher Curls",
+  "grupo": "Bíceps",
+  "equipamento": "Barra",
+  "movimento": "reverse preacher curls"
+ },
+ {
+  "slug": "reverse-cable-curl",
+  "nome": "Reverse Cable Curl",
+  "grupo": "Bíceps",
+  "equipamento": "Polia",
+  "movimento": "reverse curl"
+ },
+ {
+  "slug": "reverse-crunch",
+  "nome": "Reverse Crunch",
+  "grupo": "Abdômen",
+  "equipamento": "Peso corporal",
+  "movimento": "reverse crunch"
+ },
+ {
+  "slug": "reverse-flyes",
+  "nome": "Reverse Flyes",
+  "grupo": "Ombros",
+  "equipamento": "Halter",
+  "movimento": "reverse flyes"
+ },
+ {
+  "slug": "reverse-flyes-with-external-rotation",
+  "nome": "Reverse Flyes With External Rotation",
+  "grupo": "Ombros",
+  "equipamento": "Halter",
+  "movimento": "reverse flyes with external rotation"
+ },
+ {
+  "slug": "reverse-grip-bent-over-rows",
+  "nome": "Reverse Grip Bent-Over Rows",
+  "grupo": "Costas",
+  "equipamento": "Barra",
+  "movimento": "reverse grip bent over rows"
+ },
+ {
+  "slug": "reverse-grip-triceps-pushdown",
+  "nome": "Reverse Grip Triceps Pushdown",
+  "grupo": "Tríceps",
+  "equipamento": "Polia",
+  "movimento": "reverse grip triceps pushdown"
+ },
+ {
+  "slug": "reverse-hyperextension",
+  "nome": "Reverse Hyperextension",
+  "grupo": "Pernas",
+  "equipamento": "Máquina",
+  "movimento": "reverse hyperextension"
+ },
+ {
+  "slug": "reverse-lunge-with-torso-rotation",
+  "nome": "Reverse Lunge with Torso Rotation",
+  "grupo": "Costas",
+  "equipamento": "Peso corporal",
+  "movimento": "reverse lunge with torso rotation"
+ },
+ {
+  "slug": "reverse-machine-flyes",
+  "nome": "Reverse Machine Flyes",
+  "grupo": "Ombros",
+  "equipamento": "Máquina",
+  "movimento": "reverse flyes"
+ },
+ {
+  "slug": "reverse-plate-curls",
+  "nome": "Reverse Plate Curls",
+  "grupo": "Bíceps",
+  "equipamento": "Outro",
+  "movimento": "reverse plate curls"
+ },
+ {
+  "slug": "reverse-triceps-bench-press",
+  "nome": "Reverse Triceps Bench Press",
+  "grupo": "Tríceps",
+  "equipamento": "Barra",
+  "movimento": "reverse triceps bench press"
+ },
+ {
+  "slug": "rhomboids-smr",
+  "nome": "Rhomboids-SMR",
+  "grupo": "Costas",
+  "equipamento": "Outro",
+  "movimento": "rhomboids smr"
+ },
+ {
+  "slug": "rickshaw-carry",
+  "nome": "Rickshaw Carry",
+  "grupo": "Antebraço",
+  "equipamento": "Outro",
+  "movimento": "rickshaw carry"
+ },
+ {
+  "slug": "rickshaw-deadlift",
+  "nome": "Rickshaw Deadlift",
+  "grupo": "Pernas",
+  "equipamento": "Outro",
+  "movimento": "rickshaw deadlift"
+ },
+ {
+  "slug": "ring-dips",
+  "nome": "Ring Dips",
+  "grupo": "Tríceps",
+  "equipamento": "Outro",
+  "movimento": "ring dips"
+ },
+ {
+  "slug": "rocket-jump",
+  "nome": "Rocket Jump",
+  "grupo": "Pernas",
+  "equipamento": "Peso corporal",
+  "movimento": "rocket jump"
+ },
+ {
+  "slug": "rocking-standing-calf-raise",
+  "nome": "Rocking Standing Calf Raise",
+  "grupo": "Panturrilhas",
+  "equipamento": "Barra",
+  "movimento": "rocking standing calf raise"
+ },
+ {
+  "slug": "rocky-pull-ups-pulldowns",
+  "nome": "Rocky Pull-Ups/Pulldowns",
+  "grupo": "Costas",
+  "equipamento": "Outro",
+  "movimento": "rocky pull ups pulldowns"
+ },
+ {
+  "slug": "romanian-deadlift",
+  "nome": "Romanian Deadlift",
+  "grupo": "Pernas",
+  "equipamento": "Barra",
+  "movimento": "romanian deadlift"
+ },
+ {
+  "slug": "romanian-deadlift-from-deficit",
+  "nome": "Romanian Deadlift from Deficit",
+  "grupo": "Pernas",
+  "equipamento": "Barra",
+  "movimento": "romanian deadlift from deficit"
+ },
+ {
+  "slug": "rope-climb",
+  "nome": "Rope Climb",
+  "grupo": "Costas",
+  "equipamento": "Outro",
+  "movimento": "rope climb"
+ },
+ {
+  "slug": "rope-crunch",
+  "nome": "Rope Crunch",
+  "grupo": "Abdômen",
+  "equipamento": "Polia",
+  "movimento": "rope crunch"
+ },
+ {
+  "slug": "rope-jumping",
+  "nome": "Rope Jumping",
+  "grupo": "Cardio",
+  "equipamento": "Outro",
+  "movimento": "rope jumping"
+ },
+ {
+  "slug": "rope-straight-arm-pulldown",
+  "nome": "Rope Straight-Arm Pulldown",
+  "grupo": "Costas",
+  "equipamento": "Polia",
+  "movimento": "rope straight arm pulldown"
+ },
+ {
+  "slug": "round-the-world-shoulder-stretch",
+  "nome": "Round The World Shoulder Stretch",
+  "grupo": "Ombros",
+  "equipamento": "Outro",
+  "movimento": "round the world shoulder stretch"
+ },
+ {
+  "slug": "rowing-on-water",
+  "nome": "Rowing, On Water",
+  "grupo": "Cardio",
+  "equipamento": "Outro",
+  "movimento": "rowing on water"
+ },
+ {
+  "slug": "rowing-stationary",
+  "nome": "Rowing, Stationary",
+  "grupo": "Cardio",
+  "equipamento": "Máquina",
+  "movimento": "rowing stationary"
+ },
+ {
+  "slug": "rucking",
+  "nome": "Rucking",
+  "grupo": "Cardio",
+  "equipamento": "Outro",
+  "movimento": "rucking"
+ },
+ {
+  "slug": "runner-s-stretch",
+  "nome": "Runner's Stretch",
+  "grupo": "Pernas",
+  "equipamento": "Peso corporal",
+  "movimento": "runner s stretch"
+ },
+ {
+  "slug": "running-outdoor",
+  "nome": "Running, Outdoor",
+  "grupo": "Cardio",
+  "equipamento": "Peso corporal",
+  "movimento": "running outdoor"
+ },
+ {
+  "slug": "running-treadmill",
+  "nome": "Running, Treadmill",
+  "grupo": "Cardio",
+  "equipamento": "Máquina",
+  "movimento": "running treadmill"
+ },
+ {
+  "slug": "russian-twist",
+  "nome": "Russian Twist",
+  "grupo": "Abdômen",
+  "equipamento": "Peso corporal",
+  "movimento": "russian twist"
+ },
+ {
+  "slug": "sandbag-load",
+  "nome": "Sandbag Load",
+  "grupo": "Pernas",
+  "equipamento": "Outro",
+  "movimento": "sandbag load"
+ },
+ {
+  "slug": "scapular-pull-up",
+  "nome": "Scapular Pull-Up",
+  "grupo": "Trapézio",
+  "equipamento": "Peso corporal",
+  "movimento": "scapular pull up"
+ },
+ {
+  "slug": "scissor-kick",
+  "nome": "Scissor Kick",
+  "grupo": "Abdômen",
+  "equipamento": "Peso corporal",
+  "movimento": "scissor kick"
+ },
+ {
+  "slug": "scissors-jump",
+  "nome": "Scissors Jump",
+  "grupo": "Pernas",
+  "equipamento": "Peso corporal",
+  "movimento": "scissors jump"
+ },
+ {
+  "slug": "seated-band-hamstring-curl",
+  "nome": "Seated Band Hamstring Curl",
+  "grupo": "Pernas",
+  "equipamento": "Outro",
+  "movimento": "seated hamstring curl"
+ },
+ {
+  "slug": "seated-barbell-military-press",
+  "nome": "Seated Barbell Military Press",
+  "grupo": "Ombros",
+  "equipamento": "Barra",
+  "movimento": "seated military press"
+ },
+ {
+  "slug": "seated-barbell-twist",
+  "nome": "Seated Barbell Twist",
+  "grupo": "Abdômen",
+  "equipamento": "Barra",
+  "movimento": "seated twist"
+ },
+ {
+  "slug": "seated-bent-over-one-arm-dumbbell-triceps-extension",
+  "nome": "Seated Bent-Over One-Arm Dumbbell Triceps Extension",
+  "grupo": "Tríceps",
+  "equipamento": "Halter",
+  "movimento": "seated bent over one arm triceps extension"
+ },
+ {
+  "slug": "seated-bent-over-rear-delt-raise",
+  "nome": "Seated Bent-Over Rear Delt Raise",
+  "grupo": "Ombros",
+  "equipamento": "Halter",
+  "movimento": "seated bent over rear delt raise"
+ },
+ {
+  "slug": "seated-bent-over-two-arm-dumbbell-triceps-extension",
+  "nome": "Seated Bent-Over Two-Arm Dumbbell Triceps Extension",
+  "grupo": "Tríceps",
+  "equipamento": "Halter",
+  "movimento": "seated bent over two arm triceps extension"
+ },
+ {
+  "slug": "seated-biceps",
+  "nome": "Seated Biceps",
+  "grupo": "Bíceps",
+  "equipamento": "Peso corporal",
+  "movimento": "seated biceps"
+ },
+ {
+  "slug": "seated-cable-rows",
+  "nome": "Seated Cable Rows",
+  "grupo": "Costas",
+  "equipamento": "Polia",
+  "movimento": "seated rows"
+ },
+ {
+  "slug": "seated-cable-shoulder-press",
+  "nome": "Seated Cable Shoulder Press",
+  "grupo": "Ombros",
+  "equipamento": "Polia",
+  "movimento": "seated shoulder press"
+ },
+ {
+  "slug": "seated-calf-raise",
+  "nome": "Seated Calf Raise",
+  "grupo": "Panturrilhas",
+  "equipamento": "Máquina",
+  "movimento": "seated calf raise"
+ },
+ {
+  "slug": "seated-calf-stretch",
+  "nome": "Seated Calf Stretch",
+  "grupo": "Panturrilhas",
+  "equipamento": "Peso corporal",
+  "movimento": "seated calf stretch"
+ },
+ {
+  "slug": "seated-close-grip-concentration-barbell-curl",
+  "nome": "Seated Close-Grip Concentration Barbell Curl",
+  "grupo": "Bíceps",
+  "equipamento": "Barra",
+  "movimento": "seated close grip concentration curl"
+ },
+ {
+  "slug": "seated-dumbbell-curl",
+  "nome": "Seated Dumbbell Curl",
+  "grupo": "Bíceps",
+  "equipamento": "Halter",
+  "movimento": "seated curl"
+ },
+ {
+  "slug": "seated-dumbbell-inner-biceps-curl",
+  "nome": "Seated Dumbbell Inner Biceps Curl",
+  "grupo": "Bíceps",
+  "equipamento": "Halter",
+  "movimento": "seated inner biceps curl"
+ },
+ {
+  "slug": "seated-dumbbell-palms-down-wrist-curl",
+  "nome": "Seated Dumbbell Palms-Down Wrist Curl",
+  "grupo": "Antebraço",
+  "equipamento": "Halter",
+  "movimento": "seated palms down wrist curl"
+ },
+ {
+  "slug": "seated-dumbbell-palms-up-wrist-curl",
+  "nome": "Seated Dumbbell Palms-Up Wrist Curl",
+  "grupo": "Antebraço",
+  "equipamento": "Halter",
+  "movimento": "seated palms up wrist curl"
+ },
+ {
+  "slug": "seated-dumbbell-press",
+  "nome": "Seated Dumbbell Press",
+  "grupo": "Ombros",
+  "equipamento": "Halter",
+  "movimento": "seated press"
+ },
+ {
+  "slug": "seated-flat-bench-leg-pull-in",
+  "nome": "Seated Flat Bench Leg Pull-In",
+  "grupo": "Abdômen",
+  "equipamento": "Peso corporal",
+  "movimento": "seated flat bench leg pull in"
+ },
+ {
+  "slug": "seated-floor-hamstring-stretch",
+  "nome": "Seated Floor Hamstring Stretch",
+  "grupo": "Pernas",
+  "equipamento": "Peso corporal",
+  "movimento": "seated floor hamstring stretch"
+ },
+ {
+  "slug": "seated-front-deltoid",
+  "nome": "Seated Front Deltoid",
+  "grupo": "Ombros",
+  "equipamento": "Peso corporal",
+  "movimento": "seated front deltoid"
+ },
+ {
+  "slug": "seated-glute",
+  "nome": "Seated Glute",
+  "grupo": "Glúteos",
+  "equipamento": "Peso corporal",
+  "movimento": "seated glute"
+ },
+ {
+  "slug": "seated-good-mornings",
+  "nome": "Seated Good Mornings",
+  "grupo": "Costas",
+  "equipamento": "Barra",
+  "movimento": "seated good mornings"
+ },
+ {
+  "slug": "seated-hamstring",
+  "nome": "Seated Hamstring",
+  "grupo": "Pernas",
+  "equipamento": "Peso corporal",
+  "movimento": "seated hamstring"
+ },
+ {
+  "slug": "seated-hamstring-and-calf-stretch",
+  "nome": "Seated Hamstring and Calf Stretch",
+  "grupo": "Pernas",
+  "equipamento": "Outro",
+  "movimento": "seated hamstring and calf stretch"
+ },
+ {
+  "slug": "seated-head-harness-neck-resistance",
+  "nome": "Seated Head Harness Neck Resistance",
+  "grupo": "Outro",
+  "equipamento": "Outro",
+  "movimento": "seated head harness neck resistance"
+ },
+ {
+  "slug": "seated-leg-curl",
+  "nome": "Seated Leg Curl",
+  "grupo": "Pernas",
+  "equipamento": "Máquina",
+  "movimento": "seated leg curl"
+ },
+ {
+  "slug": "seated-leg-tucks",
+  "nome": "Seated Leg Tucks",
+  "grupo": "Abdômen",
+  "equipamento": "Peso corporal",
+  "movimento": "seated leg tucks"
+ },
+ {
+  "slug": "seated-one-arm-cable-pulley-rows",
+  "nome": "Seated One-arm Cable Pulley Rows",
+  "grupo": "Costas",
+  "equipamento": "Polia",
+  "movimento": "seated one arm pulley rows"
+ },
+ {
+  "slug": "seated-one-arm-dumbbell-palms-down-wrist-curl",
+  "nome": "Seated One-Arm Dumbbell Palms-Down Wrist Curl",
+  "grupo": "Antebraço",
+  "equipamento": "Halter",
+  "movimento": "seated one arm palms down wrist curl"
+ },
+ {
+  "slug": "seated-one-arm-dumbbell-palms-up-wrist-curl",
+  "nome": "Seated One-Arm Dumbbell Palms-Up Wrist Curl",
+  "grupo": "Antebraço",
+  "equipamento": "Halter",
+  "movimento": "seated one arm palms up wrist curl"
+ },
+ {
+  "slug": "seated-overhead-stretch",
+  "nome": "Seated Overhead Stretch",
+  "grupo": "Abdômen",
+  "equipamento": "Peso corporal",
+  "movimento": "seated overhead stretch"
+ },
+ {
+  "slug": "seated-palm-up-barbell-wrist-curl",
+  "nome": "Seated Palm-Up Barbell Wrist Curl",
+  "grupo": "Antebraço",
+  "equipamento": "Barra",
+  "movimento": "seated palm up wrist curl"
+ },
+ {
+  "slug": "seated-palms-down-barbell-wrist-curl",
+  "nome": "Seated Palms-Down Barbell Wrist Curl",
+  "grupo": "Antebraço",
+  "equipamento": "Barra",
+  "movimento": "seated palms down wrist curl"
+ },
+ {
+  "slug": "seated-side-lateral-raise",
+  "nome": "Seated Side Lateral Raise",
+  "grupo": "Ombros",
+  "equipamento": "Halter",
+  "movimento": "seated side lateral raise"
+ },
+ {
+  "slug": "seated-spinal-twist",
+  "nome": "Seated Spinal Twist",
+  "grupo": "Costas",
+  "equipamento": "Peso corporal",
+  "movimento": "seated spinal twist"
+ },
+ {
+  "slug": "seated-triceps-press",
+  "nome": "Seated Triceps Press",
+  "grupo": "Tríceps",
+  "equipamento": "Halter",
+  "movimento": "seated triceps press"
+ },
+ {
+  "slug": "seated-two-arm-palms-up-low-pulley-wrist-curl",
+  "nome": "Seated Two-Arm Palms-Up Low-Pulley Wrist Curl",
+  "grupo": "Antebraço",
+  "equipamento": "Polia",
+  "movimento": "seated two arm palms up low pulley wrist curl"
+ },
+ {
+  "slug": "see-saw-press-alternating-side-press",
+  "nome": "See-Saw Press (Alternating Side Press)",
+  "grupo": "Ombros",
+  "equipamento": "Halter",
+  "movimento": "see saw press alternating side press"
+ },
+ {
+  "slug": "shadow-boxing",
+  "nome": "Shadow Boxing",
+  "grupo": "Cardio",
+  "equipamento": "Peso corporal",
+  "movimento": "shadow boxing"
+ },
+ {
+  "slug": "shotgun-row",
+  "nome": "Shotgun Row",
+  "grupo": "Costas",
+  "equipamento": "Polia",
+  "movimento": "shotgun row"
+ },
+ {
+  "slug": "shoulder-circles",
+  "nome": "Shoulder Circles",
+  "grupo": "Ombros",
+  "equipamento": "Peso corporal",
+  "movimento": "shoulder circles"
+ },
+ {
+  "slug": "shoulder-press-with-bands",
+  "nome": "Shoulder Press - With Bands",
+  "grupo": "Ombros",
+  "equipamento": "Elástico",
+  "movimento": "shoulder press"
+ },
+ {
+  "slug": "shoulder-raise",
+  "nome": "Shoulder Raise",
+  "grupo": "Ombros",
+  "equipamento": "Peso corporal",
+  "movimento": "shoulder raise"
+ },
+ {
+  "slug": "shoulder-stretch",
+  "nome": "Shoulder Stretch",
+  "grupo": "Ombros",
+  "equipamento": "Peso corporal",
+  "movimento": "shoulder stretch"
+ },
+ {
+  "slug": "shuttle-runs",
+  "nome": "Shuttle Runs",
+  "grupo": "Cardio",
+  "equipamento": "Outro",
+  "movimento": "shuttle runs"
+ },
+ {
+  "slug": "side-bridge",
+  "nome": "Side Bridge",
+  "grupo": "Abdômen",
+  "equipamento": "Peso corporal",
+  "movimento": "side bridge"
+ },
+ {
+  "slug": "side-hop-sprint",
+  "nome": "Side Hop-Sprint",
+  "grupo": "Pernas",
+  "equipamento": "Outro",
+  "movimento": "side hop sprint"
+ },
+ {
+  "slug": "side-jackknife",
+  "nome": "Side Jackknife",
+  "grupo": "Abdômen",
+  "equipamento": "Peso corporal",
+  "movimento": "side jackknife"
+ },
+ {
+  "slug": "side-lateral-raise",
+  "nome": "Side Lateral Raise",
+  "grupo": "Ombros",
+  "equipamento": "Halter",
+  "movimento": "side lateral raise"
+ },
+ {
+  "slug": "side-laterals-to-front-raise",
+  "nome": "Side Laterals to Front Raise",
+  "grupo": "Ombros",
+  "equipamento": "Halter",
+  "movimento": "side laterals to front raise"
+ },
+ {
+  "slug": "side-leg-raises",
+  "nome": "Side Leg Raises",
+  "grupo": "Pernas",
+  "equipamento": "Peso corporal",
+  "movimento": "side leg raises"
+ },
+ {
+  "slug": "side-lying-groin-stretch",
+  "nome": "Side Lying Groin Stretch",
+  "grupo": "Pernas",
+  "equipamento": "Peso corporal",
+  "movimento": "side lying groin stretch"
+ },
+ {
+  "slug": "side-neck-stretch",
+  "nome": "Side Neck Stretch",
+  "grupo": "Outro",
+  "equipamento": "Peso corporal",
+  "movimento": "side neck stretch"
+ },
+ {
+  "slug": "side-standing-long-jump",
+  "nome": "Side Standing Long Jump",
+  "grupo": "Pernas",
+  "equipamento": "Peso corporal",
+  "movimento": "side standing long jump"
+ },
+ {
+  "slug": "side-to-side-box-shuffle",
+  "nome": "Side to Side Box Shuffle",
+  "grupo": "Pernas",
+  "equipamento": "Outro",
+  "movimento": "side to side box shuffle"
+ },
+ {
+  "slug": "side-to-side-chins",
+  "nome": "Side To Side Chins",
+  "grupo": "Costas",
+  "equipamento": "Outro",
+  "movimento": "side to side chins"
+ },
+ {
+  "slug": "side-wrist-pull",
+  "nome": "Side Wrist Pull",
+  "grupo": "Ombros",
+  "equipamento": "Peso corporal",
+  "movimento": "side wrist pull"
+ },
+ {
+  "slug": "side-lying-floor-stretch",
+  "nome": "Side-Lying Floor Stretch",
+  "grupo": "Costas",
+  "equipamento": "Peso corporal",
+  "movimento": "side lying floor stretch"
+ },
+ {
+  "slug": "single-dumbbell-raise",
+  "nome": "Single Dumbbell Raise",
+  "grupo": "Ombros",
+  "equipamento": "Halter",
+  "movimento": "single raise"
+ },
+ {
+  "slug": "single-leg-butt-kick",
+  "nome": "Single Leg Butt Kick",
+  "grupo": "Pernas",
+  "equipamento": "Peso corporal",
+  "movimento": "single leg butt kick"
+ },
+ {
+  "slug": "single-leg-glute-bridge",
+  "nome": "Single Leg Glute Bridge",
+  "grupo": "Glúteos",
+  "equipamento": "Peso corporal",
+  "movimento": "single leg glute bridge"
+ },
+ {
+  "slug": "single-leg-push-off",
+  "nome": "Single Leg Push-off",
+  "grupo": "Pernas",
+  "equipamento": "Outro",
+  "movimento": "single leg push off"
+ },
+ {
+  "slug": "single-arm-cable-crossover",
+  "nome": "Single-Arm Cable Crossover",
+  "grupo": "Peito",
+  "equipamento": "Polia",
+  "movimento": "single arm crossover"
+ },
+ {
+  "slug": "single-arm-linear-jammer",
+  "nome": "Single-Arm Linear Jammer",
+  "grupo": "Ombros",
+  "equipamento": "Barra",
+  "movimento": "single arm linear jammer"
+ },
+ {
+  "slug": "single-arm-push-up",
+  "nome": "Single-Arm Push-Up",
+  "grupo": "Peito",
+  "equipamento": "Peso corporal",
+  "movimento": "single arm push up"
+ },
+ {
+  "slug": "single-cone-sprint-drill",
+  "nome": "Single-Cone Sprint Drill",
+  "grupo": "Pernas",
+  "equipamento": "Outro",
+  "movimento": "single cone sprint drill"
+ },
+ {
+  "slug": "single-leg-high-box-squat",
+  "nome": "Single-Leg High Box Squat",
+  "grupo": "Pernas",
+  "equipamento": "Outro",
+  "movimento": "single leg high box squat"
+ },
+ {
+  "slug": "single-leg-hop-progression",
+  "nome": "Single-Leg Hop Progression",
+  "grupo": "Pernas",
+  "equipamento": "Outro",
+  "movimento": "single leg hop progression"
+ },
+ {
+  "slug": "single-leg-lateral-hop",
+  "nome": "Single-Leg Lateral Hop",
+  "grupo": "Pernas",
+  "equipamento": "Outro",
+  "movimento": "single leg lateral hop"
+ },
+ {
+  "slug": "single-leg-leg-extension",
+  "nome": "Single-Leg Leg Extension",
+  "grupo": "Pernas",
+  "equipamento": "Máquina",
+  "movimento": "single leg leg extension"
+ },
+ {
+  "slug": "single-leg-stride-jump",
+  "nome": "Single-Leg Stride Jump",
+  "grupo": "Pernas",
+  "equipamento": "Outro",
+  "movimento": "single leg stride jump"
+ },
+ {
+  "slug": "sissy-squat",
+  "nome": "Sissy Squat",
+  "grupo": "Pernas",
+  "equipamento": "Peso corporal",
+  "movimento": "sissy squat"
+ },
+ {
+  "slug": "sit-squats",
+  "nome": "Sit Squats",
+  "grupo": "Pernas",
+  "equipamento": "Peso corporal",
+  "movimento": "sit squats"
+ },
+ {
+  "slug": "sit-up",
+  "nome": "Sit-Up",
+  "grupo": "Abdômen",
+  "equipamento": "Peso corporal",
+  "movimento": "sit up"
+ },
+ {
+  "slug": "skating",
+  "nome": "Skating",
+  "grupo": "Cardio",
+  "equipamento": "Outro",
+  "movimento": "skating"
+ },
+ {
+  "slug": "sled-drag-harness",
+  "nome": "Sled Drag - Harness",
+  "grupo": "Pernas",
+  "equipamento": "Outro",
+  "movimento": "sled drag harness"
+ },
+ {
+  "slug": "sled-overhead-backward-walk",
+  "nome": "Sled Overhead Backward Walk",
+  "grupo": "Ombros",
+  "equipamento": "Outro",
+  "movimento": "sled overhead backward walk"
+ },
+ {
+  "slug": "sled-overhead-triceps-extension",
+  "nome": "Sled Overhead Triceps Extension",
+  "grupo": "Tríceps",
+  "equipamento": "Outro",
+  "movimento": "sled overhead triceps extension"
+ },
+ {
+  "slug": "sled-push",
+  "nome": "Sled Push",
+  "grupo": "Pernas",
+  "equipamento": "Outro",
+  "movimento": "sled push"
+ },
+ {
+  "slug": "sled-reverse-flye",
+  "nome": "Sled Reverse Flye",
+  "grupo": "Ombros",
+  "equipamento": "Outro",
+  "movimento": "sled reverse flye"
+ },
+ {
+  "slug": "sled-row",
+  "nome": "Sled Row",
+  "grupo": "Costas",
+  "equipamento": "Outro",
+  "movimento": "sled row"
+ },
+ {
+  "slug": "sledgehammer-swings",
+  "nome": "Sledgehammer Swings",
+  "grupo": "Abdômen",
+  "equipamento": "Outro",
+  "movimento": "sledgehammer swings"
+ },
+ {
+  "slug": "smith-incline-shoulder-raise",
+  "nome": "Smith Incline Shoulder Raise",
+  "grupo": "Ombros",
+  "equipamento": "Smith",
+  "movimento": "incline shoulder raise"
+ },
+ {
+  "slug": "smith-machine-behind-the-back-shrug",
+  "nome": "Smith Machine Behind the Back Shrug",
+  "grupo": "Trapézio",
+  "equipamento": "Smith",
+  "movimento": "behind the back shrug"
+ },
+ {
+  "slug": "smith-machine-bench-press",
+  "nome": "Smith Machine Bench Press",
+  "grupo": "Peito",
+  "equipamento": "Smith",
+  "movimento": "bench press"
+ },
+ {
+  "slug": "smith-machine-bent-over-row",
+  "nome": "Smith Machine Bent Over Row",
+  "grupo": "Costas",
+  "equipamento": "Smith",
+  "movimento": "bent over row"
+ },
+ {
+  "slug": "smith-machine-bulgarian-split-squat",
+  "nome": "Smith Machine Bulgarian Split Squat",
+  "grupo": "Pernas",
+  "equipamento": "Smith",
+  "movimento": "bulgarian split squat"
+ },
+ {
+  "slug": "smith-machine-calf-raise",
+  "nome": "Smith Machine Calf Raise",
+  "grupo": "Panturrilhas",
+  "equipamento": "Smith",
+  "movimento": "calf raise"
+ },
+ {
+  "slug": "smith-machine-close-grip-bench-press",
+  "nome": "Smith Machine Close-Grip Bench Press",
+  "grupo": "Tríceps",
+  "equipamento": "Smith",
+  "movimento": "close grip bench press"
+ },
+ {
+  "slug": "smith-machine-decline-press",
+  "nome": "Smith Machine Decline Press",
+  "grupo": "Peito",
+  "equipamento": "Smith",
+  "movimento": "decline press"
+ },
+ {
+  "slug": "smith-machine-drag-curl",
+  "nome": "Smith Machine Drag Curl",
+  "grupo": "Bíceps",
+  "equipamento": "Smith",
+  "movimento": "drag curl"
+ },
+ {
+  "slug": "smith-machine-hang-power-clean",
+  "nome": "Smith Machine Hang Power Clean",
+  "grupo": "Pernas",
+  "equipamento": "Smith",
+  "movimento": "hang power clean"
+ },
+ {
+  "slug": "smith-machine-hip-raise",
+  "nome": "Smith Machine Hip Raise",
+  "grupo": "Abdômen",
+  "equipamento": "Smith",
+  "movimento": "hip raise"
+ },
+ {
+  "slug": "smith-machine-hip-thrust",
+  "nome": "Smith Machine Hip Thrust",
+  "grupo": "Glúteos",
+  "equipamento": "Smith",
+  "movimento": "hip thrust"
+ },
+ {
+  "slug": "smith-machine-incline-bench-press",
+  "nome": "Smith Machine Incline Bench Press",
+  "grupo": "Peito",
+  "equipamento": "Smith",
+  "movimento": "incline bench press"
+ },
+ {
+  "slug": "smith-machine-jm-press",
+  "nome": "Smith Machine JM Press",
+  "grupo": "Tríceps",
+  "equipamento": "Smith",
+  "movimento": "jm press"
+ },
+ {
+  "slug": "smith-machine-kelso-shrug",
+  "nome": "Smith Machine Kelso Shrug",
+  "grupo": "Trapézio",
+  "equipamento": "Smith",
+  "movimento": "kelso shrug"
+ },
+ {
+  "slug": "smith-machine-leg-press",
+  "nome": "Smith Machine Leg Press",
+  "grupo": "Pernas",
+  "equipamento": "Smith",
+  "movimento": "leg press"
+ },
+ {
+  "slug": "smith-machine-one-arm-upright-row",
+  "nome": "Smith Machine One-Arm Upright Row",
+  "grupo": "Ombros",
+  "equipamento": "Smith",
+  "movimento": "one arm upright row"
+ },
+ {
+  "slug": "smith-machine-overhead-shoulder-press",
+  "nome": "Smith Machine Overhead Shoulder Press",
+  "grupo": "Ombros",
+  "equipamento": "Smith",
+  "movimento": "overhead shoulder press"
+ },
+ {
+  "slug": "smith-machine-pistol-squat",
+  "nome": "Smith Machine Pistol Squat",
+  "grupo": "Pernas",
+  "equipamento": "Smith",
+  "movimento": "pistol squat"
+ },
+ {
+  "slug": "smith-machine-reverse-calf-raises",
+  "nome": "Smith Machine Reverse Calf Raises",
+  "grupo": "Panturrilhas",
+  "equipamento": "Smith",
+  "movimento": "reverse calf raises"
+ },
+ {
+  "slug": "smith-machine-squat",
+  "nome": "Smith Machine Squat",
+  "grupo": "Pernas",
+  "equipamento": "Smith",
+  "movimento": "squat"
+ },
+ {
+  "slug": "smith-machine-stiff-legged-deadlift",
+  "nome": "Smith Machine Stiff-Legged Deadlift",
+  "grupo": "Pernas",
+  "equipamento": "Smith",
+  "movimento": "stiff legged deadlift"
+ },
+ {
+  "slug": "smith-machine-upright-row",
+  "nome": "Smith Machine Upright Row",
+  "grupo": "Trapézio",
+  "equipamento": "Smith",
+  "movimento": "upright row"
+ },
+ {
+  "slug": "smith-single-leg-split-squat",
+  "nome": "Smith Single-Leg Split Squat",
+  "grupo": "Pernas",
+  "equipamento": "Smith",
+  "movimento": "single leg split squat"
+ },
+ {
+  "slug": "snatch",
+  "nome": "Snatch",
+  "grupo": "Pernas",
+  "equipamento": "Barra",
+  "movimento": "snatch"
+ },
+ {
+  "slug": "snatch-balance",
+  "nome": "Snatch Balance",
+  "grupo": "Pernas",
+  "equipamento": "Barra",
+  "movimento": "snatch balance"
+ },
+ {
+  "slug": "snatch-deadlift",
+  "nome": "Snatch Deadlift",
+  "grupo": "Pernas",
+  "equipamento": "Barra",
+  "movimento": "snatch deadlift"
+ },
+ {
+  "slug": "snatch-from-blocks",
+  "nome": "Snatch from Blocks",
+  "grupo": "Pernas",
+  "equipamento": "Barra",
+  "movimento": "snatch from blocks"
+ },
+ {
+  "slug": "snatch-pull",
+  "nome": "Snatch Pull",
+  "grupo": "Pernas",
+  "equipamento": "Barra",
+  "movimento": "snatch pull"
+ },
+ {
+  "slug": "snatch-shrug",
+  "nome": "Snatch Shrug",
+  "grupo": "Trapézio",
+  "equipamento": "Barra",
+  "movimento": "snatch shrug"
+ },
+ {
+  "slug": "speed-band-overhead-triceps",
+  "nome": "Speed Band Overhead Triceps",
+  "grupo": "Tríceps",
+  "equipamento": "Elástico",
+  "movimento": "speed overhead triceps"
+ },
+ {
+  "slug": "speed-box-squat",
+  "nome": "Speed Box Squat",
+  "grupo": "Pernas",
+  "equipamento": "Barra",
+  "movimento": "speed box squat"
+ },
+ {
+  "slug": "speed-squats",
+  "nome": "Speed Squats",
+  "grupo": "Pernas",
+  "equipamento": "Barra",
+  "movimento": "speed squats"
+ },
+ {
+  "slug": "spell-caster",
+  "nome": "Spell Caster",
+  "grupo": "Abdômen",
+  "equipamento": "Halter",
+  "movimento": "spell caster"
+ },
+ {
+  "slug": "spider-crawl",
+  "nome": "Spider Crawl",
+  "grupo": "Abdômen",
+  "equipamento": "Peso corporal",
+  "movimento": "spider crawl"
+ },
+ {
+  "slug": "spider-curl",
+  "nome": "Spider Curl",
+  "grupo": "Bíceps",
+  "equipamento": "Barra",
+  "movimento": "spider curl"
+ },
+ {
+  "slug": "spinal-stretch",
+  "nome": "Spinal Stretch",
+  "grupo": "Costas",
+  "equipamento": "Outro",
+  "movimento": "spinal stretch"
+ },
+ {
+  "slug": "split-clean",
+  "nome": "Split Clean",
+  "grupo": "Pernas",
+  "equipamento": "Barra",
+  "movimento": "split clean"
+ },
+ {
+  "slug": "split-jerk",
+  "nome": "Split Jerk",
+  "grupo": "Pernas",
+  "equipamento": "Barra",
+  "movimento": "split jerk"
+ },
+ {
+  "slug": "split-jump",
+  "nome": "Split Jump",
+  "grupo": "Pernas",
+  "equipamento": "Peso corporal",
+  "movimento": "split jump"
+ },
+ {
+  "slug": "split-snatch",
+  "nome": "Split Snatch",
+  "grupo": "Pernas",
+  "equipamento": "Barra",
+  "movimento": "split snatch"
+ },
+ {
+  "slug": "split-squat-with-dumbbells",
+  "nome": "Split Squat with Dumbbells",
+  "grupo": "Pernas",
+  "equipamento": "Halter",
+  "movimento": "split squat"
+ },
+ {
+  "slug": "sprints",
+  "nome": "Sprints",
+  "grupo": "Cardio",
+  "equipamento": "Peso corporal",
+  "movimento": "sprints"
+ },
+ {
+  "slug": "squat-jerk",
+  "nome": "Squat Jerk",
+  "grupo": "Pernas",
+  "equipamento": "Barra",
+  "movimento": "squat jerk"
+ },
+ {
+  "slug": "squat-with-bands",
+  "nome": "Squat with Bands",
+  "grupo": "Pernas",
+  "equipamento": "Barra",
+  "movimento": "squat"
+ },
+ {
+  "slug": "squat-with-chains",
+  "nome": "Squat with Chains",
+  "grupo": "Pernas",
+  "equipamento": "Barra",
+  "movimento": "squat with chains"
+ },
+ {
+  "slug": "squat-with-plate-movers",
+  "nome": "Squat with Plate Movers",
+  "grupo": "Pernas",
+  "equipamento": "Barra",
+  "movimento": "squat with plate movers"
+ },
+ {
+  "slug": "squats-with-bands",
+  "nome": "Squats - With Bands",
+  "grupo": "Pernas",
+  "equipamento": "Elástico",
+  "movimento": "squats"
+ },
+ {
+  "slug": "stairmaster",
+  "nome": "Stairmaster",
+  "grupo": "Cardio",
+  "equipamento": "Máquina",
+  "movimento": "stairmaster"
+ },
+ {
+  "slug": "standing-alternating-dumbbell-press",
+  "nome": "Standing Alternating Dumbbell Press",
+  "grupo": "Ombros",
+  "equipamento": "Halter",
+  "movimento": "standing alternating press"
+ },
+ {
+  "slug": "standing-barbell-calf-raise",
+  "nome": "Standing Barbell Calf Raise",
+  "grupo": "Panturrilhas",
+  "equipamento": "Barra",
+  "movimento": "standing calf raise"
+ },
+ {
+  "slug": "standing-barbell-press-behind-neck",
+  "nome": "Standing Barbell Press Behind Neck",
+  "grupo": "Ombros",
+  "equipamento": "Barra",
+  "movimento": "standing press behind neck"
+ },
+ {
+  "slug": "standing-bent-over-one-arm-dumbbell-triceps-extension",
+  "nome": "Standing Bent-Over One-Arm Dumbbell Triceps Extension",
+  "grupo": "Tríceps",
+  "equipamento": "Halter",
+  "movimento": "standing bent over one arm triceps extension"
+ },
+ {
+  "slug": "standing-bent-over-two-arm-dumbbell-triceps-extension",
+  "nome": "Standing Bent-Over Two-Arm Dumbbell Triceps Extension",
+  "grupo": "Tríceps",
+  "equipamento": "Halter",
+  "movimento": "standing bent over two arm triceps extension"
+ },
+ {
+  "slug": "standing-biceps-cable-curl",
+  "nome": "Standing Biceps Cable Curl",
+  "grupo": "Bíceps",
+  "equipamento": "Polia",
+  "movimento": "standing biceps curl"
+ },
+ {
+  "slug": "standing-biceps-stretch",
+  "nome": "Standing Biceps Stretch",
+  "grupo": "Bíceps",
+  "equipamento": "Outro",
+  "movimento": "standing biceps stretch"
+ },
+ {
+  "slug": "standing-bradford-press",
+  "nome": "Standing Bradford Press",
+  "grupo": "Ombros",
+  "equipamento": "Barra",
+  "movimento": "standing bradford press"
+ },
+ {
+  "slug": "standing-cable-chest-press",
+  "nome": "Standing Cable Chest Press",
+  "grupo": "Peito",
+  "equipamento": "Polia",
+  "movimento": "standing chest press"
+ },
+ {
+  "slug": "standing-cable-lift",
+  "nome": "Standing Cable Lift",
+  "grupo": "Abdômen",
+  "equipamento": "Polia",
+  "movimento": "standing lift"
+ },
+ {
+  "slug": "standing-cable-wood-chop",
+  "nome": "Standing Cable Wood Chop",
+  "grupo": "Abdômen",
+  "equipamento": "Polia",
+  "movimento": "standing wood chop"
+ },
+ {
+  "slug": "standing-calf-raises",
+  "nome": "Standing Calf Raises",
+  "grupo": "Panturrilhas",
+  "equipamento": "Máquina",
+  "movimento": "standing calf raises"
+ },
+ {
+  "slug": "standing-concentration-curl",
+  "nome": "Standing Concentration Curl",
+  "grupo": "Bíceps",
+  "equipamento": "Halter",
+  "movimento": "standing concentration curl"
+ },
+ {
+  "slug": "standing-dumbbell-calf-raise",
+  "nome": "Standing Dumbbell Calf Raise",
+  "grupo": "Panturrilhas",
+  "equipamento": "Halter",
+  "movimento": "standing calf raise"
+ },
+ {
+  "slug": "standing-dumbbell-press",
+  "nome": "Standing Dumbbell Press",
+  "grupo": "Ombros",
+  "equipamento": "Halter",
+  "movimento": "standing press"
+ },
+ {
+  "slug": "standing-dumbbell-reverse-curl",
+  "nome": "Standing Dumbbell Reverse Curl",
+  "grupo": "Bíceps",
+  "equipamento": "Halter",
+  "movimento": "standing reverse curl"
+ },
+ {
+  "slug": "standing-dumbbell-straight-arm-front-delt-raise-above-head",
+  "nome": "Standing Dumbbell Straight-Arm Front Delt Raise Above Head",
+  "grupo": "Ombros",
+  "equipamento": "Halter",
+  "movimento": "standing straight arm front delt raise above head"
+ },
+ {
+  "slug": "standing-dumbbell-triceps-extension",
+  "nome": "Standing Dumbbell Triceps Extension",
+  "grupo": "Tríceps",
+  "equipamento": "Halter",
+  "movimento": "standing triceps extension"
+ },
+ {
+  "slug": "standing-dumbbell-upright-row",
+  "nome": "Standing Dumbbell Upright Row",
+  "grupo": "Trapézio",
+  "equipamento": "Halter",
+  "movimento": "standing upright row"
+ },
+ {
+  "slug": "standing-elevated-quad-stretch",
+  "nome": "Standing Elevated Quad Stretch",
+  "grupo": "Pernas",
+  "equipamento": "Outro",
+  "movimento": "standing elevated quad stretch"
+ },
+ {
+  "slug": "standing-front-barbell-raise-over-head",
+  "nome": "Standing Front Barbell Raise Over Head",
+  "grupo": "Ombros",
+  "equipamento": "Barra",
+  "movimento": "standing front raise over head"
+ },
+ {
+  "slug": "standing-gastrocnemius-calf-stretch",
+  "nome": "Standing Gastrocnemius Calf Stretch",
+  "grupo": "Panturrilhas",
+  "equipamento": "Outro",
+  "movimento": "standing gastrocnemius calf stretch"
+ },
+ {
+  "slug": "standing-hamstring-and-calf-stretch",
+  "nome": "Standing Hamstring and Calf Stretch",
+  "grupo": "Pernas",
+  "equipamento": "Outro",
+  "movimento": "standing hamstring and calf stretch"
+ },
+ {
+  "slug": "standing-hip-circles",
+  "nome": "Standing Hip Circles",
+  "grupo": "Pernas",
+  "equipamento": "Peso corporal",
+  "movimento": "standing hip circles"
+ },
+ {
+  "slug": "standing-hip-flexors",
+  "nome": "Standing Hip Flexors",
+  "grupo": "Pernas",
+  "equipamento": "Peso corporal",
+  "movimento": "standing hip flexors"
+ },
+ {
+  "slug": "standing-inner-biceps-curl",
+  "nome": "Standing Inner-Biceps Curl",
+  "grupo": "Bíceps",
+  "equipamento": "Halter",
+  "movimento": "standing inner biceps curl"
+ },
+ {
+  "slug": "standing-lateral-stretch",
+  "nome": "Standing Lateral Stretch",
+  "grupo": "Abdômen",
+  "equipamento": "Peso corporal",
+  "movimento": "standing lateral stretch"
+ },
+ {
+  "slug": "standing-leg-curl",
+  "nome": "Standing Leg Curl",
+  "grupo": "Pernas",
+  "equipamento": "Máquina",
+  "movimento": "standing leg curl"
+ },
+ {
+  "slug": "standing-long-jump",
+  "nome": "Standing Long Jump",
+  "grupo": "Pernas",
+  "equipamento": "Peso corporal",
+  "movimento": "standing long jump"
+ },
+ {
+  "slug": "standing-low-pulley-deltoid-raise",
+  "nome": "Standing Low-Pulley Deltoid Raise",
+  "grupo": "Ombros",
+  "equipamento": "Polia",
+  "movimento": "standing low pulley deltoid raise"
+ },
+ {
+  "slug": "standing-low-pulley-one-arm-triceps-extension",
+  "nome": "Standing Low-Pulley One-Arm Triceps Extension",
+  "grupo": "Tríceps",
+  "equipamento": "Polia",
+  "movimento": "standing low pulley one arm triceps extension"
+ },
+ {
+  "slug": "standing-military-press",
+  "nome": "Standing Military Press",
+  "grupo": "Ombros",
+  "equipamento": "Barra",
+  "movimento": "standing military press"
+ },
+ {
+  "slug": "standing-olympic-plate-hand-squeeze",
+  "nome": "Standing Olympic Plate Hand Squeeze",
+  "grupo": "Antebraço",
+  "equipamento": "Outro",
+  "movimento": "standing olympic plate hand squeeze"
+ },
+ {
+  "slug": "standing-one-arm-cable-curl",
+  "nome": "Standing One-Arm Cable Curl",
+  "grupo": "Bíceps",
+  "equipamento": "Polia",
+  "movimento": "standing one arm curl"
+ },
+ {
+  "slug": "standing-one-arm-dumbbell-curl-over-incline-bench",
+  "nome": "Standing One-Arm Dumbbell Curl Over Incline Bench",
+  "grupo": "Bíceps",
+  "equipamento": "Halter",
+  "movimento": "standing one arm curl over incline bench"
+ },
+ {
+  "slug": "standing-one-arm-dumbbell-triceps-extension",
+  "nome": "Standing One-Arm Dumbbell Triceps Extension",
+  "grupo": "Tríceps",
+  "equipamento": "Halter",
+  "movimento": "standing one arm triceps extension"
+ },
+ {
+  "slug": "standing-overhead-barbell-triceps-extension",
+  "nome": "Standing Overhead Barbell Triceps Extension",
+  "grupo": "Tríceps",
+  "equipamento": "Barra",
+  "movimento": "standing overhead triceps extension"
+ },
+ {
+  "slug": "standing-palm-in-one-arm-dumbbell-press",
+  "nome": "Standing Palm-In One-Arm Dumbbell Press",
+  "grupo": "Ombros",
+  "equipamento": "Halter",
+  "movimento": "standing palm in one arm press"
+ },
+ {
+  "slug": "standing-palms-in-dumbbell-press",
+  "nome": "Standing Palms-In Dumbbell Press",
+  "grupo": "Ombros",
+  "equipamento": "Halter",
+  "movimento": "standing palms in press"
+ },
+ {
+  "slug": "standing-palms-up-barbell-behind-the-back-wrist-curl",
+  "nome": "Standing Palms-Up Barbell Behind The Back Wrist Curl",
+  "grupo": "Antebraço",
+  "equipamento": "Barra",
+  "movimento": "standing palms up behind the back wrist curl"
+ },
+ {
+  "slug": "standing-pelvic-tilt",
+  "nome": "Standing Pelvic Tilt",
+  "grupo": "Costas",
+  "equipamento": "Peso corporal",
+  "movimento": "standing pelvic tilt"
+ },
+ {
+  "slug": "standing-rope-crunch",
+  "nome": "Standing Rope Crunch",
+  "grupo": "Abdômen",
+  "equipamento": "Polia",
+  "movimento": "standing rope crunch"
+ },
+ {
+  "slug": "standing-soleus-and-achilles-stretch",
+  "nome": "Standing Soleus And Achilles Stretch",
+  "grupo": "Panturrilhas",
+  "equipamento": "Peso corporal",
+  "movimento": "standing soleus and achilles stretch"
+ },
+ {
+  "slug": "standing-toe-touches",
+  "nome": "Standing Toe Touches",
+  "grupo": "Pernas",
+  "equipamento": "Peso corporal",
+  "movimento": "standing toe touches"
+ },
+ {
+  "slug": "standing-towel-triceps-extension",
+  "nome": "Standing Towel Triceps Extension",
+  "grupo": "Tríceps",
+  "equipamento": "Peso corporal",
+  "movimento": "standing towel triceps extension"
+ },
+ {
+  "slug": "standing-two-arm-overhead-throw",
+  "nome": "Standing Two-Arm Overhead Throw",
+  "grupo": "Ombros",
+  "equipamento": "Outro",
+  "movimento": "standing two arm overhead throw"
+ },
+ {
+  "slug": "star-jump",
+  "nome": "Star Jump",
+  "grupo": "Pernas",
+  "equipamento": "Peso corporal",
+  "movimento": "star jump"
+ },
+ {
+  "slug": "step-mill",
+  "nome": "Step Mill",
+  "grupo": "Cardio",
+  "equipamento": "Máquina",
+  "movimento": "step mill"
+ },
+ {
+  "slug": "step-up-with-knee-raise",
+  "nome": "Step-up with Knee Raise",
+  "grupo": "Glúteos",
+  "equipamento": "Peso corporal",
+  "movimento": "step up with knee raise"
+ },
+ {
+  "slug": "stiff-leg-barbell-good-morning",
+  "nome": "Stiff Leg Barbell Good Morning",
+  "grupo": "Costas",
+  "equipamento": "Barra",
+  "movimento": "stiff leg good morning"
+ },
+ {
+  "slug": "stiff-legged-barbell-deadlift",
+  "nome": "Stiff-Legged Barbell Deadlift",
+  "grupo": "Pernas",
+  "equipamento": "Barra",
+  "movimento": "stiff legged deadlift"
+ },
+ {
+  "slug": "stiff-legged-dumbbell-deadlift",
+  "nome": "Stiff-Legged Dumbbell Deadlift",
+  "grupo": "Pernas",
+  "equipamento": "Halter",
+  "movimento": "stiff legged deadlift"
+ },
+ {
+  "slug": "stomach-vacuum",
+  "nome": "Stomach Vacuum",
+  "grupo": "Abdômen",
+  "equipamento": "Peso corporal",
+  "movimento": "stomach vacuum"
+ },
+ {
+  "slug": "straight-bar-bench-mid-rows",
+  "nome": "Straight Bar Bench Mid Rows",
+  "grupo": "Costas",
+  "equipamento": "Barra",
+  "movimento": "straight bar bench mid rows"
+ },
+ {
+  "slug": "straight-raises-on-incline-bench",
+  "nome": "Straight Raises on Incline Bench",
+  "grupo": "Ombros",
+  "equipamento": "Barra",
+  "movimento": "straight raises on incline bench"
+ },
+ {
+  "slug": "straight-arm-dumbbell-pullover",
+  "nome": "Straight-Arm Dumbbell Pullover",
+  "grupo": "Peito",
+  "equipamento": "Halter",
+  "movimento": "straight arm pullover"
+ },
+ {
+  "slug": "straight-arm-pulldown",
+  "nome": "Straight-Arm Pulldown",
+  "grupo": "Costas",
+  "equipamento": "Polia",
+  "movimento": "straight arm pulldown"
+ },
+ {
+  "slug": "stride-jump-crossover",
+  "nome": "Stride Jump Crossover",
+  "grupo": "Pernas",
+  "equipamento": "Outro",
+  "movimento": "stride jump crossover"
+ },
+ {
+  "slug": "sumo-deadlift",
+  "nome": "Sumo Deadlift",
+  "grupo": "Pernas",
+  "equipamento": "Barra",
+  "movimento": "sumo deadlift"
+ },
+ {
+  "slug": "sumo-deadlift-with-bands",
+  "nome": "Sumo Deadlift with Bands",
+  "grupo": "Pernas",
+  "equipamento": "Barra",
+  "movimento": "sumo deadlift"
+ },
+ {
+  "slug": "sumo-deadlift-with-chains",
+  "nome": "Sumo Deadlift with Chains",
+  "grupo": "Pernas",
+  "equipamento": "Barra",
+  "movimento": "sumo deadlift with chains"
+ },
+ {
+  "slug": "superman",
+  "nome": "Superman",
+  "grupo": "Costas",
+  "equipamento": "Peso corporal",
+  "movimento": "superman"
+ },
+ {
+  "slug": "supine-chest-throw",
+  "nome": "Supine Chest Throw",
+  "grupo": "Tríceps",
+  "equipamento": "Outro",
+  "movimento": "supine chest throw"
+ },
+ {
+  "slug": "supine-one-arm-overhead-throw",
+  "nome": "Supine One-Arm Overhead Throw",
+  "grupo": "Abdômen",
+  "equipamento": "Outro",
+  "movimento": "supine one arm overhead throw"
+ },
+ {
+  "slug": "supine-two-arm-overhead-throw",
+  "nome": "Supine Two-Arm Overhead Throw",
+  "grupo": "Abdômen",
+  "equipamento": "Outro",
+  "movimento": "supine two arm overhead throw"
+ },
+ {
+  "slug": "suspended-fallout",
+  "nome": "Suspended Fallout",
+  "grupo": "Abdômen",
+  "equipamento": "Outro",
+  "movimento": "suspended fallout"
+ },
+ {
+  "slug": "suspended-push-up",
+  "nome": "Suspended Push-Up",
+  "grupo": "Peito",
+  "equipamento": "Outro",
+  "movimento": "suspended push up"
+ },
+ {
+  "slug": "suspended-reverse-crunch",
+  "nome": "Suspended Reverse Crunch",
+  "grupo": "Abdômen",
+  "equipamento": "Outro",
+  "movimento": "suspended reverse crunch"
+ },
+ {
+  "slug": "suspended-row",
+  "nome": "Suspended Row",
+  "grupo": "Costas",
+  "equipamento": "Outro",
+  "movimento": "suspended row"
+ },
+ {
+  "slug": "suspended-split-squat",
+  "nome": "Suspended Split Squat",
+  "grupo": "Pernas",
+  "equipamento": "Outro",
+  "movimento": "suspended split squat"
+ },
+ {
+  "slug": "svend-press",
+  "nome": "Svend Press",
+  "grupo": "Peito",
+  "equipamento": "Outro",
+  "movimento": "svend press"
+ },
+ {
+  "slug": "swimming-backstroke",
+  "nome": "Swimming, Backstroke",
+  "grupo": "Cardio",
+  "equipamento": "Outro",
+  "movimento": "swimming backstroke"
+ },
+ {
+  "slug": "swimming-breaststroke",
+  "nome": "Swimming, Breaststroke",
+  "grupo": "Cardio",
+  "equipamento": "Outro",
+  "movimento": "swimming breaststroke"
+ },
+ {
+  "slug": "swimming-butterfly",
+  "nome": "Swimming, Butterfly",
+  "grupo": "Cardio",
+  "equipamento": "Outro",
+  "movimento": "swimming butterfly"
+ },
+ {
+  "slug": "swimming-freestyle",
+  "nome": "Swimming, Freestyle",
+  "grupo": "Cardio",
+  "equipamento": "Outro",
+  "movimento": "swimming freestyle"
+ },
+ {
+  "slug": "t-bar-row-with-handle",
+  "nome": "T-Bar Row with Handle",
+  "grupo": "Costas",
+  "equipamento": "Barra",
+  "movimento": "t bar row with handle"
+ },
+ {
+  "slug": "tate-press",
+  "nome": "Tate Press",
+  "grupo": "Tríceps",
+  "equipamento": "Halter",
+  "movimento": "tate press"
+ },
+ {
+  "slug": "the-straddle",
+  "nome": "The Straddle",
+  "grupo": "Pernas",
+  "equipamento": "Peso corporal",
+  "movimento": "the straddle"
+ },
+ {
+  "slug": "thigh-abductor",
+  "nome": "Thigh Abductor",
+  "grupo": "Pernas",
+  "equipamento": "Máquina",
+  "movimento": "thigh abductor"
+ },
+ {
+  "slug": "thigh-adductor",
+  "nome": "Thigh Adductor",
+  "grupo": "Pernas",
+  "equipamento": "Máquina",
+  "movimento": "thigh adductor"
+ },
+ {
+  "slug": "tibialis-raise",
+  "nome": "Tibialis Raise",
+  "grupo": "Pernas",
+  "equipamento": "Peso corporal",
+  "movimento": "tibialis raise"
+ },
+ {
+  "slug": "tire-flip",
+  "nome": "Tire Flip",
+  "grupo": "Pernas",
+  "equipamento": "Outro",
+  "movimento": "tire flip"
+ },
+ {
+  "slug": "toe-touchers",
+  "nome": "Toe Touchers",
+  "grupo": "Abdômen",
+  "equipamento": "Peso corporal",
+  "movimento": "toe touchers"
+ },
+ {
+  "slug": "torso-rotation",
+  "nome": "Torso Rotation",
+  "grupo": "Abdômen",
+  "equipamento": "Outro",
+  "movimento": "torso rotation"
+ },
+ {
+  "slug": "trail-running-walking",
+  "nome": "Trail Running/Walking",
+  "grupo": "Cardio",
+  "equipamento": "Peso corporal",
+  "movimento": "trail running walking"
+ },
+ {
+  "slug": "trap-bar-deadlift",
+  "nome": "Trap Bar Deadlift",
+  "grupo": "Pernas",
+  "equipamento": "Outro",
+  "movimento": "trap bar deadlift"
+ },
+ {
+  "slug": "tricep-dumbbell-kickback",
+  "nome": "Tricep Dumbbell Kickback",
+  "grupo": "Tríceps",
+  "equipamento": "Halter",
+  "movimento": "tricep kickback"
+ },
+ {
+  "slug": "tricep-side-stretch",
+  "nome": "Tricep Side Stretch",
+  "grupo": "Tríceps",
+  "equipamento": "Peso corporal",
+  "movimento": "tricep side stretch"
+ },
+ {
+  "slug": "triceps-overhead-extension-with-rope",
+  "nome": "Triceps Overhead Extension with Rope",
+  "grupo": "Tríceps",
+  "equipamento": "Polia",
+  "movimento": "triceps overhead extension with rope"
+ },
+ {
+  "slug": "triceps-pushdown",
+  "nome": "Triceps Pushdown",
+  "grupo": "Tríceps",
+  "equipamento": "Polia",
+  "movimento": "triceps pushdown"
+ },
+ {
+  "slug": "triceps-pushdown-rope-attachment",
+  "nome": "Triceps Pushdown - Rope Attachment",
+  "grupo": "Tríceps",
+  "equipamento": "Polia",
+  "movimento": "triceps pushdown rope attachment"
+ },
+ {
+  "slug": "triceps-pushdown-v-bar-attachment",
+  "nome": "Triceps Pushdown - V-Bar Attachment",
+  "grupo": "Tríceps",
+  "equipamento": "Polia",
+  "movimento": "triceps pushdown v bar attachment"
+ },
+ {
+  "slug": "triceps-stretch",
+  "nome": "Triceps Stretch",
+  "grupo": "Tríceps",
+  "equipamento": "Peso corporal",
+  "movimento": "triceps stretch"
+ },
+ {
+  "slug": "tuck-crunch",
+  "nome": "Tuck Crunch",
+  "grupo": "Abdômen",
+  "equipamento": "Peso corporal",
+  "movimento": "tuck crunch"
+ },
+ {
+  "slug": "two-arm-dumbbell-preacher-curl",
+  "nome": "Two-Arm Dumbbell Preacher Curl",
+  "grupo": "Bíceps",
+  "equipamento": "Halter",
+  "movimento": "two arm preacher curl"
+ },
+ {
+  "slug": "two-arm-kettlebell-clean",
+  "nome": "Two-Arm Kettlebell Clean",
+  "grupo": "Ombros",
+  "equipamento": "Kettlebell",
+  "movimento": "two arm clean"
+ },
+ {
+  "slug": "two-arm-kettlebell-jerk",
+  "nome": "Two-Arm Kettlebell Jerk",
+  "grupo": "Ombros",
+  "equipamento": "Kettlebell",
+  "movimento": "two arm jerk"
+ },
+ {
+  "slug": "two-arm-kettlebell-military-press",
+  "nome": "Two-Arm Kettlebell Military Press",
+  "grupo": "Ombros",
+  "equipamento": "Kettlebell",
+  "movimento": "two arm military press"
+ },
+ {
+  "slug": "two-arm-kettlebell-row",
+  "nome": "Two-Arm Kettlebell Row",
+  "grupo": "Costas",
+  "equipamento": "Kettlebell",
+  "movimento": "two arm row"
+ },
+ {
+  "slug": "underhand-cable-pulldowns",
+  "nome": "Underhand Cable Pulldowns",
+  "grupo": "Costas",
+  "equipamento": "Polia",
+  "movimento": "underhand pulldowns"
+ },
+ {
+  "slug": "upper-back-stretch",
+  "nome": "Upper Back Stretch",
+  "grupo": "Costas",
+  "equipamento": "Peso corporal",
+  "movimento": "upper back stretch"
+ },
+ {
+  "slug": "upper-back-leg-grab",
+  "nome": "Upper Back-Leg Grab",
+  "grupo": "Pernas",
+  "equipamento": "Peso corporal",
+  "movimento": "upper back leg grab"
+ },
+ {
+  "slug": "upright-barbell-row",
+  "nome": "Upright Barbell Row",
+  "grupo": "Ombros",
+  "equipamento": "Barra",
+  "movimento": "upright row"
+ },
+ {
+  "slug": "upright-cable-row",
+  "nome": "Upright Cable Row",
+  "grupo": "Trapézio",
+  "equipamento": "Polia",
+  "movimento": "upright row"
+ },
+ {
+  "slug": "upright-row-with-bands",
+  "nome": "Upright Row - With Bands",
+  "grupo": "Trapézio",
+  "equipamento": "Elástico",
+  "movimento": "upright row"
+ },
+ {
+  "slug": "upward-stretch",
+  "nome": "Upward Stretch",
+  "grupo": "Ombros",
+  "equipamento": "Peso corporal",
+  "movimento": "upward stretch"
+ },
+ {
+  "slug": "v-bar-pulldown",
+  "nome": "V-Bar Pulldown",
+  "grupo": "Costas",
+  "equipamento": "Polia",
+  "movimento": "v bar pulldown"
+ },
+ {
+  "slug": "v-bar-pullup",
+  "nome": "V-Bar Pullup",
+  "grupo": "Costas",
+  "equipamento": "Peso corporal",
+  "movimento": "v bar pullup"
+ },
+ {
+  "slug": "vertical-swing",
+  "nome": "Vertical Swing",
+  "grupo": "Pernas",
+  "equipamento": "Halter",
+  "movimento": "vertical swing"
+ },
+ {
+  "slug": "walking-outdoor",
+  "nome": "Walking, Outdoor",
+  "grupo": "Cardio",
+  "equipamento": "Peso corporal",
+  "movimento": "walking outdoor"
+ },
+ {
+  "slug": "walking-treadmill",
+  "nome": "Walking, Treadmill",
+  "grupo": "Cardio",
+  "equipamento": "Máquina",
+  "movimento": "walking treadmill"
+ },
+ {
+  "slug": "weighted-ball-hyperextension",
+  "nome": "Weighted Ball Hyperextension",
+  "grupo": "Costas",
+  "equipamento": "Outro",
+  "movimento": "weighted ball hyperextension"
+ },
+ {
+  "slug": "weighted-ball-side-bend",
+  "nome": "Weighted Ball Side Bend",
+  "grupo": "Abdômen",
+  "equipamento": "Outro",
+  "movimento": "weighted ball side bend"
+ },
+ {
+  "slug": "weighted-bench-dip",
+  "nome": "Weighted Bench Dip",
+  "grupo": "Tríceps",
+  "equipamento": "Outro",
+  "movimento": "weighted bench dip"
+ },
+ {
+  "slug": "weighted-crunches",
+  "nome": "Weighted Crunches",
+  "grupo": "Abdômen",
+  "equipamento": "Outro",
+  "movimento": "weighted crunches"
+ },
+ {
+  "slug": "weighted-jump-squat",
+  "nome": "Weighted Jump Squat",
+  "grupo": "Pernas",
+  "equipamento": "Barra",
+  "movimento": "weighted jump squat"
+ },
+ {
+  "slug": "weighted-pull-ups",
+  "nome": "Weighted Pull Ups",
+  "grupo": "Costas",
+  "equipamento": "Outro",
+  "movimento": "weighted pull ups"
+ },
+ {
+  "slug": "weighted-sissy-squat",
+  "nome": "Weighted Sissy Squat",
+  "grupo": "Pernas",
+  "equipamento": "Barra",
+  "movimento": "weighted sissy squat"
+ },
+ {
+  "slug": "weighted-sit-ups-with-bands",
+  "nome": "Weighted Sit-Ups - With Bands",
+  "grupo": "Abdômen",
+  "equipamento": "Outro",
+  "movimento": "weighted sit ups"
+ },
+ {
+  "slug": "weighted-squat",
+  "nome": "Weighted Squat",
+  "grupo": "Pernas",
+  "equipamento": "Outro",
+  "movimento": "weighted squat"
+ },
+ {
+  "slug": "wide-stance-barbell-squat",
+  "nome": "Wide Stance Barbell Squat",
+  "grupo": "Pernas",
+  "equipamento": "Barra",
+  "movimento": "wide stance squat"
+ },
+ {
+  "slug": "wide-stance-stiff-legs",
+  "nome": "Wide Stance Stiff Legs",
+  "grupo": "Pernas",
+  "equipamento": "Barra",
+  "movimento": "wide stance stiff legs"
+ },
+ {
+  "slug": "wide-grip-barbell-bench-press",
+  "nome": "Wide-Grip Barbell Bench Press",
+  "grupo": "Peito",
+  "equipamento": "Barra",
+  "movimento": "wide grip bench press"
+ },
+ {
+  "slug": "wide-grip-decline-barbell-bench-press",
+  "nome": "Wide-Grip Decline Barbell Bench Press",
+  "grupo": "Peito",
+  "equipamento": "Barra",
+  "movimento": "wide grip decline bench press"
+ },
+ {
+  "slug": "wide-grip-decline-barbell-pullover",
+  "nome": "Wide-Grip Decline Barbell Pullover",
+  "grupo": "Peito",
+  "equipamento": "Barra",
+  "movimento": "wide grip decline pullover"
+ },
+ {
+  "slug": "wide-grip-lat-pulldown",
+  "nome": "Wide-Grip Lat Pulldown",
+  "grupo": "Costas",
+  "equipamento": "Polia",
+  "movimento": "wide grip lat pulldown"
+ },
+ {
+  "slug": "wide-grip-pulldown-behind-the-neck",
+  "nome": "Wide-Grip Pulldown Behind The Neck",
+  "grupo": "Costas",
+  "equipamento": "Polia",
+  "movimento": "wide grip pulldown behind the neck"
+ },
+ {
+  "slug": "wide-grip-rear-pull-up",
+  "nome": "Wide-Grip Rear Pull-Up",
+  "grupo": "Costas",
+  "equipamento": "Peso corporal",
+  "movimento": "wide grip rear pull up"
+ },
+ {
+  "slug": "wide-grip-standing-barbell-curl",
+  "nome": "Wide-Grip Standing Barbell Curl",
+  "grupo": "Bíceps",
+  "equipamento": "Barra",
+  "movimento": "wide grip standing curl"
+ },
+ {
+  "slug": "windmills",
+  "nome": "Windmills",
+  "grupo": "Pernas",
+  "equipamento": "Peso corporal",
+  "movimento": "windmills"
+ },
+ {
+  "slug": "world-s-greatest-stretch",
+  "nome": "World's Greatest Stretch",
+  "grupo": "Pernas",
+  "equipamento": "Peso corporal",
+  "movimento": "world s greatest stretch"
+ },
+ {
+  "slug": "wrist-circles",
+  "nome": "Wrist Circles",
+  "grupo": "Antebraço",
+  "equipamento": "Peso corporal",
+  "movimento": "wrist circles"
+ },
+ {
+  "slug": "wrist-roller",
+  "nome": "Wrist Roller",
+  "grupo": "Antebraço",
+  "equipamento": "Outro",
+  "movimento": "wrist roller"
+ },
+ {
+  "slug": "wrist-rotations-with-straight-bar",
+  "nome": "Wrist Rotations with Straight Bar",
+  "grupo": "Antebraço",
+  "equipamento": "Barra",
+  "movimento": "wrist rotations with straight bar"
+ },
+ {
+  "slug": "yoke-walk",
+  "nome": "Yoke Walk",
+  "grupo": "Pernas",
+  "equipamento": "Outro",
+  "movimento": "yoke walk"
+ },
+ {
+  "slug": "zercher-squats",
+  "nome": "Zercher Squats",
+  "grupo": "Pernas",
+  "equipamento": "Barra",
+  "movimento": "zercher squats"
+ },
+ {
+  "slug": "zottman-curl",
+  "nome": "Zottman Curl",
+  "grupo": "Bíceps",
+  "equipamento": "Halter",
+  "movimento": "zottman curl"
+ },
+ {
+  "slug": "zottman-preacher-curl",
+  "nome": "Zottman Preacher Curl",
+  "grupo": "Bíceps",
+  "equipamento": "Halter",
+  "movimento": "zottman preacher curl"
+ }
+]

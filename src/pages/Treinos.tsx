@@ -10,13 +10,13 @@ export default function Treinos() {
       <TelaVazia
         Icone={ClipboardList}
         titulo="Nenhum treino ainda"
-        texto="Seus treinos A, B e C vão aparecer aqui. Primeiro, cadastre os exercícios."
+        texto="Seus treinos A, B e C vão aparecer aqui. Os exercícios já estão na biblioteca."
       >
         <Link
           to="/exercicios"
           className={botaoPrincipal}
         >
-          Ir para Exercícios
+          Ver exercícios
         </Link>
       </TelaVazia>
     </Tela>
