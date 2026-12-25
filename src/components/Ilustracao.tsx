@@ -29,8 +29,8 @@ export default function Ilustracao({ exercicio, mini }: { exercicio: Exercicio; 
 
   if (mostrar.length === 0 || quebrada) {
     return (
-      <span className={`${moldura} flex items-center justify-center bg-fundo ${mini ? 'p-1' : 'h-48 bg-superficie p-4'}`}>
-        <Boneco grupo={exercicio.grupo} className="h-full" />
+      <span className={`${moldura} flex justify-center bg-[#e9e9eb]`}>
+        <Boneco grupo={exercicio.grupo} className={mini ? 'size-full object-cover' : 'aspect-square w-full max-w-64 object-contain'} />
       </span>
     )
   }

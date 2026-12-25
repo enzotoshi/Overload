@@ -33,5 +33,6 @@ As de `public/imagens/` são do wger.de (CC BY-SA 4.0). Não publique o app com 
 - `src/busca.ts`: busca por nome, com apelidos em português
 - `src/dados/catalogo.json`: a biblioteca (gerada por `npm run catalogo`)
 - `scripts/`: gera a biblioteca; para somar exercícios, edite `scripts/extras.mjs`
+- `scripts/boneco3d/`: a cena 3D que gera os bonecos de `public/bonecos/`
 - `src/estilos.ts`: classes de estilo repetidas
 - `src/index.css`: cores e ajustes para celular
