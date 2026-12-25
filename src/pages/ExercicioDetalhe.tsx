@@ -2,6 +2,8 @@ import { useLiveQuery } from 'dexie-react-hooks'
 import { ChevronRight } from 'lucide-react'
 import { useState } from 'react'
 import { Link } from 'react-router'
+import EnviarImagem from '../components/EnviarImagem.tsx'
+import Ilustracao from '../components/Ilustracao.tsx'
 import Tela from '../components/Tela.tsx'
 import Voltar from '../components/Voltar.tsx'
 import { db, type Exercicio } from '../db.ts'
@@ -32,6 +34,11 @@ export default function ExercicioDetalhe({ exercicio }: { exercicio: Exercicio }
       <p className="mt-1 text-suave">
         {exercicio.grupo} · {exercicio.equipamento}
       </p>
+
+      <div className="mt-4 flex shrink-0 flex-col">
+        <Ilustracao exercicio={exercicio} />
+      </div>
+      <EnviarImagem exercicioId={exercicio.id} />
 
       <label className="mt-6 flex flex-col gap-2 font-medium">
         Suas observações

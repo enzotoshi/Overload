@@ -5,6 +5,7 @@ App de treino de academia para usar no celular.
 ## Como rodar
 
     npm install        # só na primeira vez
+    npm run imagens    # só na primeira vez: baixa as fotos (uns 100 MB)
     npm run dev        # abre em http://localhost:5173
 
 Para abrir no celular (mesmo Wi-Fi):
@@ -16,6 +17,11 @@ Abra no celular o endereço que aparece em "Network".
 ## Fonte dos exercícios
 
 Nomes e músculos vêm do [free-exercise-db](https://github.com/yuhonas/free-exercise-db) (textos em domínio público).
+
+## Imagens
+
+As fotos do free-exercise-db não têm licença clara: ficam em `public/imagens-locais/`, fora do GitHub.
+As de `public/imagens/` são do wger.de (CC BY-SA 4.0). Não publique o app com as fotos sem licença.
 
 ## Pastas
 

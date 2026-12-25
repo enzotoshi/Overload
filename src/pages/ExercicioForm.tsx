@@ -1,6 +1,8 @@
 import { useLiveQuery } from 'dexie-react-hooks'
 import { useState, type SubmitEvent } from 'react'
 import { Link, useParams } from 'react-router'
+import EnviarImagem from '../components/EnviarImagem.tsx'
+import Ilustracao from '../components/Ilustracao.tsx'
 import Tela from '../components/Tela.tsx'
 import Voltar from '../components/Voltar.tsx'
 import { db, EQUIPAMENTOS, GRUPOS, type Equipamento, type Exercicio, type GrupoMuscular } from '../db.ts'
@@ -81,11 +83,19 @@ function Formulario({ exercicio }: { exercicio?: Exercicio }) {
     if (!exercicio) return
     // Sai da tela antes de apagar, para não piscar "não encontrado".
     voltar()
+    await db.imagens.delete(exercicio.id)
     await db.exercicios.delete(exercicio.id)
   }
 
   return (
     <Tela titulo={exercicio ? 'Editar exercício' : 'Novo exercício'}>
+      {exercicio && (
+        <div className="mt-4 flex shrink-0 flex-col">
+          <Ilustracao exercicio={exercicio} />
+          <EnviarImagem exercicioId={exercicio.id} />
+        </div>
+      )}
+
       <form onSubmit={salvar} className="mt-6 flex flex-col gap-5">
         <label className="flex flex-col gap-2 font-medium">
           Nome

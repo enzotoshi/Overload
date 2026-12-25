@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "vite",
     "catalogo": "node scripts/gerar-catalogo.mjs",
+    "imagens": "node scripts/baixar-imagens.mjs",
     "build": "tsc -b && vite build",
     "lint": "oxlint",
     "preview": "vite preview"

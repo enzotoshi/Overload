@@ -3,6 +3,7 @@ import { ChevronRight, Plus } from 'lucide-react'
 import { useMemo } from 'react'
 import { Link, useSearchParams } from 'react-router'
 import { criarFiltroDeNome } from '../busca.ts'
+import Ilustracao from '../components/Ilustracao.tsx'
 import Tela from '../components/Tela.tsx'
 import { db, EQUIPAMENTOS, GRUPOS } from '../db.ts'
 import { botaoPrincipal, campo } from '../estilos.ts'
@@ -104,7 +105,8 @@ export default function Exercicios() {
         <ul className="divide-y divide-borda rounded-2xl bg-superficie">
           {encontrados.slice(0, limite).map((exercicio) => (
             <li key={exercicio.id}>
-              <Link to={`/exercicios/${exercicio.id}`} className="flex min-h-16 items-center gap-3 px-4 py-3 active:bg-borda">
+              <Link to={`/exercicios/${exercicio.id}`} className="flex min-h-16 items-center gap-3 px-3 py-2 active:bg-borda">
+                <Ilustracao exercicio={exercicio} mini />
                 <span className="min-w-0 flex-1">
                   <span className="block font-medium wrap-break-word">{exercicio.nome}</span>
                   <span className="block truncate text-sm text-suave">
@@ -127,6 +129,10 @@ export default function Exercicios() {
           Mostrar mais
         </button>
       )}
+
+      <Link to="/creditos" className="mt-4 flex min-h-11 shrink-0 items-center justify-center text-sm text-suave underline">
+        Créditos das imagens
+      </Link>
 
       <div className="pointer-events-none sticky bottom-0 mt-auto flex justify-end pt-4">
         <Link to="/exercicios/novo" className={`${botaoPrincipal} pointer-events-auto`}>

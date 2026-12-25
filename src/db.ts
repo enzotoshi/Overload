@@ -42,11 +42,18 @@ export type Exercicio = {
   movimento?: string // igual entre variações ("curl" com barra, halter, polia...)
 }
 
+// Imagem enviada por você. Fica em outra tabela para a lista continuar leve.
+export type Imagem = {
+  exercicioId: number
+  arquivo: Blob
+}
+
 type ItemDoCatalogo = Omit<Exercicio, 'id' | 'observacoes'> & { slug: string }
 
 // Cria (ou abre) o banco "fichafit" dentro do navegador.
 export const db = new Dexie('fichafit') as Dexie & {
   exercicios: EntityTable<Exercicio, 'id'>
+  imagens: EntityTable<Imagem, 'exercicioId'>
 }
 
 db.version(1).stores({
@@ -65,6 +72,9 @@ db.version(2)
         exercicio.equipamento ??= 'Outro'
       }),
   )
+
+// Versão 3: tabela para as suas imagens.
+db.version(3).stores({ imagens: 'exercicioId' })
 
 // Semente: ao abrir o app, copia para o banco o que ainda falta da biblioteca.
 // Exercícios novos no catálogo entram sozinhos, sem mexer nos que já existem.

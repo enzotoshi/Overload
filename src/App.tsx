@@ -1,5 +1,6 @@
 import { Navigate, Route, Routes } from 'react-router'
 import Layout from './components/Layout.tsx'
+import Creditos from './pages/Creditos.tsx'
 import ExercicioForm from './pages/ExercicioForm.tsx'
 import Exercicios from './pages/Exercicios.tsx'
 import Historico from './pages/Historico.tsx'
@@ -15,6 +16,7 @@ export default function App() {
         <Route path="exercicios" element={<Exercicios />} />
         <Route path="exercicios/novo" element={<ExercicioForm />} />
         <Route path="exercicios/:id" element={<ExercicioForm />} />
+        <Route path="creditos" element={<Creditos />} />
         {/* Endereço que não existe volta para o início */}
         <Route path="*" element={<Navigate to="/" replace />} />
       </Route>
