@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+/* Cores do app. Mude aqui e todas as telas mudam junto. */
+@theme {
+  --color-fundo: #121417;
+  --color-superficie: #1b1e23;
+  --color-borda: #2c3138;
+  --color-texto: #f2f4f6;
+  --color-suave: #a3abb6;
+  --color-destaque: #ffb020;
+  --color-erro: #ff8a80;
+}
+
+html {
+  color-scheme: dark;
+  -webkit-tap-highlight-color: transparent;
+  -webkit-text-size-adjust: 100%;
+  overscroll-behavior: none;
+}
+
+body {
+  background: var(--color-fundo);
+  color: var(--color-texto);
+  overscroll-behavior: none;
+}
+
+/* 16px evita o zoom automático do iPhone ao tocar num campo */
+input,
+textarea,
+select {
+  font-size: 16px;
+}
+
+button,
+a {
+  touch-action: manipulation;
+}
+
+button,
+nav a {
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+
+::selection {
+  background: var(--color-destaque);
+  color: var(--color-fundo);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-destaque);
+  outline-offset: 2px;
+}

@@ -1,0 +1,152 @@
+import { useLiveQuery } from 'dexie-react-hooks'
+import { useState, type SubmitEvent } from 'react'
+import { Link, useNavigate, useParams } from 'react-router'
+import Tela from '../components/Tela.tsx'
+import { db, GRUPOS, type Exercicio, type GrupoMuscular } from '../db.ts'
+import { botaoPrincipal, campo } from '../estilos.ts'
+
+// Decide se é um exercício novo ou a edição de um que já existe.
+export default function ExercicioForm() {
+  const { id } = useParams() // vem do endereço: /exercicios/3 -> id = "3"
+
+  // null = não encontrado; undefined = ainda lendo o banco
+  const exercicio = useLiveQuery(
+    async () => (id ? ((await db.exercicios.get(Number(id))) ?? null) : null),
+    [id],
+  )
+
+  if (exercicio === undefined) return null
+
+  if (id && !exercicio) {
+    return (
+      <Tela titulo="Exercício não encontrado">
+        <Link to="/exercicios" className={`${botaoPrincipal} mt-6`}>
+          Voltar para a lista
+        </Link>
+      </Tela>
+    )
+  }
+
+  // A "key" reinicia o formulário quando o exercício muda.
+  return <Formulario key={id ?? 'novo'} exercicio={exercicio ?? undefined} />
+}
+
+function Formulario({ exercicio }: { exercicio?: Exercicio }) {
+  const navigate = useNavigate()
+
+  // Estado: o que está escrito no formulário agora.
+  const [nome, setNome] = useState(exercicio?.nome ?? '')
+  const [grupo, setGrupo] = useState<GrupoMuscular | ''>(exercicio?.grupo ?? '')
+  const [observacoes, setObservacoes] = useState(exercicio?.observacoes ?? '')
+  const [erro, setErro] = useState('')
+  const [confirmando, setConfirmando] = useState(false)
+  const [salvando, setSalvando] = useState(false)
+
+  async function salvar(evento: SubmitEvent) {
+    evento.preventDefault() // impede o navegador de recarregar a página
+    const nomeLimpo = nome.trim()
+    if (!nomeLimpo) return setErro('Escreva o nome do exercício.')
+    if (!grupo) return setErro('Escolha o grupo muscular.')
+
+    setSalvando(true)
+    try {
+      const repetido = await db.exercicios
+        .filter((e) => e.id !== exercicio?.id && e.nome.toLowerCase() === nomeLimpo.toLowerCase())
+        .first()
+      if (repetido) {
+        setSalvando(false)
+        return setErro('Já existe um exercício com esse nome.')
+      }
+
+      const dados = { nome: nomeLimpo, grupo, observacoes: observacoes.trim() }
+      if (exercicio) await db.exercicios.update(exercicio.id, dados)
+      else await db.exercicios.add(dados)
+
+      navigate('/exercicios', { replace: true })
+    } catch {
+      setSalvando(false)
+      setErro('Não foi possível salvar. Verifique se o navegador não está em modo anônimo e tente de novo.')
+    }
+  }
+
+  async function apagar() {
+    if (!exercicio) return
+    // Sai da tela antes de apagar, para não piscar "não encontrado".
+    navigate('/exercicios', { replace: true })
+    await db.exercicios.delete(exercicio.id)
+  }
+
+  return (
+    <Tela titulo={exercicio ? 'Editar exercício' : 'Novo exercício'}>
+      <form onSubmit={salvar} className="mt-6 flex flex-col gap-5">
+        <label className="flex flex-col gap-2 font-medium">
+          Nome
+          <input
+            className={campo}
+            value={nome}
+            onChange={(e) => setNome(e.target.value)}
+            placeholder="Ex.: Supino reto"
+            maxLength={60}
+            autoComplete="off"
+          />
+        </label>
+
+        <label className="flex flex-col gap-2 font-medium">
+          Grupo muscular
+          <select className={campo} value={grupo} onChange={(e) => setGrupo(e.target.value as GrupoMuscular)}>
+            <option value="" disabled>
+              Escolha um grupo
+            </option>
+            {GRUPOS.map((g) => (
+              <option key={g}>{g}</option>
+            ))}
+          </select>
+        </label>
+
+        <label className="flex flex-col gap-2 font-medium">
+          Observações (opcional)
+          <textarea
+            className={campo}
+            rows={3}
+            value={observacoes}
+            onChange={(e) => setObservacoes(e.target.value)}
+            placeholder="Ex.: banco na posição 3"
+            maxLength={300}
+          />
+        </label>
+
+        {erro && (
+          <p role="alert" className="text-erro">
+            {erro}
+          </p>
+        )}
+
+        <button type="submit" className={botaoPrincipal} disabled={salvando}>
+          Salvar
+        </button>
+        <Link to="/exercicios" className="flex h-12 items-center justify-center rounded-full text-suave active:bg-borda">
+          Cancelar
+        </Link>
+      </form>
+
+      {exercicio &&
+        (confirmando ? (
+          <div className="mt-8 rounded-2xl border border-borda p-4">
+            <p>Apagar “{exercicio.nome}”? Não dá para desfazer.</p>
+            <div className="mt-3 grid grid-cols-2 gap-3">
+              <button type="button" onClick={() => setConfirmando(false)} className="h-12 rounded-full bg-superficie active:bg-borda">
+                Manter
+              </button>
+              <button type="button" onClick={apagar} className="h-12 rounded-full bg-erro font-semibold text-fundo active:scale-[0.97]">
+                Apagar
+              </button>
+            </div>
+          </div>
+        ) : (
+          <button type="button" onClick={() => setConfirmando(true)} className="mt-8 h-12 rounded-full text-erro active:bg-borda">
+            Apagar exercício
+          </button>
+        ))}
+    </Tela>
+  )
+}
