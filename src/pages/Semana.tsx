@@ -160,6 +160,7 @@ function Plano({ treinos }: { treinos: Treino[] }) {
                 {treinos.map((t) => (
                   <option key={t.id} value={t.id}>
                     {t.nome}
+                    {t.dias?.length && !t.dias.includes(i) ? ` (${t.dias.map((x) => DIAS[x].curto).join(', ')})` : ''}
                   </option>
                 ))}
               </select>

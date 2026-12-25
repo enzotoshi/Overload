@@ -20,4 +20,6 @@ test('trocar o treino do dia mexe só no que muda', () => {
   const treinos = [{ id: 1, dias: [0, 2] }, { id: 2 }, { id: 3, dias: [4] }]
   assert.deepEqual(trocarDia(treinos, 2, 2), [{ id: 1, dias: [0] }, { id: 2, dias: [2] }])
   assert.deepEqual(trocarDia(treinos, 4, null), [{ id: 3, dias: [] }])
+  // escolher o treino de sexta para a terça o tira da sexta
+  assert.deepEqual(trocarDia(treinos, 1, 3), [{ id: 3, dias: [1] }])
 })

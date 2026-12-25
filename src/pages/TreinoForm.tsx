@@ -112,7 +112,7 @@ function Formulario({ treino, nomesIniciais, quantos }: { treino?: Treino; nomes
         </label>
 
         <fieldset>
-          <legend className="font-medium">Dias da semana</legend>
+          <legend className="font-medium">Dia da semana</legend>
           <div className="mt-2 grid grid-cols-7 gap-1">
             {DIAS.map((dia, d) => (
               <button
@@ -120,7 +120,7 @@ function Formulario({ treino, nomesIniciais, quantos }: { treino?: Treino; nomes
                 type="button"
                 aria-pressed={dias.includes(d)}
                 aria-label={dia.nome}
-                onClick={() => setDias(dias.includes(d) ? dias.filter((x) => x !== d) : [...dias, d].sort())}
+                onClick={() => setDias(dias.includes(d) ? [] : [d])}
                 className="h-11 rounded-xl bg-superficie text-sm aria-pressed:bg-destaque aria-pressed:font-semibold aria-pressed:text-white"
               >
                 {dia.curto}

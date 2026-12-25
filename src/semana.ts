@@ -18,13 +18,15 @@ export const datasDaSemana = (agora = new Date()) =>
 // A semana é identificada pela data da segunda-feira, como "2026-12-21".
 export const chaveDaSemana = (agora = new Date()) => datasDaSemana(agora)[0].toLocaleDateString('sv-SE')
 
-// Deixa no dia só o treino escolhido (ou nenhum). Devolve os treinos que mudaram.
+// Deixa no dia só o treino escolhido (ou nenhum). Cada treino é de um dia só,
+// então escolher um que era de outro dia o muda para este. Devolve os que mudaram.
 export function trocarDia<T extends { id: number; dias?: number[] }>(treinos: T[], dia: number, escolhido: number | null): T[] {
   return treinos.flatMap((t) => {
     const tinha = t.dias?.includes(dia) ?? false
     const tera = t.id === escolhido
-    if (tinha === tera) return []
-    const dias = tera ? [...(t.dias ?? []), dia].sort() : (t.dias ?? []).filter((d) => d !== dia)
+    if (!tera && !tinha) return []
+    if (tera && tinha && t.dias?.length === 1) return []
+    const dias = tera ? [dia] : (t.dias ?? []).filter((d) => d !== dia)
     return [{ ...t, dias }]
   })
 }

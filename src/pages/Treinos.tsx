@@ -29,10 +29,11 @@ export default function Treinos() {
   const dia: number | 'todos' =
     escolha === 'todos' ? 'todos' : escolha && DIAS[Number(escolha)] ? Number(escolha) : treinos.some((t) => t.dias?.length) ? hoje() : 'todos'
   const visiveis = dia === 'todos' ? treinos : treinos.filter((t) => t.dias?.includes(dia))
-  const outros = dia === 'todos' ? [] : treinos.filter((t) => !t.dias?.includes(dia))
+  // cada treino é de um dia só: aqui entram os que ainda não têm dia
+  const outros = dia === 'todos' ? [] : treinos.filter((t) => !t.dias?.length)
 
   const datas = datasDaSemana()
-  const colocar = (treino: Treino, d: number) => db.treinos.update(treino.id, { dias: [...(treino.dias ?? []), d].sort() })
+  const colocar = (treino: Treino, d: number) => db.treinos.update(treino.id, { dias: [d] })
   const tirar = (treino: Treino, d: number) => db.treinos.update(treino.id, { dias: (treino.dias ?? []).filter((x) => x !== d) })
 
   async function iniciar(treino: Treino) {
@@ -141,7 +142,7 @@ export default function Treinos() {
           <div className="mt-5 flex shrink-0 justify-center">{novo}</div>
           {dia !== 'todos' && outros.length > 0 && (
             <>
-              <h2 className="mt-6 font-semibold">Usar um treino que já existe</h2>
+              <h2 className="mt-6 font-semibold">Usar um treino sem dia</h2>
               <ul className="mt-2 flex flex-col gap-2">
                 {outros.map((treino) => (
                   <li key={treino.id}>
