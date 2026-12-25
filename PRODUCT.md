@@ -15,6 +15,7 @@ Uma pessoa, na academia, com o celular em uma mão, entre uma série e outra.
 6. Perfil com foto, nome, objetivo, altura e faixa de repetições
 7. Organização dos treinos por dia da semana
 8. Aba Semana: peso semanal e troca do treino de cada dia
+9. Aba Progressão: evolução de cada exercício, escolhido pelo dia da semana
 
 ## Restrições
 - React, Vite, TypeScript, Tailwind
