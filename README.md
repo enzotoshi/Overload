@@ -31,6 +31,8 @@ A instalação e o uso sem internet só funcionam em um endereço `https` (ou `l
     npm run build      # gera a versão final em dist/
     npm run preview    # testa essa versão no PC
 
+No Vercel: importe este repositório (o `vercel.json` já cuida das telas). As fotos do free-exercise-db não vão junto, então esses exercícios mostram o boneco 3D.
+
 Depois de publicado em um endereço https: no Android, menu do Chrome > "Instalar app"; no iPhone, Safari > Compartilhar > "Adicionar à Tela de Início".
 
 ## Pastas
