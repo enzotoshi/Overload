@@ -12,7 +12,7 @@ Uma pessoa, na academia, com o celular em uma mão, entre uma série e outra.
 3. Registro de cada sessão: carga (kg) e repetições por série, com data
 4. Estatísticas dentro de cada exercício (semana, gráficos, recordes)
 5. Histórico de treinos feitos
-6. Perfil com foto, nome, objetivo, altura, séries e faixa de repetições
+6. Perfil com foto, nome, objetivo, altura e faixa de repetições
 7. Organização dos treinos por dia da semana
 8. Aba Semana: peso semanal e troca do treino de cada dia
 

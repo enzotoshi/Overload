@@ -154,8 +154,7 @@ function Formulario({ treino, nomesIniciais, quantos }: { treino?: Treino; nomes
         <h2 className="mt-2 font-semibold">Adicionar exercício</h2>
         <Escolher
           aoEscolher={(e) => {
-            const { series } = lerPerfil()
-            setLinhas((atuais) => [...atuais, { exercicioId: e.id, nome: e.nome, series: String(series), incremento: '2,5' }])
+            setLinhas((atuais) => [...atuais, { exercicioId: e.id, nome: e.nome, series: '3', incremento: '2,5' }])
             setErro('')
           }}
         />

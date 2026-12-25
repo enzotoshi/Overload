@@ -15,7 +15,6 @@ export default function Perfil() {
       nome: p.nome ?? '',
       objetivo: p.objetivo ?? '',
       altura: p.altura ? String(p.altura) : '',
-      series: String(p.series),
       min: String(p.min),
       max: String(p.max),
     }
@@ -57,11 +56,10 @@ export default function Perfil() {
       nome: valores.nome.trim(),
       objetivo: valores.objetivo.trim(),
       altura: valores.altura.trim() ? Number(valores.altura) : undefined,
-      series: Number(valores.series),
       min: Number(valores.min),
       max: Number(valores.max),
     }
-    if (!perfilValido(perfil)) return setAviso('Confira: altura em cm (como 175), séries de 1 a 20 e faixa como 8 a 12.')
+    if (!perfilValido(perfil)) return setAviso('Confira: altura em cm (como 175), faixa como 8 a 12.')
     guardar(perfil, 'Perfil salvo.')
   }
 
@@ -103,13 +101,12 @@ export default function Perfil() {
         {entrada('nome', 'Nome', { maxLength: 40, placeholder: 'Como quer ser chamado' })}
         {entrada('objetivo', 'Objetivo', { maxLength: 60, placeholder: 'Ex.: ganhar massa' })}
         {entrada('altura', 'Altura (cm)', { inputMode: 'numeric' })}
-        <h2 className="mt-2 font-semibold">Séries e repetições</h2>
-        <div className="grid grid-cols-3 gap-3">
-          {entrada('series', 'Séries', { inputMode: 'numeric' })}
+        <h2 className="mt-2 font-semibold">Faixa de repetições</h2>
+        <div className="grid grid-cols-2 gap-3">
           {entrada('min', 'Reps de', { inputMode: 'numeric' })}
           {entrada('max', 'até', { inputMode: 'numeric' })}
         </div>
-        <p className="text-sm text-suave text-pretty">A faixa de repetições vale para todos os treinos. As séries são o padrão de cada exercício novo.</p>
+        <p className="text-sm text-suave text-pretty">Vale para todos os treinos.</p>
         <button type="submit" className={`${botaoPrincipal} shrink-0`}>
           Salvar
         </button>
