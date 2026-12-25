@@ -1,5 +1,4 @@
 import { useLiveQuery } from 'dexie-react-hooks'
-import { Minus, Plus } from 'lucide-react'
 import { useState } from 'react'
 import { Link, useNavigate, useParams } from 'react-router'
 import { feitas, formatar, formatarData, historicoDoExercicio, lerNumero, type Registro } from '../calculos.ts'
@@ -111,7 +110,6 @@ type Props = { item: ItemDaSessao; linhas: Linha[]; ultima?: Registro; aoMudar: 
 
 function Exercicio({ item, linhas, ultima, aoMudar }: Props) {
   const mudarLinha = (posicao: number, parte: Partial<Linha>) => aoMudar(linhas.map((l, i) => (i === posicao ? { ...l, ...parte } : l)))
-  const menor = 'flex min-h-11 items-center gap-1 rounded-full px-3 text-suave active:bg-borda disabled:opacity-30'
 
   return (
     <section className="mt-5 rounded-2xl bg-superficie p-3">
@@ -153,15 +151,6 @@ function Exercicio({ item, linhas, ultima, aoMudar }: Props) {
             </div>
           )
         })}
-      </div>
-
-      <div className="mt-2 flex justify-end gap-2 text-sm">
-        <button type="button" className={menor} disabled={linhas.length <= 1} onClick={() => aoMudar(linhas.slice(0, -1))}>
-          <Minus aria-hidden="true" size={16} /> Tirar série
-        </button>
-        <button type="button" className={menor} onClick={() => aoMudar([...linhas, { carga: linhas.at(-1)?.carga ?? '', reps: '' }])}>
-          <Plus aria-hidden="true" size={16} /> Série
-        </button>
       </div>
     </section>
   )
