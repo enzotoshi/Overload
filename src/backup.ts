@@ -1,4 +1,5 @@
 import { db, EQUIPAMENTOS, GRUPOS, type Exercicio, type Hiit, type Sessao, type Treino } from './db.ts'
+import { lerPerfil, perfilValido, salvarPerfil, type Perfil } from './perfil.ts'
 
 type Backup = {
   app: 'fichafit'
@@ -7,6 +8,7 @@ type Backup = {
   treinos: Treino[]
   sessoes: Sessao[]
   hiit?: Hiit[] // arquivos antigos não têm
+  perfil?: Perfil
   imagens: { exercicioId: number; dados: string }[] // imagem em texto (data URL)
 }
 
@@ -39,6 +41,7 @@ export async function exportar(): Promise<Blob> {
     treinos,
     sessoes,
     hiit,
+    perfil: lerPerfil(),
     imagens: await Promise.all(imagens.map(async (i) => ({ exercicioId: i.exercicioId, dados: await paraTexto(i.arquivo) }))),
   }
   return new Blob([JSON.stringify(backup)], { type: 'application/json' })
@@ -53,7 +56,7 @@ export function lerBackup(texto: string): Backup {
     b.versao === 1 &&
     listas.every(Array.isArray) &&
     b.exercicios.every((e) => typeof e.nome === 'string' && typeof e.id === 'number') &&
-    b.treinos.every((t) => typeof t.nome === 'string' && Array.isArray(t.itens)) &&
+    b.treinos.every((t) => typeof t.nome === 'string' && Array.isArray(t.itens) && (t.dias === undefined || (Array.isArray(t.dias) && t.dias.every((d) => Number.isInteger(d) && d >= 0 && d <= 6)))) &&
     b.sessoes.every((s) => typeof s.inicio === 'number' && typeof s.fim === 'number' && Array.isArray(s.itens) && s.itens.every((i) => Array.isArray(i.series))) &&
     (b.hiit === undefined || (Array.isArray(b.hiit) && b.hiit.every((h) => typeof h.inicio === 'number' && typeof h.duracao === 'number'))) &&
     b.imagens.every((i) => /^data:image\/(jpeg|png|gif|webp);base64,/.test(i.dados))
@@ -100,4 +103,5 @@ export async function importar(backup: Backup) {
     await db.sessoes.bulkAdd(backup.sessoes.map((s) => ({ ...s, itens: s.itens.map(trocar) })))
     await db.imagens.bulkPut(imagens.map(trocar).filter((i) => i.exercicioId > 0))
   })
+  if (perfilValido(backup.perfil)) salvarPerfil(backup.perfil)
 }

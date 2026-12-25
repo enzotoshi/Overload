@@ -58,7 +58,8 @@ export type ItemDoTreino = {
   incremento: number // quantos kg subir ao bater o topo
 }
 
-export type Treino = { id: number; nome: string; itens: ItemDoTreino[] }
+// dias: 0 = segunda ... 6 = domingo. Treinos antigos não têm.
+export type Treino = { id: number; nome: string; itens: ItemDoTreino[]; dias?: number[] }
 
 export type SerieSalva = { carga: number | null; reps: number | null }
 

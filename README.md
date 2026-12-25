@@ -31,6 +31,8 @@ As de `public/imagens/` são do wger.de (CC BY-SA 4.0). Onde não há foto, apar
 - `src/components/`: peças reutilizáveis
 - `src/db.ts`: o banco de dados (IndexedDB com Dexie)
 - `src/hiit.ts`: contas do cronômetro de HIIT
+- `src/perfil.ts`: séries e faixa de repetições padrão
+- `src/semana.ts`: dias da semana dos treinos
 - `src/dados/nomes-pt.json`: nomes dos exercícios em português
 - `src/busca.ts`: busca por nome, com apelidos em português
 - `src/dados/catalogo.json`: a biblioteca (gerada por `npm run catalogo`)

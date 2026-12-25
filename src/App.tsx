@@ -5,6 +5,7 @@ import Creditos from './pages/Creditos.tsx'
 import ExercicioForm from './pages/ExercicioForm.tsx'
 import Exercicios from './pages/Exercicios.tsx'
 import Hiit from './pages/Hiit.tsx'
+import Perfil from './pages/Perfil.tsx'
 import Historico from './pages/Historico.tsx'
 import HistoricoDetalhe from './pages/HistoricoDetalhe.tsx'
 import SessaoAtual from './pages/SessaoAtual.tsx'
@@ -26,6 +27,7 @@ export default function App() {
         <Route path="exercicios" element={<Exercicios />} />
         <Route path="exercicios/novo" element={<ExercicioForm />} />
         <Route path="exercicios/:id" element={<ExercicioForm />} />
+        <Route path="perfil" element={<Perfil />} />
         <Route path="backup" element={<Backup />} />
         <Route path="creditos" element={<Creditos />} />
         {/* Endereço que não existe volta para o início */}
