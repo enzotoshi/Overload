@@ -25,3 +25,6 @@ dist-ssr
 
 # Imagens do free-exercise-db: sem licença clara, ficam só no seu PC
 public/imagens-locais/
+
+.vercel
+.env*
