@@ -1,4 +1,4 @@
-import { db, EQUIPAMENTOS, GRUPOS, type Exercicio, type Sessao, type Treino } from './db.ts'
+import { db, EQUIPAMENTOS, GRUPOS, type Exercicio, type Hiit, type Sessao, type Treino } from './db.ts'
 
 type Backup = {
   app: 'fichafit'
@@ -6,6 +6,7 @@ type Backup = {
   exercicios: Exercicio[]
   treinos: Treino[]
   sessoes: Sessao[]
+  hiit?: Hiit[] // arquivos antigos não têm
   imagens: { exercicioId: number; dados: string }[] // imagem em texto (data URL)
 }
 
@@ -19,11 +20,12 @@ const paraTexto = (arquivo: Blob) =>
 
 // Junta só o que é seu: a biblioteca volta sozinha em qualquer aparelho.
 export async function exportar(): Promise<Blob> {
-  const [treinos, sessoes, imagens, todos] = await Promise.all([
+  const [treinos, sessoes, imagens, todos, hiit] = await Promise.all([
     db.treinos.toArray(),
     db.sessoes.toArray(),
     db.imagens.toArray(),
     db.exercicios.toArray(),
+    db.hiit.toArray(),
   ])
   const usados = new Set([
     ...treinos.flatMap((t) => t.itens.map((i) => i.exercicioId)),
@@ -36,6 +38,7 @@ export async function exportar(): Promise<Blob> {
     exercicios: todos.filter((e) => !e.slug || e.observacoes || usados.has(e.id)),
     treinos,
     sessoes,
+    hiit,
     imagens: await Promise.all(imagens.map(async (i) => ({ exercicioId: i.exercicioId, dados: await paraTexto(i.arquivo) }))),
   }
   return new Blob([JSON.stringify(backup)], { type: 'application/json' })
@@ -52,6 +55,7 @@ export function lerBackup(texto: string): Backup {
     b.exercicios.every((e) => typeof e.nome === 'string' && typeof e.id === 'number') &&
     b.treinos.every((t) => typeof t.nome === 'string' && Array.isArray(t.itens)) &&
     b.sessoes.every((s) => typeof s.inicio === 'number' && typeof s.fim === 'number' && Array.isArray(s.itens) && s.itens.every((i) => Array.isArray(i.series))) &&
+    (b.hiit === undefined || (Array.isArray(b.hiit) && b.hiit.every((h) => typeof h.inicio === 'number' && typeof h.duracao === 'number'))) &&
     b.imagens.every((i) => /^data:image\/(jpeg|png|gif|webp);base64,/.test(i.dados))
   if (!valido) throw new Error('arquivo inválido')
   return b
@@ -64,7 +68,7 @@ export async function importar(backup: Backup) {
     backup.imagens.map(async (i) => ({ exercicioId: i.exercicioId, arquivo: await (await fetch(i.dados)).blob() })),
   )
 
-  await db.transaction('rw', db.exercicios, db.treinos, db.sessoes, db.imagens, async () => {
+  await db.transaction('rw', [db.exercicios, db.treinos, db.sessoes, db.imagens, db.hiit], async () => {
     // Os números (id) podem ser outros neste aparelho, então criamos um "de → para".
     const novoId = new Map<number, number>()
     const meus = await db.exercicios.filter((e) => !e.slug).toArray()
@@ -90,7 +94,8 @@ export async function importar(backup: Backup) {
 
     const trocar = <T extends { exercicioId: number }>(item: T): T => ({ ...item, exercicioId: novoId.get(item.exercicioId) ?? -1 })
 
-    await Promise.all([db.treinos.clear(), db.sessoes.clear(), db.imagens.clear()])
+    await Promise.all([db.treinos.clear(), db.sessoes.clear(), db.imagens.clear(), db.hiit.clear()])
+    await db.hiit.bulkAdd(backup.hiit ?? [])
     await db.treinos.bulkAdd(backup.treinos.map((t) => ({ ...t, itens: t.itens.map(trocar) })))
     await db.sessoes.bulkAdd(backup.sessoes.map((s) => ({ ...s, itens: s.itens.map(trocar) })))
     await db.imagens.bulkPut(imagens.map(trocar).filter((i) => i.exercicioId > 0))

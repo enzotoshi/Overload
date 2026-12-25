@@ -14,14 +14,14 @@ export default function Escolher({ aoEscolher }: { aoEscolher: (exercicio: Exerc
 
   const combina = criarFiltroDeNome(busca)
   const encontrados =
-    busca || grupo ? (exercicios ?? []).filter((e) => (!grupo || e.grupo === grupo) && combina(e.nome)) : []
+    busca || grupo ? (exercicios ?? []).filter((e) => (!grupo || e.grupo === grupo) && combina(`${e.nome} ${e.original ?? ''}`)) : []
 
   return (
     <div className="flex flex-col gap-3">
       <input
         type="search"
         aria-label="Buscar exercício para adicionar"
-        placeholder="Buscar: supino, curl, row…"
+        placeholder="Buscar: supino, rosca, remada…"
         className={campo}
         value={busca}
         onChange={(e) => setBusca(e.target.value)}

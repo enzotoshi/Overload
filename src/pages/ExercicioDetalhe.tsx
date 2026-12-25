@@ -35,6 +35,11 @@ export default function ExercicioDetalhe({ exercicio }: { exercicio: Exercicio }
       <p className="mt-1 text-suave">
         {exercicio.grupo} · {exercicio.equipamento}
       </p>
+      {exercicio.original && (
+        <p lang="en" className="text-sm text-suave">
+          {exercicio.original}
+        </p>
+      )}
 
       <Abas estatisticas={false} />
       <div className="mt-4 flex shrink-0 flex-col">

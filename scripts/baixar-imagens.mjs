@@ -1,4 +1,4 @@
-// Baixa as imagens dos exercícios e gera src/dados/imagens.json. Rode: npm run imagens
+// Gera src/dados/imagens.json e baixa as imagens com licença clara. Rode: npm run imagens
 import { existsSync } from 'node:fs'
 import { mkdir, writeFile } from 'node:fs/promises'
 import { dirname } from 'node:path'
@@ -30,9 +30,6 @@ for (const item of await resposta.json()) {
   if (imagens.length === 0) continue
   const slug = simplificar(item.name).replaceAll(' ', '-')
   manifesto[slug] = imagens.map((caminho) => `imagens-locais/${caminho}`)
-  for (const caminho of imagens) {
-    fila.push({ url: `${BASE}/exercises/${caminho}`, destino: `imagens-locais/${caminho}` })
-  }
 }
 
 for (const [slug, arquivos] of Object.entries(LIVRES)) {

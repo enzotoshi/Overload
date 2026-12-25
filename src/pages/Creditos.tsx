@@ -12,7 +12,7 @@ export default function Creditos() {
           <a className={link} href="https://github.com/yuhonas/free-exercise-db">
             free-exercise-db
           </a>
-          . Os textos são de domínio público. As fotos não têm licença clara e são usadas só neste app pessoal.
+          . Os textos são de domínio público. As fotos não têm licença clara; são carregadas do projeto original e usadas só neste app pessoal.
         </p>
         <p>
           Imagens do site{' '}

@@ -5,7 +5,6 @@ App de treino de academia para usar no celular.
 ## Como rodar
 
     npm install        # só na primeira vez
-    npm run imagens    # só na primeira vez: baixa as fotos (uns 100 MB)
     npm run dev        # abre em http://localhost:5173
     npm test           # testa as contas do app
 
@@ -21,19 +20,8 @@ Nomes e músculos vêm do [free-exercise-db](https://github.com/yuhonas/free-exe
 
 ## Imagens
 
-As fotos do free-exercise-db não têm licença clara: ficam em `public/imagens-locais/`, fora do GitHub.
-As de `public/imagens/` são do wger.de (CC BY-SA 4.0). Não publique o app com as fotos sem licença.
-
-## Instalar no celular
-
-A instalação e o uso sem internet só funcionam em um endereço `https` (ou `localhost`).
-
-    npm run build      # gera a versão final em dist/
-    npm run preview    # testa essa versão no PC
-
-No Vercel: importe este repositório (o `vercel.json` já cuida das telas). As fotos do free-exercise-db não vão junto, então esses exercícios mostram o boneco 3D.
-
-Depois de publicado em um endereço https: no Android, menu do Chrome > "Instalar app"; no iPhone, Safari > Compartilhar > "Adicionar à Tela de Início".
+As fotos do free-exercise-db não têm licença clara. O app não guarda cópia: carrega do projeto original.
+As de `public/imagens/` são do wger.de (CC BY-SA 4.0). Onde não há foto, aparece o boneco 3D de `public/bonecos/`.
 
 ## Pastas
 
@@ -42,6 +30,8 @@ Depois de publicado em um endereço https: no Android, menu do Chrome > "Instala
 - `src/pages/`: uma tela por arquivo
 - `src/components/`: peças reutilizáveis
 - `src/db.ts`: o banco de dados (IndexedDB com Dexie)
+- `src/hiit.ts`: contas do cronômetro de HIIT
+- `src/dados/nomes-pt.json`: nomes dos exercícios em português
 - `src/busca.ts`: busca por nome, com apelidos em português
 - `src/dados/catalogo.json`: a biblioteca (gerada por `npm run catalogo`)
 - `scripts/`: gera a biblioteca; para somar exercícios, edite `scripts/extras.mjs`

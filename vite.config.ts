@@ -27,10 +27,15 @@ export default defineConfig({
       },
       workbox: {
         globPatterns: ['**/*.{js,css,html,svg,png,jpg,webp}'],
-        // as fotos grandes não são baixadas de uma vez: ficam guardadas quando você vê
-        globIgnores: ['imagens-locais/**'],
+        // as fotos dos exercícios não são baixadas de uma vez: ficam guardadas quando você vê
         maximumFileSizeToCacheInBytes: 4 * 1024 * 1024,
-        runtimeCaching: [{ urlPattern: /\/imagens-locais\//, handler: 'CacheFirst', options: { cacheName: 'fotos' } }],
+        runtimeCaching: [
+          {
+            urlPattern: /^https:\/\/raw\.githubusercontent\.com\/yuhonas\/free-exercise-db\//,
+            handler: 'CacheFirst',
+            options: { cacheName: 'fotos', cacheableResponse: { statuses: [200] } },
+          },
+        ],
       },
     }),
   ],

@@ -68,7 +68,7 @@ export default function Backup() {
       {escolhido && (
         <div className="mt-4 rounded-2xl border border-borda p-4">
           <p>
-            O arquivo tem {escolhido.treinos.length} treino(s) e {escolhido.sessoes.length} sessão(ões). Importar substitui os treinos, o histórico e as imagens atuais.
+            O arquivo tem {escolhido.treinos.length} treino(s) e {escolhido.sessoes.length} sessão(ões). Importar substitui os treinos, o histórico (com o HIIT) e as imagens atuais.
           </p>
           <div className="mt-3 grid grid-cols-2 gap-3">
             <button type="button" onClick={() => setEscolhido(null)} className="h-12 rounded-full bg-superficie active:bg-borda">

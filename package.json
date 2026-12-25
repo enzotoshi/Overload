@@ -9,7 +9,7 @@
     "imagens": "node scripts/baixar-imagens.mjs",
     "build": "tsc -b && vite build",
     "lint": "oxlint",
-    "test": "node --test testes/calculos.test.ts",
+    "test": "node --test testes/*.test.ts",
     "preview": "vite preview"
   },
   "dependencies": {

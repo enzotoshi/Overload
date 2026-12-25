@@ -4,6 +4,7 @@ import Backup from './pages/Backup.tsx'
 import Creditos from './pages/Creditos.tsx'
 import ExercicioForm from './pages/ExercicioForm.tsx'
 import Exercicios from './pages/Exercicios.tsx'
+import Hiit from './pages/Hiit.tsx'
 import Historico from './pages/Historico.tsx'
 import HistoricoDetalhe from './pages/HistoricoDetalhe.tsx'
 import SessaoAtual from './pages/SessaoAtual.tsx'
@@ -16,6 +17,7 @@ export default function App() {
     <Routes>
       <Route element={<Layout />}>
         <Route index element={<Treinos />} />
+        <Route path="hiit" element={<Hiit />} />
         <Route path="historico" element={<Historico />} />
         <Route path="historico/:id" element={<HistoricoDetalhe />} />
         <Route path="treinos/novo" element={<TreinoForm />} />

@@ -41,7 +41,7 @@ export default function Exercicios() {
         (!grupo || e.grupo === grupo) &&
         (!equipamento || e.equipamento === equipamento) &&
         (!soMeus || !e.slug) &&
-        combina(e.nome),
+        combina(`${e.nome} ${e.original ?? ''}`),
     )
   }, [exercicios, busca, grupo, equipamento, soMeus])
 
@@ -59,7 +59,7 @@ export default function Exercicios() {
         <input
           type="search"
           aria-label="Buscar exercício"
-          placeholder="Buscar: supino, curl, row…"
+          placeholder="Buscar: supino, rosca, remada…"
           className={campo}
           value={busca}
           onChange={(e) => filtrar('busca', e.target.value)}
@@ -112,6 +112,7 @@ export default function Exercicios() {
                   <span className="block truncate text-sm text-suave">
                     {exercicio.grupo} · {exercicio.equipamento}
                   </span>
+                  {exercicio.original && <span lang="en" className="block truncate text-xs text-suave">{exercicio.original}</span>}
                 </span>
                 <ChevronRight aria-hidden="true" size={20} className="shrink-0 text-suave" />
               </Link>

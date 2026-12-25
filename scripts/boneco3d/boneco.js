@@ -72,17 +72,89 @@ for (const s of [-1, 1]) {
   if (ativo('gluteos')) bola(0.46, destaque, v(0.37 * s, 3.75, -0.38))
 }
 
-// Barra com anilhas
-const cilindro = (raio, largura, material, x) => {
-  const peca = por(new THREE.CylinderGeometry(raio, raio, largura, 48), material, v(x, 3.74, 1.02))
+// O que o boneco segura depende do equipamento do exercício.
+const equipamento = new URLSearchParams(location.search).get('equipamento') ?? 'barra'
+const preto = new THREE.MeshStandardMaterial({ color: '#3a3d43', roughness: 0.5, metalness: 0.4 })
+const faixa = new THREE.MeshStandardMaterial({ color: '#d8433b', roughness: 0.6 })
+
+// cilindro deitado no eixo x
+const cilindro = (raio, largura, material, posicao) => {
+  const peca = por(new THREE.CylinderGeometry(raio, raio, largura, 48), material, posicao)
   peca.rotation.z = Math.PI / 2
 }
-cilindro(0.085, 6.6, aco, 0)
-for (const s of [-1, 1]) {
-  cilindro(0.95, 0.26, ferro, 2.35 * s)
-  cilindro(0.72, 0.22, ferro, 2.61 * s)
-  cilindro(0.5, 0.2, ferro, 2.83 * s)
-  cilindro(0.2, 0.18, aco, 3.03 * s)
+// vara reta de um ponto a outro
+const vara = (a, b, raio, material) => {
+  const direcao = b.clone().sub(a)
+  const peca = por(new THREE.CylinderGeometry(raio, raio, direcao.length(), 24), material, a.clone().add(b).multiplyScalar(0.5))
+  peca.quaternion.setFromUnitVectors(v(0, 1, 0), direcao.normalize())
+}
+const barra = () => {
+  cilindro(0.085, 6.6, aco, v(0, 3.74, 1.02))
+  for (const s of [-1, 1]) {
+    cilindro(0.95, 0.26, ferro, v(2.35 * s, 3.74, 1.02))
+    cilindro(0.72, 0.22, ferro, v(2.61 * s, 3.74, 1.02))
+    cilindro(0.5, 0.2, ferro, v(2.83 * s, 3.74, 1.02))
+    cilindro(0.2, 0.18, aco, v(3.03 * s, 3.74, 1.02))
+  }
+}
+const mao = (s) => v(1.4 * s, 3.74, 0.98)
+
+if (equipamento === 'barra') barra()
+
+if (equipamento === 'smith') {
+  barra()
+  for (const s of [-1, 1]) {
+    vara(v(1.95 * s, 0, 1.02), v(1.95 * s, 9, 1.02), 0.13, preto)
+    vara(v(1.95 * s, 0.12, -0.3), v(1.95 * s, 0.12, 2.3), 0.13, preto)
+  }
+  vara(v(-1.95, 9, 1.02), v(1.95, 9, 1.02), 0.13, preto)
+}
+
+if (equipamento === 'halter') {
+  for (const s of [-1, 1]) {
+    cilindro(0.1, 1.3, aco, mao(s))
+    for (const lado of [-1, 1]) {
+      cilindro(0.52, 0.26, ferro, mao(s).add(v(0.55 * lado, 0, 0)))
+      cilindro(0.34, 0.16, ferro, mao(s).add(v(0.75 * lado, 0, 0)))
+    }
+  }
+}
+
+if (equipamento === 'kettlebell') {
+  for (const s of [-1, 1]) {
+    const alca = por(new THREE.TorusGeometry(0.36, 0.1, 20, 48), ferro, mao(s).add(v(0, -0.34, 0.05)))
+    alca.rotation.y = 0.3 * s
+    bola(0.62, ferro, mao(s).add(v(0, -1.02, 0.05)))
+  }
+}
+
+if (equipamento === 'polia') {
+  const x = -3.3
+  vara(v(x, 0, 1.4), v(x, 8.6, 1.4), 0.2, preto)
+  vara(v(x, 0.15, 0.2), v(x, 0.15, 2.6), 0.18, preto)
+  for (let i = 0; i < 6; i++) por(new THREE.BoxGeometry(0.9, 0.3, 0.7), ferro, v(x, 0.6 + i * 0.36, 1.4))
+  bola(0.3, aco, v(x + 0.25, 3, 1.4))
+  cilindro(0.1, 3.3, aco, v(0, 3.74, 1.02))
+  vara(v(x + 0.25, 3, 1.4), v(-1.65, 3.74, 1.02), 0.045, preto)
+}
+
+if (equipamento === 'maquina') {
+  for (const s of [-1, 1]) {
+    vara(v(2.5 * s, 0, -0.9), v(2.5 * s, 5.2, -0.9), 0.2, preto)
+    vara(v(2.5 * s, 0.15, -1.6), v(2.5 * s, 0.15, 1.6), 0.18, preto)
+    vara(v(2.5 * s, 4.9, -0.9), mao(s).add(v(0.45 * s, 0, 0)), 0.14, aco)
+    cilindro(0.16, 1, ferro, mao(s).add(v(0.1 * s, 0, 0)))
+    cilindro(0.75, 0.25, ferro, v(2.85 * s, 4.9, -0.9))
+  }
+  vara(v(-2.5, 5.2, -0.9), v(2.5, 5.2, -0.9), 0.16, preto)
+}
+
+if (equipamento === 'elastico') {
+  for (const s of [-1, 1]) {
+    vara(v(0.75 * s, 0.35, 0.95), mao(s), 0.09, faixa)
+    cilindro(0.13, 0.55, ferro, mao(s))
+  }
+  vara(v(-0.75, 0.35, 0.95), v(0.75, 0.35, 0.95), 0.09, faixa)
 }
 
 // Chão que só mostra a sombra
@@ -117,4 +189,4 @@ desenhista.shadowMap.enabled = true
 desenhista.shadowMap.type = THREE.PCFShadowMap
 document.body.append(desenhista.domElement)
 desenhista.render(cena, camera)
-document.title = `pronto ${grupo}`
+document.title = `pronto ${grupo} ${equipamento}`

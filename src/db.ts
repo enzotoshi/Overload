@@ -39,6 +39,7 @@ export type Exercicio = {
   equipamento: Equipamento
   observacoes: string
   slug?: string // só os da biblioteca têm; os criados por você, não
+  original?: string // nome em inglês, para pesquisar na internet
   movimento?: string // igual entre variações ("curl" com barra, halter, polia...)
 }
 
@@ -76,6 +77,16 @@ export type Sessao = {
   itens: ItemDaSessao[]
 }
 
+export type Hiit = {
+  id: number
+  aparelho: string
+  inicio: number
+  duracao: number // segundos
+  rodadas: number
+  forte: number
+  leve: number
+}
+
 type ItemDoCatalogo = Omit<Exercicio, 'id' | 'observacoes'> & { slug: string }
 
 // Cria (ou abre) o banco "fichafit" dentro do navegador.
@@ -84,6 +95,7 @@ export const db = new Dexie('fichafit') as Dexie & {
   imagens: EntityTable<Imagem, 'exercicioId'>
   treinos: EntityTable<Treino, 'id'>
   sessoes: EntityTable<Sessao, 'id'>
+  hiit: EntityTable<Hiit, 'id'>
 }
 
 db.version(1).stores({
@@ -109,15 +121,41 @@ db.version(3).stores({ imagens: 'exercicioId' })
 // Versão 4: treinos planejados e sessões feitas.
 db.version(4).stores({ treinos: '++id, nome', sessoes: '++id, inicio, fim' })
 
-// Semente: ao abrir o app, copia para o banco o que ainda falta da biblioteca.
-// Exercícios novos no catálogo entram sozinhos, sem mexer nos que já existem.
+// Versão 5: treinos de HIIT.
+db.version(5).stores({ hiit: '++id, inicio' })
+
+// Semente: ao abrir o app, copia para o banco o que falta da biblioteca
+// e atualiza os nomes em português dos que já estão lá.
 db.on('ready', async (banco) => {
   const catalogo = (await import('./dados/catalogo.json')).default as ItemDoCatalogo[]
-  const tabela = (banco as typeof db).exercicios
+  const nomes: Record<string, string> = (await import('./dados/nomes-pt.json')).default
+  const { exercicios, sessoes } = banco as typeof db
 
-  await banco.transaction('rw', tabela, async () => {
-    const existentes = new Set(await tabela.orderBy('slug').keys())
-    const novos = catalogo.filter((item) => !existentes.has(item.slug))
-    await tabela.bulkAdd(novos.map((item) => ({ ...item, observacoes: '' })))
+  await banco.transaction('rw', exercicios, sessoes, async () => {
+    const atuais = new Map((await exercicios.where('slug').above('').toArray()).map((e) => [e.slug, e]))
+    const novos: Omit<Exercicio, 'id'>[] = []
+    const renomeados = new Map<number, { de: string; para: string }>()
+    const mudados: Exercicio[] = []
+
+    for (const item of catalogo) {
+      const nome = nomes[item.slug] ?? item.nome
+      const atual = atuais.get(item.slug)
+      if (!atual) novos.push({ ...item, nome, original: item.nome, observacoes: '' })
+      else if (atual.nome !== nome || atual.original !== item.nome) {
+        renomeados.set(atual.id, { de: atual.nome, para: nome })
+        mudados.push({ ...atual, nome, original: item.nome })
+      }
+    }
+
+    await exercicios.bulkAdd(novos as Exercicio[])
+    if (!mudados.length) return
+    await exercicios.bulkPut(mudados)
+    // o histórico guarda uma cópia do nome: traduz também
+    await sessoes.toCollection().modify((sessao) => {
+      for (const item of sessao.itens) {
+        const troca = renomeados.get(item.exercicioId)
+        if (troca && item.nome === troca.de) item.nome = troca.para
+      }
+    })
   })
 })
