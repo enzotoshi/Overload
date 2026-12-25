@@ -1,9 +1,10 @@
-import { ClipboardList, Dumbbell, History, Timer } from 'lucide-react'
+import { CalendarDays, ClipboardList, Dumbbell, History, Timer } from 'lucide-react'
 import { NavLink } from 'react-router'
 
 // Lista de botões do menu. Para criar um botão novo, basta somar um item.
 const itens = [
   { para: '/', rotulo: 'Treinos', Icone: ClipboardList },
+  { para: '/semana', rotulo: 'Semana', Icone: CalendarDays },
   { para: '/hiit', rotulo: 'HIIT', Icone: Timer },
   { para: '/historico', rotulo: 'Histórico', Icone: History },
   { para: '/exercicios', rotulo: 'Exercícios', Icone: Dumbbell },
@@ -12,7 +13,7 @@ const itens = [
 export default function BottomNav() {
   return (
     <nav aria-label="Principal" className="border-t border-borda bg-superficie pb-[env(safe-area-inset-bottom)]">
-      <ul className="grid grid-cols-4">
+      <ul className="grid grid-cols-5">
         {itens.map(({ para, rotulo, Icone }) => (
           <li key={para}>
             <NavLink

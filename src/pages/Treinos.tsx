@@ -6,6 +6,7 @@ import TelaVazia from '../components/TelaVazia.tsx'
 import { db, type Treino } from '../db.ts'
 import { botaoPrincipal } from '../estilos.ts'
 import { datasDaSemana, DIAS, hoje } from '../semana.ts'
+import { lerPerfil } from '../perfil.ts'
 import { iniciarSessao } from '../sessoes.ts'
 
 export default function Treinos() {
@@ -14,6 +15,7 @@ export default function Treinos() {
   const [busca, setBusca] = useSearchParams()
   const escolha = busca.get('dia')
   const setEscolha = (d: number | 'todos') => setBusca({ dia: String(d) }, { replace: true })
+  const { foto } = lerPerfil()
   const dados = useLiveQuery(async () => ({
     treinos: await db.treinos.orderBy('nome').toArray(),
     aberta: await db.sessoes.where('fim').equals(0).first(),
@@ -47,8 +49,8 @@ export default function Treinos() {
   return (
     <>
       <header className="flex shrink-0 items-center gap-3">
-        <Link to="/perfil" aria-label="Perfil" className="flex size-11 shrink-0 items-center justify-center rounded-full bg-superficie active:bg-borda">
-          <User aria-hidden="true" size={22} />
+        <Link to="/perfil" aria-label="Perfil" className="flex size-11 shrink-0 items-center justify-center overflow-hidden rounded-full bg-superficie active:bg-borda">
+          {foto ? <img src={foto} alt="" className="size-full object-cover" /> : <User aria-hidden="true" size={22} />}
         </Link>
         <div className="min-w-0 flex-1">
           <h1 className="text-3xl font-bold tracking-tight">Treinos</h1>

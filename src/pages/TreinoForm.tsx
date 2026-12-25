@@ -25,7 +25,7 @@ export default function TreinoForm() {
 }
 
 // Na tela, os números ficam como texto enquanto você digita.
-type Linha = { exercicioId: number; nome: string; series: string; min: string; max: string; incremento: string }
+type Linha = { exercicioId: number; nome: string; series: string; incremento: string }
 
 function Formulario({ treino, nomesIniciais, quantos }: { treino?: Treino; nomesIniciais: Map<number, string>; quantos: number }) {
   const navigate = useNavigate()
@@ -34,7 +34,7 @@ function Formulario({ treino, nomesIniciais, quantos }: { treino?: Treino; nomes
     (treino?.itens ?? []).flatMap((i) => {
       const nomeDoExercicio = nomesIniciais.get(i.exercicioId)
       if (!nomeDoExercicio) return []
-      return [{ exercicioId: i.exercicioId, nome: nomeDoExercicio, series: String(i.series), min: String(i.min), max: String(i.max), incremento: formatar(i.incremento) }]
+      return [{ exercicioId: i.exercicioId, nome: nomeDoExercicio, series: String(i.series), incremento: formatar(i.incremento) }]
     }),
   )
   // vindo de um dia da semana (?dia=2), ele já começa marcado
@@ -59,17 +59,18 @@ function Formulario({ treino, nomesIniciais, quantos }: { treino?: Treino; nomes
     if (!nome.trim()) return setErro('Dê um nome ao treino.')
     if (!linhas.length) return setErro('Adicione pelo menos um exercício.')
 
+    const { min, max } = lerPerfil()
     const itens = linhas.map((l) => ({
       exercicioId: l.exercicioId,
       series: Number(l.series),
-      min: Number(l.min),
-      max: Number(l.max),
+      min,
+      max,
       incremento: lerNumero(l.incremento) ?? 0,
     }))
     const errado = itens.findIndex(
-      (i) => ![i.series, i.min, i.max].every(Number.isInteger) || i.series < 1 || i.series > 20 || i.min < 1 || i.max < i.min || i.max > 999,
+      (i) => !Number.isInteger(i.series) || i.series < 1 || i.series > 20,
     )
-    if (errado >= 0) return setErro(`Confira "${linhas[errado].nome}": séries de 1 a 20 e faixa como 8 a 12.`)
+    if (errado >= 0) return setErro(`Confira "${linhas[errado].nome}": séries de 1 a 20.`)
 
     try {
       const dados = { nome: nome.trim(), itens, dias }
@@ -89,7 +90,7 @@ function Formulario({ treino, nomesIniciais, quantos }: { treino?: Treino; nomes
     if (treino) await db.treinos.delete(treino.id)
   }
 
-  const numero = (posicao: number, chave: 'series' | 'min' | 'max' | 'incremento', rotulo: string) => (
+  const numero = (posicao: number, chave: 'series' | 'incremento', rotulo: string) => (
     <label className="flex flex-col gap-1 text-sm text-suave">
       {rotulo}
       <input
@@ -143,10 +144,8 @@ function Formulario({ treino, nomesIniciais, quantos }: { treino?: Treino; nomes
                 <Trash2 aria-hidden="true" size={20} />
               </button>
             </div>
-            <div className="grid grid-cols-4 gap-2">
+            <div className="grid grid-cols-2 gap-2">
               {numero(i, 'series', 'Séries')}
-              {numero(i, 'min', 'Reps de')}
-              {numero(i, 'max', 'até')}
               {numero(i, 'incremento', '+ kg')}
             </div>
           </fieldset>
@@ -155,8 +154,8 @@ function Formulario({ treino, nomesIniciais, quantos }: { treino?: Treino; nomes
         <h2 className="mt-2 font-semibold">Adicionar exercício</h2>
         <Escolher
           aoEscolher={(e) => {
-            const { series, min, max } = lerPerfil()
-            setLinhas((atuais) => [...atuais, { exercicioId: e.id, nome: e.nome, series: String(series), min: String(min), max: String(max), incremento: '2,5' }])
+            const { series } = lerPerfil()
+            setLinhas((atuais) => [...atuais, { exercicioId: e.id, nome: e.nome, series: String(series), incremento: '2,5' }])
             setErro('')
           }}
         />

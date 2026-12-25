@@ -8,6 +8,7 @@ import Hiit from './pages/Hiit.tsx'
 import Perfil from './pages/Perfil.tsx'
 import Historico from './pages/Historico.tsx'
 import HistoricoDetalhe from './pages/HistoricoDetalhe.tsx'
+import Semana from './pages/Semana.tsx'
 import SessaoAtual from './pages/SessaoAtual.tsx'
 import TreinoForm from './pages/TreinoForm.tsx'
 import Treinos from './pages/Treinos.tsx'
@@ -27,6 +28,7 @@ export default function App() {
         <Route path="exercicios" element={<Exercicios />} />
         <Route path="exercicios/novo" element={<ExercicioForm />} />
         <Route path="exercicios/:id" element={<ExercicioForm />} />
+        <Route path="semana" element={<Semana />} />
         <Route path="perfil" element={<Perfil />} />
         <Route path="backup" element={<Backup />} />
         <Route path="creditos" element={<Creditos />} />

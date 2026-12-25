@@ -78,6 +78,9 @@ export type Sessao = {
   itens: ItemDaSessao[]
 }
 
+// Peso do corpo, um por semana (chave: a data da segunda-feira).
+export type Peso = { semana: string; kg: number }
+
 export type Hiit = {
   id: number
   aparelho: string
@@ -97,6 +100,7 @@ export const db = new Dexie('fichafit') as Dexie & {
   treinos: EntityTable<Treino, 'id'>
   sessoes: EntityTable<Sessao, 'id'>
   hiit: EntityTable<Hiit, 'id'>
+  pesos: EntityTable<Peso, 'semana'>
 }
 
 db.version(1).stores({
@@ -124,6 +128,9 @@ db.version(4).stores({ treinos: '++id, nome', sessoes: '++id, inicio, fim' })
 
 // Versão 5: treinos de HIIT.
 db.version(5).stores({ hiit: '++id, inicio' })
+
+// Versão 6: peso por semana.
+db.version(6).stores({ pesos: 'semana' })
 
 // Semente: ao abrir o app, copia para o banco o que falta da biblioteca
 // e atualiza os nomes em português dos que já estão lá.
