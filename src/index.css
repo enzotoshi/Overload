@@ -2,12 +2,12 @@
 
 /* Cores do app. Mude aqui e todas as telas mudam junto. */
 @theme {
-  --color-fundo: #121417;
-  --color-superficie: #1b1e23;
-  --color-borda: #2c3138;
-  --color-texto: #f2f4f6;
-  --color-suave: #a3abb6;
-  --color-destaque: #ffb020;
+  --color-fundo: #0a0a0b;
+  --color-superficie: #161618;
+  --color-borda: #2e2e32;
+  --color-texto: #f5f5f5;
+  --color-suave: #a6a6ad;
+  --color-destaque: #e11d2a;
   --color-erro: #ff8a80;
   --color-sucesso: #7ddc8a;
 }
@@ -46,7 +46,7 @@ nav a {
 
 ::selection {
   background: var(--color-destaque);
-  color: var(--color-fundo);
+  color: #ffffff;
 }
 
 :focus-visible {

@@ -17,8 +17,8 @@ export default defineConfig({
         description: 'Meus treinos de academia',
         lang: 'pt-BR',
         display: 'standalone',
-        theme_color: '#121417',
-        background_color: '#121417',
+        theme_color: '#0a0a0b',
+        background_color: '#0a0a0b',
         icons: [
           { src: 'icone-192.png', sizes: '192x192', type: 'image/png' },
           { src: 'icone-512.png', sizes: '512x512', type: 'image/png' },

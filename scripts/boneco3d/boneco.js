@@ -5,7 +5,7 @@ const ativo = (...nomes) => nomes.includes(grupo)
 const LADO = 480
 
 const branco = new THREE.MeshStandardMaterial({ color: '#d9d9dc', roughness: 0.62 })
-const destaque = new THREE.MeshStandardMaterial({ color: '#ffa60a', roughness: 0.5 })
+const destaque = new THREE.MeshStandardMaterial({ color: '#d9141f', roughness: 0.5 })
 const ferro = new THREE.MeshStandardMaterial({ color: '#2b2d31', roughness: 0.38, metalness: 0.55 })
 const aco = new THREE.MeshStandardMaterial({ color: '#8d9096', roughness: 0.3, metalness: 0.8 })
 
@@ -75,7 +75,7 @@ for (const s of [-1, 1]) {
 // O que o boneco segura depende do equipamento do exercício.
 const equipamento = new URLSearchParams(location.search).get('equipamento') ?? 'barra'
 const preto = new THREE.MeshStandardMaterial({ color: '#3a3d43', roughness: 0.5, metalness: 0.4 })
-const faixa = new THREE.MeshStandardMaterial({ color: '#d8433b', roughness: 0.6 })
+const faixa = new THREE.MeshStandardMaterial({ color: '#4a4d55', roughness: 0.6 })
 
 // cilindro deitado no eixo x
 const cilindro = (raio, largura, material, posicao) => {

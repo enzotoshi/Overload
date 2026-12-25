@@ -110,7 +110,7 @@ function Preparar({ aviso, comecar }: { aviso: string; comecar: (a: Aparelho, c:
   const errado = CAMPOS.find((f) => !valores[f.chave].trim() || !(numeros[f.chave] >= f.min && numeros[f.chave] <= f.max))
 
   const opcao = (ativa: boolean) =>
-    `min-h-12 rounded-xl px-2 ${ativa ? 'bg-destaque font-semibold text-fundo' : 'bg-superficie active:bg-borda'}`
+    `min-h-12 rounded-xl px-2 ${ativa ? 'bg-destaque font-semibold text-white' : 'bg-superficie active:bg-borda'}`
 
   return (
     <Tela titulo="HIIT">
@@ -267,7 +267,7 @@ function Cronometro({ andamento, mudar, encerrar }: PropsDoCronometro) {
 
   return (
     <Tela titulo={`HIIT · ${andamento.aparelho}`}>
-      <div className={`mt-4 flex flex-1 flex-col items-center justify-center rounded-2xl p-6 text-center ${forte ? 'bg-destaque text-fundo' : 'bg-superficie'}`}>
+      <div className={`mt-4 flex flex-1 flex-col items-center justify-center rounded-2xl p-6 text-center ${forte ? 'bg-destaque text-white' : 'bg-superficie'}`}>
         <p aria-live="assertive" className="text-3xl font-bold">
           {pausado ? 'Pausado' : NOMES[fase.tipo]}
         </p>
@@ -295,7 +295,7 @@ function Cronometro({ andamento, mudar, encerrar }: PropsDoCronometro) {
           <button type="button" className="min-h-12 rounded-full bg-superficie text-erro" onClick={() => encerrar(andamento, decorrido, false)}>
             Descartar
           </button>
-          <button type="button" className="min-h-12 rounded-full bg-destaque font-semibold text-fundo" onClick={() => encerrar(andamento, decorrido, true)}>
+          <button type="button" className="min-h-12 rounded-full bg-destaque font-semibold text-white" onClick={() => encerrar(andamento, decorrido, true)}>
             Salvar
           </button>
         </div>

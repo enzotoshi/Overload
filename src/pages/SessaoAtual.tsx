@@ -134,7 +134,7 @@ function Exercicio({ item, linhas, ultima, aoMudar }: Props) {
           <button
             type="button"
             onClick={() => aoMudar(linhas.map((l) => ({ ...l, carga: String(sugestaoAntes).replace('.', ',') })))}
-            className="min-h-11 rounded-full bg-destaque px-4 font-semibold text-fundo"
+            className="min-h-11 rounded-full bg-destaque px-4 font-semibold text-white"
           >
             Usar
           </button>
