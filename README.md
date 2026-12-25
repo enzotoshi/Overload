@@ -24,6 +24,15 @@ Nomes e músculos vêm do [free-exercise-db](https://github.com/yuhonas/free-exe
 As fotos do free-exercise-db não têm licença clara: ficam em `public/imagens-locais/`, fora do GitHub.
 As de `public/imagens/` são do wger.de (CC BY-SA 4.0). Não publique o app com as fotos sem licença.
 
+## Instalar no celular
+
+A instalação e o uso sem internet só funcionam em um endereço `https` (ou `localhost`).
+
+    npm run build      # gera a versão final em dist/
+    npm run preview    # testa essa versão no PC
+
+Depois de publicado em um endereço https: no Android, menu do Chrome > "Instalar app"; no iPhone, Safari > Compartilhar > "Adicionar à Tela de Início".
+
 ## Pastas
 
 - `src/main.tsx`: liga o React à página
