@@ -26,7 +26,7 @@ export default function EnviarImagem({ exercicioId }: { exercicioId: number }) {
 
   return (
     <div className="mt-3 flex shrink-0 flex-col items-center gap-1">
-      <label className="flex min-h-12 w-full cursor-pointer items-center justify-center gap-2 rounded-full bg-superficie focus-within:outline-2 focus-within:outline-destaque active:bg-borda">
+      <label className="flex min-h-12 w-full cursor-pointer items-center justify-center gap-2 rounded-full bg-superficie focus-within:outline-2 focus-within:outline-destaque-claro active:bg-borda">
         <ImagePlus aria-hidden="true" size={20} />
         {tem ? 'Trocar minha imagem' : 'Enviar minha imagem ou GIF'}
         <input type="file" accept={TIPOS.join(',')} onChange={escolher} className="sr-only" />

@@ -59,7 +59,7 @@ export default function Backup() {
         <Download aria-hidden="true" size={20} />
         Exportar meus dados
       </button>
-      <label className="mt-3 flex min-h-12 shrink-0 cursor-pointer items-center justify-center gap-2 rounded-full bg-superficie focus-within:outline-2 focus-within:outline-destaque active:bg-borda">
+      <label className="mt-3 flex min-h-12 shrink-0 cursor-pointer items-center justify-center gap-2 rounded-full bg-superficie focus-within:outline-2 focus-within:outline-destaque-claro active:bg-borda">
         <Upload aria-hidden="true" size={20} />
         Importar um arquivo
         <input type="file" accept="application/json,.json" onChange={escolher} className="sr-only" />

@@ -51,7 +51,7 @@ export default function Escolher({ aoEscolher }: { aoEscolher: (exercicio: Exerc
                   <span className="block font-medium wrap-break-word">{exercicio.nome}</span>
                   <span className="block text-sm text-suave">{exercicio.equipamento}</span>
                 </span>
-                <Plus aria-hidden="true" size={20} className="shrink-0 text-destaque" />
+                <Plus aria-hidden="true" size={20} className="shrink-0 text-destaque-claro" />
               </button>
             </li>
           ))}

@@ -5,7 +5,7 @@ const ativo = (...nomes) => nomes.includes(grupo)
 const LADO = 480
 
 const branco = new THREE.MeshStandardMaterial({ color: '#d9d9dc', roughness: 0.62 })
-const destaque = new THREE.MeshStandardMaterial({ color: '#d9141f', roughness: 0.5 })
+const destaque = new THREE.MeshStandardMaterial({ color: '#861b2d', roughness: 0.5 })
 const ferro = new THREE.MeshStandardMaterial({ color: '#2b2d31', roughness: 0.38, metalness: 0.55 })
 const aco = new THREE.MeshStandardMaterial({ color: '#8d9096', roughness: 0.3, metalness: 0.8 })
 

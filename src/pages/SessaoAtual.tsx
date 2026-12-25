@@ -129,7 +129,7 @@ function Exercicio({ item, linhas, ultima, aoMudar }: Props) {
 
       {sugestaoAntes !== null && (
         <div className="mt-2 flex flex-wrap items-center gap-2 rounded-xl bg-fundo p-3 text-sm">
-          <TrendingUp aria-hidden="true" size={18} className="text-destaque" />
+          <TrendingUp aria-hidden="true" size={18} className="text-destaque-claro" />
           <span className="flex-1">Você bateu o topo na última vez. Que tal {formatar(sugestaoAntes)} kg?</span>
           <button
             type="button"
@@ -182,7 +182,7 @@ function Exercicio({ item, linhas, ultima, aoMudar }: Props) {
       </div>
 
       {sugestaoDepois !== null && (
-        <p role="status" className="mt-1 text-sm text-destaque">
+        <p role="status" className="mt-1 text-sm text-destaque-claro">
           Topo da faixa em todas as séries. Na próxima, suba para {formatar(sugestaoDepois)} kg.
         </p>
       )}

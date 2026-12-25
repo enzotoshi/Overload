@@ -101,7 +101,7 @@ function Grafico({ titulo, pontos, chave }: PropsDoGrafico) {
               contentStyle={{ background: 'var(--color-fundo)', border: '1px solid var(--color-borda)', borderRadius: 12 }}
               formatter={(valor) => [formatar(Number(valor)), titulo]}
             />
-            <Line dataKey={chave} stroke="var(--color-destaque)" strokeWidth={2.5} dot={{ r: 4, fill: 'var(--color-destaque)' }} isAnimationActive={false} />
+            <Line dataKey={chave} stroke="var(--color-destaque-claro)" strokeWidth={2.5} dot={{ r: 4, fill: 'var(--color-destaque-claro)' }} isAnimationActive={false} />
           </LineChart>
         </ResponsiveContainer>
       </div>

@@ -20,7 +20,7 @@ export default function BottomNav() {
               end={para === "/"}
               className={({ isActive }) =>
                 `flex h-16 flex-col items-center justify-center gap-1 text-xs transition-colors active:bg-borda ${
-                  isActive ? 'font-semibold text-destaque' : 'text-suave hover:text-texto'
+                  isActive ? 'font-semibold text-destaque-claro' : 'text-suave hover:text-texto'
                 }`
               }
             >

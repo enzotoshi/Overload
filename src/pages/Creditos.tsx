@@ -1,7 +1,7 @@
 import Tela from '../components/Tela.tsx'
 import Voltar from '../components/Voltar.tsx'
 
-const link = 'text-destaque underline underline-offset-2'
+const link = 'text-destaque-claro underline underline-offset-2'
 
 export default function Creditos() {
   return (
