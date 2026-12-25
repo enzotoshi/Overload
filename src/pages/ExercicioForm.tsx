@@ -1,8 +1,9 @@
 import { useLiveQuery } from 'dexie-react-hooks'
-import { useState, type SubmitEvent } from 'react'
-import { Link, useParams } from 'react-router'
+import { lazy, Suspense, useState, type SubmitEvent } from 'react'
+import { Link, useParams, useSearchParams } from 'react-router'
 import EnviarImagem from '../components/EnviarImagem.tsx'
 import Ilustracao from '../components/Ilustracao.tsx'
+import Abas from '../components/Abas.tsx'
 import Tela from '../components/Tela.tsx'
 import Voltar from '../components/Voltar.tsx'
 import { db, EQUIPAMENTOS, GRUPOS, type Equipamento, type Exercicio, type GrupoMuscular } from '../db.ts'
@@ -10,9 +11,13 @@ import { botaoPrincipal, campo } from '../estilos.ts'
 import { useVoltar } from '../useVoltar.ts'
 import ExercicioDetalhe from './ExercicioDetalhe.tsx'
 
+// Os gráficos só são baixados quando a aba é aberta.
+const Estatisticas = lazy(() => import('../components/Estatisticas.tsx'))
+
 // Decide o que mostrar: exercício novo, um seu (editável) ou um da biblioteca.
 export default function ExercicioForm() {
   const { id } = useParams() // vem do endereço: /exercicios/3 -> id = "3"
+  const [params] = useSearchParams()
 
   // null = não encontrado; undefined = ainda lendo o banco
   const exercicio = useLiveQuery(
@@ -28,6 +33,18 @@ export default function ExercicioForm() {
         <Link to="/exercicios" className={`${botaoPrincipal} mt-6`}>
           Voltar para a lista
         </Link>
+      </Tela>
+    )
+  }
+
+  if (exercicio && params.get('aba') === 'estatisticas') {
+    return (
+      <Tela titulo={exercicio.nome}>
+        <Abas estatisticas />
+        <Suspense fallback={<p className="mt-6 text-suave">Carregando…</p>}>
+          <Estatisticas exercicioId={exercicio.id} />
+        </Suspense>
+        <Voltar texto="Voltar" />
       </Tela>
     )
   }
@@ -84,11 +101,16 @@ function Formulario({ exercicio }: { exercicio?: Exercicio }) {
     // Sai da tela antes de apagar, para não piscar "não encontrado".
     voltar()
     await db.imagens.delete(exercicio.id)
+    // tira dos treinos montados; o histórico guarda o nome e continua
+    await db.treinos.toCollection().modify((t) => {
+      t.itens = t.itens.filter((i) => i.exercicioId !== exercicio.id)
+    })
     await db.exercicios.delete(exercicio.id)
   }
 
   return (
     <Tela titulo={exercicio ? 'Editar exercício' : 'Novo exercício'}>
+      {exercicio && <Abas estatisticas={false} />}
       {exercicio && (
         <div className="mt-4 flex shrink-0 flex-col">
           <Ilustracao exercicio={exercicio} />
@@ -160,7 +182,7 @@ function Formulario({ exercicio }: { exercicio?: Exercicio }) {
       {exercicio &&
         (confirmando ? (
           <div className="mt-8 rounded-2xl border border-borda p-4">
-            <p>Apagar “{exercicio.nome}”? Não dá para desfazer.</p>
+            <p>Apagar “{exercicio.nome}”? Ele sai dos treinos e as estatísticas somem. Não dá para desfazer.</p>
             <div className="mt-3 grid grid-cols-2 gap-3">
               <button type="button" onClick={() => setConfirmando(false)} className="h-12 rounded-full bg-superficie active:bg-borda">
                 Manter

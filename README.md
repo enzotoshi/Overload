@@ -7,6 +7,7 @@ App de treino de academia para usar no celular.
     npm install        # só na primeira vez
     npm run imagens    # só na primeira vez: baixa as fotos (uns 100 MB)
     npm run dev        # abre em http://localhost:5173
+    npm test           # testa as contas do app
 
 Para abrir no celular (mesmo Wi-Fi):
 

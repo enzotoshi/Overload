@@ -4,6 +4,9 @@ import Creditos from './pages/Creditos.tsx'
 import ExercicioForm from './pages/ExercicioForm.tsx'
 import Exercicios from './pages/Exercicios.tsx'
 import Historico from './pages/Historico.tsx'
+import HistoricoDetalhe from './pages/HistoricoDetalhe.tsx'
+import SessaoAtual from './pages/SessaoAtual.tsx'
+import TreinoForm from './pages/TreinoForm.tsx'
 import Treinos from './pages/Treinos.tsx'
 
 // Cada <Route> liga um endereço a uma tela.
@@ -13,6 +16,10 @@ export default function App() {
       <Route element={<Layout />}>
         <Route index element={<Treinos />} />
         <Route path="historico" element={<Historico />} />
+        <Route path="historico/:id" element={<HistoricoDetalhe />} />
+        <Route path="treinos/novo" element={<TreinoForm />} />
+        <Route path="treinos/:id" element={<TreinoForm />} />
+        <Route path="sessao/:id" element={<SessaoAtual />} />
         <Route path="exercicios" element={<Exercicios />} />
         <Route path="exercicios/novo" element={<ExercicioForm />} />
         <Route path="exercicios/:id" element={<ExercicioForm />} />
