@@ -55,7 +55,6 @@ export type ItemDoTreino = {
   series: number
   min: number // faixa de repetições
   max: number
-  incremento: number // quantos kg subir ao bater o topo
 }
 
 // dias: 0 = segunda ... 6 = domingo. Treinos antigos não têm.

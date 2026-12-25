@@ -2,7 +2,6 @@ import { useLiveQuery } from 'dexie-react-hooks'
 import { ArrowDown, ArrowUp, Trash2 } from 'lucide-react'
 import { useState, type SubmitEvent } from 'react'
 import { useNavigate, useParams, useSearchParams } from 'react-router'
-import { formatar, lerNumero } from '../calculos.ts'
 import Escolher from '../components/Escolher.tsx'
 import Tela from '../components/Tela.tsx'
 import Voltar from '../components/Voltar.tsx'
@@ -25,7 +24,7 @@ export default function TreinoForm() {
 }
 
 // Na tela, os números ficam como texto enquanto você digita.
-type Linha = { exercicioId: number; nome: string; series: string; incremento: string }
+type Linha = { exercicioId: number; nome: string; series: string }
 
 function Formulario({ treino, nomesIniciais, quantos }: { treino?: Treino; nomesIniciais: Map<number, string>; quantos: number }) {
   const navigate = useNavigate()
@@ -34,7 +33,7 @@ function Formulario({ treino, nomesIniciais, quantos }: { treino?: Treino; nomes
     (treino?.itens ?? []).flatMap((i) => {
       const nomeDoExercicio = nomesIniciais.get(i.exercicioId)
       if (!nomeDoExercicio) return []
-      return [{ exercicioId: i.exercicioId, nome: nomeDoExercicio, series: String(i.series), incremento: formatar(i.incremento) }]
+      return [{ exercicioId: i.exercicioId, nome: nomeDoExercicio, series: String(i.series) }]
     }),
   )
   // vindo de um dia da semana (?dia=2), ele já começa marcado
@@ -65,7 +64,6 @@ function Formulario({ treino, nomesIniciais, quantos }: { treino?: Treino; nomes
       series: Number(l.series),
       min,
       max,
-      incremento: lerNumero(l.incremento) ?? 0,
     }))
     const errado = itens.findIndex(
       (i) => !Number.isInteger(i.series) || i.series < 1 || i.series > 20,
@@ -90,17 +88,6 @@ function Formulario({ treino, nomesIniciais, quantos }: { treino?: Treino; nomes
     if (treino) await db.treinos.delete(treino.id)
   }
 
-  const numero = (posicao: number, chave: 'series' | 'incremento', rotulo: string) => (
-    <label className="flex flex-col gap-1 text-sm text-suave">
-      {rotulo}
-      <input
-        className={`${campo} px-2 text-center tabular-nums`}
-        inputMode={chave === 'incremento' ? 'decimal' : 'numeric'}
-        value={linhas[posicao][chave]}
-        onChange={(e) => mudar(posicao, { [chave]: e.target.value })}
-      />
-    </label>
-  )
   const icone = 'flex size-11 items-center justify-center rounded-full active:bg-borda disabled:opacity-30'
 
   return (
@@ -144,17 +131,22 @@ function Formulario({ treino, nomesIniciais, quantos }: { treino?: Treino; nomes
                 <Trash2 aria-hidden="true" size={20} />
               </button>
             </div>
-            <div className="grid grid-cols-2 gap-2">
-              {numero(i, 'series', 'Séries')}
-              {numero(i, 'incremento', '+ kg')}
-            </div>
+            <label className="flex items-center gap-3 text-sm text-suave">
+              Séries
+              <input
+                className={`${campo} w-20 bg-fundo px-2 text-center tabular-nums`}
+                inputMode="numeric"
+                value={linha.series}
+                onChange={(e) => mudar(i, { series: e.target.value })}
+              />
+            </label>
           </fieldset>
         ))}
 
         <h2 className="mt-2 font-semibold">Adicionar exercício</h2>
         <Escolher
           aoEscolher={(e) => {
-            setLinhas((atuais) => [...atuais, { exercicioId: e.id, nome: e.nome, series: '3', incremento: '2,5' }])
+            setLinhas((atuais) => [...atuais, { exercicioId: e.id, nome: e.nome, series: '3' }])
             setErro('')
           }}
         />

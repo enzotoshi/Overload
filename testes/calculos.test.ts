@@ -8,13 +8,6 @@ test('série sem repetições não conta; carga vazia vale 0', () => {
   assert.deepEqual(c.feitas([{ carga: 20, reps: null }, { carga: null, reps: 8 }]), [{ carga: 0, reps: 8 }])
 })
 
-test('sugere subir só quando todas as séries planejadas batem o topo', () => {
-  const s = (reps: number) => ({ carga: 40, reps })
-  assert.equal(c.sugestaoDeCarga([s(12), s(12), s(12)], 3, 12, 2.5), 42.5)
-  assert.equal(c.sugestaoDeCarga([s(12), s(11), s(12)], 3, 12, 2.5), null)
-  assert.equal(c.sugestaoDeCarga([s(12), s(12)], 3, 12, 2.5), null)
-})
-
 test('semana vai de segunda a domingo', () => {
   assert.equal(c.inicioDaSemana(dia('2026-12-27')), c.inicioDaSemana(dia('2026-12-21')))
   assert.notEqual(c.inicioDaSemana(dia('2026-12-28')), c.inicioDaSemana(dia('2026-12-27')))

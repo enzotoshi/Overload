@@ -1,8 +1,8 @@
 import { useLiveQuery } from 'dexie-react-hooks'
-import { Minus, Plus, TrendingUp } from 'lucide-react'
+import { Minus, Plus } from 'lucide-react'
 import { useState } from 'react'
 import { Link, useNavigate, useParams } from 'react-router'
-import { feitas, formatar, formatarData, historicoDoExercicio, lerNumero, sugestaoDeCarga, type Registro } from '../calculos.ts'
+import { feitas, formatar, formatarData, historicoDoExercicio, lerNumero, type Registro } from '../calculos.ts'
 import Tela from '../components/Tela.tsx'
 import { db, type ItemDaSessao, type Sessao } from '../db.ts'
 import { botaoPrincipal, campo } from '../estilos.ts'
@@ -110,9 +110,6 @@ function Registrar({ sessao, anteriores }: { sessao: Sessao; anteriores: Sessao[
 type Props = { item: ItemDaSessao; linhas: Linha[]; ultima?: Registro; aoMudar: (linhas: Linha[]) => void }
 
 function Exercicio({ item, linhas, ultima, aoMudar }: Props) {
-  const sugestaoAntes = ultima ? sugestaoDeCarga(ultima.series, item.planejadas, item.max, item.incremento) : null
-  const sugestaoDepois = sugestaoDeCarga(feitas(paraBanco(linhas)), item.planejadas, item.max, item.incremento)
-
   const mudarLinha = (posicao: number, parte: Partial<Linha>) => aoMudar(linhas.map((l, i) => (i === posicao ? { ...l, ...parte } : l)))
   const menor = 'flex min-h-11 items-center gap-1 rounded-full px-3 text-suave active:bg-borda disabled:opacity-30'
 
@@ -126,20 +123,6 @@ function Exercicio({ item, linhas, ultima, aoMudar }: Props) {
       <p className="text-sm text-suave">
         {item.planejadas} séries de {item.min} a {item.max} reps
       </p>
-
-      {sugestaoAntes !== null && (
-        <div className="mt-2 flex flex-wrap items-center gap-2 rounded-xl bg-fundo p-3 text-sm">
-          <TrendingUp aria-hidden="true" size={18} className="text-destaque-claro" />
-          <span className="flex-1">Você bateu o topo na última vez. Que tal {formatar(sugestaoAntes)} kg?</span>
-          <button
-            type="button"
-            onClick={() => aoMudar(linhas.map((l) => ({ ...l, carga: String(sugestaoAntes).replace('.', ',') })))}
-            className="min-h-11 rounded-full bg-destaque px-4 font-semibold text-white"
-          >
-            Usar
-          </button>
-        </div>
-      )}
 
       <div className="mt-3 grid grid-cols-[1.5rem_1fr_1fr_5.5rem] items-center gap-2 text-sm text-suave">
         <span>#</span>
@@ -180,12 +163,6 @@ function Exercicio({ item, linhas, ultima, aoMudar }: Props) {
           <Plus aria-hidden="true" size={16} /> Série
         </button>
       </div>
-
-      {sugestaoDepois !== null && (
-        <p role="status" className="mt-1 text-sm text-destaque-claro">
-          Topo da faixa em todas as séries. Na próxima, suba para {formatar(sugestaoDepois)} kg.
-        </p>
-      )}
     </section>
   )
 }

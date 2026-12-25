@@ -18,15 +18,6 @@ export function umRM({ carga, reps }: Serie) {
   return reps === 1 ? carga : carga * (1 + reps / 30)
 }
 
-export const bateuTopo = (series: Serie[], planejadas: number, max: number) =>
-  series.length >= planejadas && series.length > 0 && series.every((s) => s.reps >= max)
-
-// Próxima carga sugerida, ou null se ainda não é hora de subir.
-export function sugestaoDeCarga(series: Serie[], planejadas: number, max: number, incremento: number) {
-  if (!bateuTopo(series, planejadas, max) || incremento <= 0) return null
-  return cargaMaxima(series) + incremento
-}
-
 // Tudo o que já foi feito de um exercício, do mais antigo ao mais novo.
 export function historicoDoExercicio(sessoes: Sessao[], exercicioId: number): Registro[] {
   return sessoes
